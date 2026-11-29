@@ -258,8 +258,10 @@ The webhook runs all the time; the ~85 GB model runs only while it's needed (`ll
   - **GPU free** (≥ `LLM_GPU_FREE_GB` free): "Levadinho is waking up. Give me about 2 minutes 🥾"
     (pt/en/fr/de/pl, guessed from the message, else the chosen language), and `docker start
     levadinho-llm` (or the same `docker run` as `start.sh` if the container doesn't exist);
-  - **GPU busy** (someone else's job): "Levadinho is very busy right now. I'll message you here as
-    soon as I'm free." Nothing is stopped to make room. When the GPU frees, the waiter starts the
+  - **GPU busy** (someone else's job, or the owner using the GPU): since 2026-11-29 the maintenance
+    notice, "Levadinho is under maintenance and will be back soon. Your question is saved: I'll answer
+    it here as soon as I'm back. Live trail status now: <homepage in the visitor's language>"
+    (`brain.BUSY`, 5 languages). Nothing is stopped to make room. When the GPU frees, the waiter starts the
     model and answers.
   - A visitor gets one notice however many messages they send meanwhile; all are answered in order.
 - **The waiter** (a thread started with the webhook) checks every 5 s: once the model answers it

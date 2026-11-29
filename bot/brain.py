@@ -288,12 +288,12 @@ BUSY_WEB = {  # the chat on our pages can't call back later, unlike WhatsApp
     "fr": "Levadinho est très occupé en ce moment. Réessayez bientôt ou continuez sur WhatsApp.",
     "de": "Levadinho ist gerade sehr beschäftigt. Versuchen Sie es gleich noch einmal oder weiter auf WhatsApp.",
     "pl": "Levadinho jest teraz bardzo zajęty. Spróbuj za chwilę albo kontynuuj na WhatsAppie."}
-BUSY = {
-    "pt": "O Levadinho está muito ocupado neste momento. Escrevo-lhe aqui assim que estiver livre.",
-    "en": "Levadinho is very busy right now. I'll message you here as soon as I'm free.",
-    "fr": "Levadinho est très occupé en ce moment. Je vous écris ici dès que je suis libre.",
-    "de": "Levadinho ist gerade sehr beschäftigt. Ich schreibe Ihnen hier, sobald ich frei bin.",
-    "pl": "Levadinho jest teraz bardzo zajęty. Napiszę do Ciebie tutaj, gdy tylko będę wolny.",
+BUSY = {  # the GPU is on another job (owner, 2026-11-29: say maintenance; the queued question is answered when the model is back)
+    "pt": "O Levadinho está em manutenção e volta em breve. A sua pergunta fica guardada: respondo-lhe aqui assim que voltar. Estado dos percursos agora: https://levadinho-madeira.com/pt/",
+    "en": "Levadinho is under maintenance and will be back soon. Your question is saved: I'll answer it here as soon as I'm back. Live trail status now: https://levadinho-madeira.com/",
+    "fr": "Levadinho est en maintenance et revient bientôt. Votre question est enregistrée : je vous réponds ici dès mon retour. Statut des sentiers : https://levadinho-madeira.com/fr/",
+    "de": "Levadinho wird gerade gewartet und ist bald zurück. Ihre Frage ist gespeichert: Ich antworte Ihnen hier, sobald ich wieder da bin. Status der Wege jetzt: https://levadinho-madeira.com/de/",
+    "pl": "Levadinho jest w trakcie konserwacji i wkrótce wróci. Twoje pytanie jest zapisane: odpowiem tutaj, gdy tylko wrócę. Status szlaków teraz: https://levadinho-madeira.com/pl/",
 }
 _LANG_HINTS = {  # a rough guess, only for the wake/busy notice (the model decides the answer's language)
     "pt": {"olá", "ola", "está", "esta", "aberto", "hoje", "bilhete", "bilhetes", "obrigado", "obrigada", "trilho",
