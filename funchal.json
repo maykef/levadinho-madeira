@@ -1,23 +1,7 @@
 {
- "stamp": "2026-11-28T15:30+00:00",
+ "stamp": "2026-11-29T08:11+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-11-28",
-   "type": "saturday",
-   "holiday": null,
-   "bus": "saturday",
-   "sunrise": "07:49",
-   "sunset": "18:02",
-   "weather": {
-    "tmin": 18,
-    "tmax": 22,
-    "rain": 73,
-    "wtype": 7,
-    "uv": 2.2
-   },
-   "fair": null
-  },
   {
    "date": "2026-11-29",
    "type": "sunday",
@@ -26,9 +10,9 @@
    "sunrise": "07:49",
    "sunset": "18:02",
    "weather": {
-    "tmin": 16,
+    "tmin": 17,
     "tmax": 23,
-    "rain": 4,
+    "rain": 10,
     "wtype": 2,
     "uv": 3.0
    },
@@ -42,9 +26,9 @@
    "sunrise": "07:50",
    "sunset": "18:02",
    "weather": {
-    "tmin": 16,
-    "tmax": 23,
-    "rain": 14,
+    "tmin": 17,
+    "tmax": 22,
+    "rain": 8,
     "wtype": 2,
     "uv": 2.9
    },
@@ -58,10 +42,10 @@
    "sunrise": "07:51",
    "sunset": "18:02",
    "weather": {
-    "tmin": 16,
+    "tmin": 17,
     "tmax": 22,
-    "rain": 37,
-    "wtype": 3,
+    "rain": 49,
+    "wtype": 2,
     "uv": 3.0
    },
    "fair": null
@@ -74,9 +58,9 @@
    "sunrise": "07:52",
    "sunset": "18:02",
    "weather": {
-    "tmin": 18,
+    "tmin": 17,
     "tmax": 22,
-    "rain": 25,
+    "rain": 12,
     "wtype": 2,
     "uv": 2.8
    },
@@ -89,7 +73,13 @@
    "bus": "weekday",
    "sunrise": "07:53",
    "sunset": "18:02",
-   "weather": null,
+   "weather": {
+    "tmin": 17,
+    "tmax": 22,
+    "rain": 14,
+    "wtype": 3,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -171,15 +161,44 @@
    "sunset": "18:02",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-12",
+   "type": "saturday",
+   "holiday": null,
+   "bus": "saturday",
+   "sunrise": "08:00",
+   "sunset": "18:02",
+   "weather": null,
+   "fair": null
   }
  ],
- "events": [],
+ "events": [
+  {
+   "title": "Christmas Traditional Nights",
+   "venue": "",
+   "start": "2026-12-09",
+   "end": "2026-12-23",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/christmas-traditional-nights/",
+   "src": "eventsmadeira.com"
+  },
+  {
+   "title": "Christmas Concert OCM | DN",
+   "venue": "",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/christmas-concert-ocmdn/",
+   "src": "eventsmadeira.com"
+  }
+ ],
  "sea": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "sst": 22,
   "wave": [
-   0.5,
-   0.6
+   0.6,
+   0.7
   ],
   "warnings": []
  },
@@ -196,9 +215,15 @@
    "id": "ponta-gorda",
    "name": "Complexo Balnear da Ponta Gorda",
    "url": "https://frentemarfunchal.pt/complexos/ponta-gorda/",
-   "hours": null,
-   "window": null,
-   "days": null
+   "hours": [
+    "09:30",
+    "18:00"
+   ],
+   "window": [
+    "2026-10-25",
+    "2027-03-31"
+   ],
+   "days": "daily"
   },
   {
    "id": "barreirinha",
