@@ -73,7 +73,7 @@ const CONFIG = {
       "name": "Há autocarro a partir da Achada do Teixeira?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não. Nenhum autocarro regular serve a Achada do Teixeira; os autocarros mais próximos estão em Santana. O único autocarro público na zona é o serviço Pico do Areeiro da Horários do Funchal (3 €), que serve o início do PR1, não o fim. Combine um táxi ou transfere para o recolher."
+        "text": "Não. Nenhum autocarro regular serve a Achada do Teixeira; os autocarros mais próximos estão em Santana. O único autocarro público na zona é o serviço Pico do Areeiro da Horários do Funchal (12 € por viagem simples), que serve o início do PR1, não o fim. Combine um táxi ou transfere para o recolher."
       }
     },
     {
@@ -89,7 +89,7 @@ const CONFIG = {
       "name": "Há autocarro para o Pico do Areeiro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. O serviço Pico do Areeiro da Horários do Funchal parte do Funchal (Teleférico-Término) às 06:00 e às 13:30 todos os dias, exceto a 25 de dezembro, chega às 06:45 e às 14:15, e volta a descer às 12:15 e às 18:00. A tarifa é de 3,00 €, paga a bordo; os lugares podem ser reservados pelo 291 705 555."
+        "text": "Sim. O serviço Pico do Areeiro da Horários do Funchal parte do Funchal (Teleférico-Término) às 06:00, às 09:00 e às 10:40 todos os dias, exceto a 25 de dezembro, chega às 06:45, às 10:00 e às 11:40, e volta a descer às 08:30, às 11:50 e às 14:15. O bilhete de adulto custa 12 € (ida) ou 20 € (ida e volta), pago a bordo; os lugares podem ser reservados pelo 291 705 555."
       }
     },
     {
@@ -143,7 +143,7 @@ const CONFIG = {
  "name": "Como voltar do Pico Ruivo sem carro: táxi depois do PR1",
  "description": "O PR1 termina na Achada do Teixeira, sem autocarro. Os táxis de Santana vão buscá-lo lá, também até ao seu carro no Pico do Areeiro. Planeie o regresso.",
  "inLanguage": "pt",
- "dateModified": "2026-11-21T19:47+00:00",
+ "dateModified": "2026-11-30T09:22+00:00",
  "isPartOf": {
   "@id": "https://levadinho-madeira.com/#website"
  },
@@ -333,7 +333,7 @@ a.tname:hover{text-decoration:underline}
   <div class="tbl"><table class="dt">
     <thead><tr><th>A sua situação</th><th>Plano</th><th>Custo</th></tr></thead>
     <tbody>
-      <tr><td>Sem carro, 3–4 pessoas ou orçamento curto</td><td>Autocarro até ao Pico do Areeiro (06:00 a partir do Funchal) + táxi reservado para o recolher na Achada do Teixeira</td><td>3 € por pessoa no autocarro + táxi: peça orçamento (táxi com taxímetro)</td></tr>
+      <tr><td>Sem carro, 3–4 pessoas ou orçamento curto</td><td>Autocarro até ao Pico do Areeiro (06:00 a partir do Funchal) + táxi reservado para o recolher na Achada do Teixeira</td><td>12 € por pessoa no autocarro + táxi: peça orçamento (táxi com taxímetro)</td></tr>
       <tr><td>Sem carro, 1–2 pessoas</td><td>Transfere partilhado para caminhantes: deixa-o no Areeiro e recolhe-o na Achada</td><td>Peça orçamento; bilhete do percurso normalmente à parte</td></tr>
       <tr><td>Grupo até 8 pessoas</td><td>Transfere privado: deixa no Areeiro, recolhe na Achada</td><td>Peça orçamento</td></tr>
       <tr><td>Carro próprio</td><td>Estacionar no Pico do Areeiro e apanhar um táxi da Achada de volta ao carro</td><td>estacionamento todo o dia: até 20 € (parque superior) ou 5 € (inferior) + táxi: peça orçamento (táxi com taxímetro)</td></tr>
@@ -344,21 +344,23 @@ a.tname:hover{text-decoration:underline}
 
 <section id="bus">
   <h2>O autocarro para o Pico do Areeiro (só para o início)</h2>
-  <p>A Horários do Funchal tem um serviço "Pico do Areeiro" todos os dias, exceto a 25 de dezembro. Serve o <b>início</b> do PR1, não a Achada do Teixeira, por isso resolve só metade do problema.</p>
+  <p>A Horários do Funchal tem um serviço "Pico do Areeiro" todos os dias, exceto a 25 de dezembro. Serve o <b>início</b> do PR1, não a Achada do Teixeira, por isso resolve só metade do problema. O operador tem horários diferentes no verão e no inverno; este é o horário em vigor.</p>
   <div class="tbl"><table class="dt">
-    <thead><tr><th>Horário de inverno (até 27 mar 2027)</th><th>Manhã</th><th>Tarde</th></tr></thead>
+    <thead><tr><th>Todos os dias, exceto 25 de dezembro</th><th>1.º autocarro</th><th>2.º autocarro</th><th>3.º autocarro</th></tr></thead>
     <tbody>
-      <tr><td>Parte do Funchal, Teleférico-Término (paragem 4A)</td><td>06:00</td><td>13:30</td></tr>
-      <tr><td>Chega ao Pico do Areeiro (rotunda junto ao Radar)</td><td>06:45</td><td>14:15</td></tr>
-      <tr><td>Parte do Pico do Areeiro para o Funchal</td><td>12:15</td><td>18:00</td></tr>
+      <tr><td>Parte do Funchal, Av. Mário Soares (paragem 1156A)</td><td>05:40</td><td>08:30</td><td>10:15</td></tr>
+      <tr><td>Teleférico-Término (paragem 4A)</td><td>06:00</td><td>09:00</td><td>10:40</td></tr>
+      <tr><td>Chega ao Pico do Areeiro (rotunda junto ao Radar)</td><td>06:45</td><td>10:00</td><td>11:40</td></tr>
+      <tr><td>Parte do Pico do Areeiro para o Funchal</td><td>08:30</td><td>11:50</td><td>14:15</td></tr>
+      <tr><td>Chega à Av. Mário Soares</td><td>09:45</td><td>13:05</td><td>15:30</td></tr>
     </tbody>
   </table></div>
   <ul>
-    <li><b>Tarifa de 3,00 € por viagem</b>, paga a bordo; não são aceites outros títulos de transporte. 31 lugares.</li>
-    <li><b>Reserva de lugar só por telefone: 291 705 555</b>, entre 7 e 2 dias úteis antes da viagem (seg.–qui. 08:30–12:30 e 14:00–18:00, sex. 08:30–12:30 e 14:00–17:00). Esteja na paragem 15 minutos antes da partida.</li>
-    <li><b>Vaivém no cume</b> entre a paragem CAM Florestal das Serras de Santo António, o parque do Pico do Areeiro e a rotunda junto ao Radar: de 15 em 15 minutos, 06:40–12:15 e 14:10–18:00, 1,20 €, funciona com pelo menos 4 passageiros.</li>
+    <li><b>Bilhetes</b>, só a bordo (dinheiro ou cartão; não são aceites outros títulos de transporte): adulto 12 € ida, 20 € ida e volta; criança dos 6 aos 12 anos 6 € / 12 €; duplo (2 pessoas) 20 € / 35 €; familiar ou grupo de 5 pessoas 50 € / 90 €. Crianças até aos 5 anos não pagam. O bilhete de ida e volta só é válido no dia da emissão.</li>
+    <li><b>Reserva de lugar só por telefone: 291 705 555</b>, entre 7 e 2 dias úteis antes da viagem (seg.–qui. 08:30–12:30 e 14:00–18:00, sex. 08:30–12:30 e 14:00–17:00, exceto feriados), e só para as paragens de saída, Av. Mário Soares e Pico do Areeiro. Esteja na paragem 15 minutos antes da partida. O serviço pode não se realizar com mau tempo ou com a estrada interdita.</li>
+    <li><b>Vaivém no cume</b> entre a paragem CAM Florestal das Serras de Santo António, o parque do Pico do Areeiro e a rotunda junto ao Radar: de 15 em 15 minutos, 06:40–08:30 e 09:50–14:15, 2,00 € por viagem (adulto ou criança), funciona com pelo menos 4 passageiros.</li>
   </ul>
-  <p>A chegada às 06:45 é antes do nascer do sol todo o ano (à justa em junho e julho). Serve para começar ao nascer do sol ou para uma ida e volta à Pedra Rija, descendo no autocarro das 12:15. Para a travessia completa continua a precisar de alguém que o recolha na Achada. Mais em <a class="plain" href="/pt/pr1-sunrise-transport/">transporte ao nascer do sol para o Pico do Areeiro</a>.</p>
+  <p>A chegada às 06:45 é antes do nascer do sol todo o ano (à justa em junho e julho). Serve para começar ao nascer do sol ou para uma ida e volta à Pedra Rija: suba às 06:45 e desça no das 08:30 ou das 11:50, ou suba às 10:00 e desça no das 11:50 ou das 14:15. O último autocarro desce às 14:15. Para a travessia completa continua a precisar de alguém que o recolha na Achada. Mais em <a class="plain" href="/pt/pr1-sunrise-transport/">transporte ao nascer do sol para o Pico do Areeiro</a>.</p>
 </section>
 
 <section id="taxi">
@@ -430,11 +432,11 @@ a.tname:hover{text-decoration:underline}
 <section id="faq" class="faq">
   <h2>Perguntas</h2>
   <h3>Há autocarro a partir da Achada do Teixeira?</h3>
-  <p>Não. Nenhum autocarro regular serve a Achada do Teixeira; os autocarros mais próximos estão em Santana. O único autocarro público na zona é o serviço Pico do Areeiro da Horários do Funchal (3 €), que serve o início do PR1, não o fim. Combine um táxi ou transfere para o recolher.</p>
+  <p>Não. Nenhum autocarro regular serve a Achada do Teixeira; os autocarros mais próximos estão em Santana. O único autocarro público na zona é o serviço Pico do Areeiro da Horários do Funchal (12 € por viagem simples), que serve o início do PR1, não o fim. Combine um táxi ou transfere para o recolher.</p>
   <h3>Quanto custa um táxi da Achada do Teixeira para o Pico do Areeiro ou o Funchal?</h3>
   <p>Não há preço fixo por trajeto. Os táxis cobram pelo taxímetro, segundo a tarifa oficial fixada pela autoridade regional dos transportes (IMT-RAM) com as associações de táxis, em vigor desde 1 de janeiro de 2026; à noite, aos fins de semana e feriados é mais caro. Peça orçamento ao reservar e reserve com antecedência para uma hora de recolha; a praça de Táxis Santana tem o número <a href="tel:+351291572540">+351 291 572 540</a> (o dos painéis de início de percurso do IFCN).</p>
   <h3>Há autocarro para o Pico do Areeiro?</h3>
-  <p>Sim. O serviço Pico do Areeiro da Horários do Funchal parte do Funchal (Teleférico-Término) às 06:00 e às 13:30 todos os dias, exceto a 25 de dezembro, chega às 06:45 e às 14:15, e volta a descer às 12:15 e às 18:00. A tarifa é de 3,00 €, paga a bordo; os lugares podem ser reservados pelo 291 705 555.</p>
+  <p>Sim. O serviço Pico do Areeiro da Horários do Funchal parte do Funchal (Teleférico-Término) às 06:00, às 09:00 e às 10:40 todos os dias, exceto a 25 de dezembro, chega às 06:45, às 10:00 e às 11:40, e volta a descer às 08:30, às 11:50 e às 14:15. O bilhete de adulto custa 12 € (ida) ou 20 € (ida e volta), pago a bordo; os lugares podem ser reservados pelo 291 705 555.</p>
   <h3>Posso voltar a pé do Pico Ruivo ao Pico do Areeiro?</h3>
   <p>Não. Desde a reabertura de 1 de maio de 2026 o percurso completo é de sentido único, Pico do Areeiro → Pico Ruivo. Só o troço de 1,2 km Areeiro ↔ Pedra Rija é nos dois sentidos. Do Pico Ruivo desce-se pelo PR1.2 até à Achada do Teixeira.</p>
   <h3>Quanto custa um transfere partilhado para caminhantes?</h3>

@@ -73,7 +73,7 @@ const CONFIG = {
       "name": "Y a-t-il un bus depuis Achada do Teixeira ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. Aucun bus régulier ne dessert Achada do Teixeira ; les bus les plus proches sont en bas, à Santana. Le seul bus public du secteur est le service Pico do Areeiro de Horários do Funchal (3 €), qui dessert le départ du PR1, pas l'arrivée. Prévoyez un taxi ou une navette pour vous reprendre."
+        "text": "Non. Aucun bus régulier ne dessert Achada do Teixeira ; les bus les plus proches sont en bas, à Santana. Le seul bus public du secteur est le service Pico do Areeiro de Horários do Funchal (12 € l'aller simple), qui dessert le départ du PR1, pas l'arrivée. Prévoyez un taxi ou une navette pour vous reprendre."
       }
     },
     {
@@ -89,7 +89,7 @@ const CONFIG = {
       "name": "Y a-t-il un bus pour le Pico do Areeiro ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Le service Pico do Areeiro de Horários do Funchal part de Funchal (terminus Teleférico) à 06h00 et 13h30 tous les jours sauf le 25 décembre, arrive à 06h45 et 14h15, et redescend à 12h15 et 18h00. Le trajet coûte 3,00 €, payé à bord ; les places se réservent au 291 705 555."
+        "text": "Oui. Le service Pico do Areeiro de Horários do Funchal part de Funchal (terminus Teleférico) à 06h00, 09h00 et 10h40 tous les jours sauf le 25 décembre, arrive à 06h45, 10h00 et 11h40, et redescend à 08h30, 11h50 et 14h15. Le billet adulte coûte 12 € l'aller ou 20 € l'aller-retour, payé à bord ; les places se réservent au 291 705 555."
       }
     },
     {
@@ -143,7 +143,7 @@ const CONFIG = {
  "name": "Retour du Pico Ruivo sans voiture : taxi après le PR1",
  "description": "Le PR1 finit à Achada do Teixeira, sans bus. Les taxis de Santana vous y prennent, aussi vers votre voiture au Pico do Arieiro. Organisez le retour.",
  "inLanguage": "fr",
- "dateModified": "2026-11-21T19:47+00:00",
+ "dateModified": "2026-11-30T09:22+00:00",
  "isPartOf": {
   "@id": "https://levadinho-madeira.com/#website"
  },
@@ -333,7 +333,7 @@ a.tname:hover{text-decoration:underline}
   <div class="tbl"><table class="dt">
     <thead><tr><th>Votre situation</th><th>Plan</th><th>Coût</th></tr></thead>
     <tbody>
-      <tr><td>Sans voiture, 3–4 personnes ou petit budget</td><td>Bus jusqu'au Pico do Areeiro (06h00 depuis Funchal) + un taxi réservé pour vous reprendre à Achada do Teixeira</td><td>3 € par personne en bus + taxi : demandez un devis (taxi au compteur)</td></tr>
+      <tr><td>Sans voiture, 3–4 personnes ou petit budget</td><td>Bus jusqu'au Pico do Areeiro (06h00 depuis Funchal) + un taxi réservé pour vous reprendre à Achada do Teixeira</td><td>12 € par personne en bus + taxi : demandez un devis (taxi au compteur)</td></tr>
       <tr><td>Sans voiture, 1–2 personnes</td><td>Navette partagée pour randonneurs : dépose à l'Areeiro, reprise à Achada</td><td>Demandez un devis ; billet du sentier généralement en sus</td></tr>
       <tr><td>Groupe jusqu'à 8</td><td>Transfert privé : dépose à l'Areeiro, reprise à Achada</td><td>Demandez un devis</td></tr>
       <tr><td>Votre propre voiture</td><td>Se garer au Pico do Areeiro, taxi d'Achada jusqu'à la voiture</td><td>parking pour la journée : jusqu'à 20 € (parking supérieur) ou 5 € (inférieur) + taxi : demandez un devis (taxi au compteur)</td></tr>
@@ -344,21 +344,23 @@ a.tname:hover{text-decoration:underline}
 
 <section id="bus">
   <h2>Le bus pour le Pico do Areeiro (le départ seulement)</h2>
-  <p>Horários do Funchal assure un service « Pico do Areeiro » tous les jours sauf le 25 décembre. Il dessert le <b>départ</b> du PR1, pas Achada do Teixeira : il ne règle donc que la moitié du problème.</p>
+  <p>Horários do Funchal assure un service « Pico do Areeiro » tous les jours sauf le 25 décembre. Il dessert le <b>départ</b> du PR1, pas Achada do Teixeira : il ne règle donc que la moitié du problème. L'exploitant a des horaires différents en été et en hiver ; voici l'horaire en vigueur.</p>
   <div class="tbl"><table class="dt">
-    <thead><tr><th>Horaire d'hiver (jusqu'au 27 mars 2027)</th><th>Matin</th><th>Après-midi</th></tr></thead>
+    <thead><tr><th>Tous les jours sauf le 25 décembre</th><th>1er bus</th><th>2e bus</th><th>3e bus</th></tr></thead>
     <tbody>
-      <tr><td>Départ de Funchal, terminus Teleférico (arrêt 4A)</td><td>06h00</td><td>13h30</td></tr>
-      <tr><td>Arrivée au Pico do Areeiro (rond-point du Radar)</td><td>06h45</td><td>14h15</td></tr>
-      <tr><td>Départ du Pico do Areeiro vers Funchal</td><td>12h15</td><td>18h00</td></tr>
+      <tr><td>Départ de Funchal, Av. Mário Soares (arrêt 1156A)</td><td>05h40</td><td>08h30</td><td>10h15</td></tr>
+      <tr><td>Terminus Teleférico (arrêt 4A)</td><td>06h00</td><td>09h00</td><td>10h40</td></tr>
+      <tr><td>Arrivée au Pico do Areeiro (rond-point du Radar)</td><td>06h45</td><td>10h00</td><td>11h40</td></tr>
+      <tr><td>Départ du Pico do Areeiro vers Funchal</td><td>08h30</td><td>11h50</td><td>14h15</td></tr>
+      <tr><td>Retour à l'Av. Mário Soares</td><td>09h45</td><td>13h05</td><td>15h30</td></tr>
     </tbody>
   </table></div>
   <ul>
-    <li><b>Tarif : 3,00 € le trajet</b>, payé à bord ; les autres titres de transport ne sont pas acceptés. 31 places.</li>
-    <li><b>Réservation des places uniquement par téléphone : 291 705 555</b>, de 7 à 2 jours ouvrés avant le trajet (lun.–jeu. 08h30–12h30 et 14h00–18h00, ven. 08h30–12h30 et 14h00–17h00). Soyez à l'arrêt 15 minutes avant le départ.</li>
-    <li><b>Navette du sommet</b> entre l'arrêt CAM Florestal das Serras de Santo António, le parking du Pico do Areeiro et le rond-point du Radar : toutes les 15 minutes, 06h40–12h15 et 14h10–18h00, 1,20 €, à partir de 4 passagers.</li>
+    <li><b>Billets</b>, vendus uniquement à bord (espèces ou carte ; les autres titres de transport ne sont pas acceptés) : adulte 12 € l'aller, 20 € l'aller-retour ; enfant de 6 à 12 ans 6 € / 12 € ; duo (2 personnes) 20 € / 35 € ; famille ou groupe de 5 personnes 50 € / 90 €. Gratuit jusqu'à 5 ans. L'aller-retour n'est valable que le jour de l'achat.</li>
+    <li><b>Réservation des places uniquement par téléphone : 291 705 555</b>, de 7 à 2 jours ouvrés avant le trajet (lun.–jeu. 08h30–12h30 et 14h00–18h00, ven. 08h30–12h30 et 14h00–17h00, sauf jours fériés), et seulement aux deux arrêts de départ, Av. Mário Soares et Pico do Areeiro. Soyez à l'arrêt 15 minutes avant le départ. Le bus peut ne pas circuler par mauvais temps ou si la route est fermée.</li>
+    <li><b>Navette du sommet</b> entre l'arrêt CAM Florestal das Serras de Santo António, le parking du Pico do Areeiro et le rond-point du Radar : toutes les 15 minutes, 06h40–08h30 et 09h50–14h15, 2,00 € le trajet (adulte ou enfant), à partir de 4 passagers.</li>
   </ul>
-  <p>L'arrivée à 06h45 précède le lever du soleil toute l'année (de justesse en juin et juillet). Elle convient pour un départ au lever du soleil, ou pour un aller-retour à Pedra Rija avec le bus de 12h15 pour redescendre. Pour la traversée complète, il faut toujours quelqu'un pour vous reprendre à Achada. Plus d'infos : <a class="plain" href="/fr/pr1-sunrise-transport/">transport au lever du soleil vers le Pico do Areeiro</a>.</p>
+  <p>L'arrivée à 06h45 précède le lever du soleil toute l'année (de justesse en juin et juillet). Elle convient pour un départ au lever du soleil, ou pour un aller-retour à Pedra Rija : montée à 06h45 et descente par le bus de 08h30 ou de 11h50, ou montée à 10h00 et descente à 11h50 ou 14h15. Le dernier bus redescend à 14h15. Pour la traversée complète, il faut toujours quelqu'un pour vous reprendre à Achada. Plus d'infos : <a class="plain" href="/fr/pr1-sunrise-transport/">transport au lever du soleil vers le Pico do Areeiro</a>.</p>
 </section>
 
 <section id="taxi">
@@ -430,11 +432,11 @@ a.tname:hover{text-decoration:underline}
 <section id="faq" class="faq">
   <h2>Questions</h2>
   <h3>Y a-t-il un bus depuis Achada do Teixeira ?</h3>
-  <p>Non. Aucun bus régulier ne dessert Achada do Teixeira ; les bus les plus proches sont en bas, à Santana. Le seul bus public du secteur est le service Pico do Areeiro de Horários do Funchal (3 €), qui dessert le départ du PR1, pas l'arrivée. Prévoyez un taxi ou une navette pour vous reprendre.</p>
+  <p>Non. Aucun bus régulier ne dessert Achada do Teixeira ; les bus les plus proches sont en bas, à Santana. Le seul bus public du secteur est le service Pico do Areeiro de Horários do Funchal (12 € l'aller simple), qui dessert le départ du PR1, pas l'arrivée. Prévoyez un taxi ou une navette pour vous reprendre.</p>
   <h3>Combien coûte un taxi d'Achada do Teixeira au Pico do Areeiro ou à Funchal ?</h3>
   <p>Il n'y a pas de prix fixe par trajet. Les taxis facturent au compteur, selon le tarif officiel fixé par l'autorité régionale des transports (IMT-RAM) avec les associations de taxis, en vigueur depuis le 1er janvier 2026 ; la nuit, le week-end et les jours fériés, c'est plus cher. Demandez un devis en réservant, et réservez à l'avance pour une heure fixe ; Táxis Santana répond au <a href="tel:+351291572540">+351 291 572 540</a> (numéro des panneaux de départ de l'IFCN).</p>
   <h3>Y a-t-il un bus pour le Pico do Areeiro ?</h3>
-  <p>Oui. Le service Pico do Areeiro de Horários do Funchal part de Funchal (terminus Teleférico) à 06h00 et 13h30 tous les jours sauf le 25 décembre, arrive à 06h45 et 14h15, et redescend à 12h15 et 18h00. Le trajet coûte 3,00 €, payé à bord ; les places se réservent au 291 705 555.</p>
+  <p>Oui. Le service Pico do Areeiro de Horários do Funchal part de Funchal (terminus Teleférico) à 06h00, 09h00 et 10h40 tous les jours sauf le 25 décembre, arrive à 06h45, 10h00 et 11h40, et redescend à 08h30, 11h50 et 14h15. Le billet adulte coûte 12 € l'aller ou 20 € l'aller-retour, payé à bord ; les places se réservent au 291 705 555.</p>
   <h3>Peut-on revenir à pied du Pico Ruivo au Pico do Areeiro ?</h3>
   <p>Non. Depuis la réouverture du 1er mai 2026, l'itinéraire complet est à sens unique, Pico do Areeiro → Pico Ruivo. Seule la section Areeiro ↔ Pedra Rija (1,2 km) est à double sens. Depuis le Pico Ruivo, on descend par le PR1.2 jusqu'à Achada do Teixeira.</p>
   <h3>Combien coûte une navette partagée pour randonneurs ?</h3>

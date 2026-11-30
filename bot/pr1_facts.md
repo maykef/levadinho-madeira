@@ -62,17 +62,27 @@ Compiled 2026-09-26, brought in line with the verified research in seo_research/
   responsible for the return to Pico do Areeiro." Plan the return before you start; phone
   signal is patchy.
 - **Public bus Funchal ↔ Pico do Areeiro** (operator Horários do Funchal, service "Pico do
-  Areeiro", https://www.horariosdofunchal.pt/index.php/viajar/pico-do-areeiro, checked 30 Sep 2026):
-  - Runs every day, including weekends and holidays, except 25 December.
-  - Up: leaves the Teleférico terminus stop in Funchal (Teleférico-Término 4A) at **06:00** and
-    **13:30**, and reaches Pico do Areeiro (roundabout by the Radar) at **06:45** and **14:15**.
-  - Down: leaves Pico do Areeiro at **12:15** and **18:00** (winter timetable, until 27 Mar 2027; the last
-    trip is 19:00 in summer).
-  - Fare **€3.00 per trip**, paid on board. 31 seats.
+  Areeiro", https://www.horariosdofunchal.pt/index.php/viajar/pico-do-areeiro, new service checked 30 Nov 2026):
+  - Runs every day, including weekends and holidays, except 25 December. The operator says summer and
+    winter timetables differ; it may not run in bad weather or when the road is closed.
+  - Up: three runs. Leaves AV M Soares at **05:40 / 08:30 / 10:15**, Marina 05:55 / 08:53 / 10:34,
+    the Teleférico terminus stop (Teleférico-Término 4A) **06:00 / 09:00 / 10:40**, and reaches Pico do
+    Areeiro (roundabout by the Radar) at **06:45 / 10:00 / 11:40**.
+  - Down: leaves Pico do Areeiro (Radar roundabout) at **08:30 / 11:50 / 14:15**; Alfândega 09:18 /
+    12:38 / 15:03; AV M Soares 09:45 / 13:05 / 15:30. **The last bus down is 14:15.** There is no
+    afternoon run.
+  - Fares, bought on board only (cash or card; no other transport tickets accepted): adult **€12 one
+    way / €20 return**; child 6–12 €6 / €12; double (2 people) €20 / €35; family/group (5 people)
+    €50 / €90; children up to 5 free. A return ticket is valid only on the day it is issued.
   - Seat reservation by phone only, **291 705 555**, from 7 to 2 working days before the trip
-    (Mon–Thu 08:30–12:30 and 14:00–18:00, Fri 08:30–12:30 and 14:00–17:00). With a reservation,
-    be at the stop 15 min before departure.
-  - It fits the Pedra Rija out-and-back (up 06:45, down 12:15), or getting TO the start of the
+    (Mon–Thu 08:30–12:30 and 14:00–18:00, Fri 08:30–12:30 and 14:00–17:00, not on holidays), and only
+    from the departure stops (AV M Soares and Pico do Areeiro). With a reservation, be at the stop
+    15 min before departure.
+  - Summit shuttle CAM Florestal das Serras de Santo António – Parque Pico do Areeiro – Radar
+    roundabout: every 15 min, 06:40–08:30 and 09:50–14:15, **€2.00** per trip (adult or child), on
+    board, leaves with at least 4 passengers.
+  - It fits the Pedra Rija out-and-back (up 06:45 → down 08:30 or 11:50; or up 10:00 → down 11:50 or
+    14:15), or getting TO the start of the
     full walk without a car.
 - **No bus serves Achada do Teixeira**, where the full walk ends. The public bus cannot bring
   you back from a full traverse.

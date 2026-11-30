@@ -93,22 +93,30 @@ FEES = [
      "every IFCN classified trail",
      {"max_eur": 2500.00, "note": "An administrative offence (Portaria 801/2025 art. 10; DLR 24/2022/M art. 13). Entering a closed trail carries the same range. Never say 'up to €250'."},
      "dlr_24_2022"),
-    ("bus_areeiro", 3.00, L("Public bus Funchal ↔ Pico do Areeiro, per trip", "Autocarro Funchal ↔ Pico do Areeiro, por viagem",
-                            "Bus Funchal ↔ Pico do Areeiro, par trajet", "Bus Funchal ↔ Pico do Areeiro, pro Fahrt",
-                            "Autobus Funchal ↔ Pico do Areeiro, za przejazd"),
-     "Horários do Funchal Pico do Areeiro service", {"note": "Paid on board, in cash or by card; carry cash in case the card machine isn't working (Levadinho's guide). 31 seats. Seat reservation by phone only, 291 705 555, 7 to 2 working days before."},
+    ("bus_areeiro", 12.00, L("Public bus Funchal ↔ Pico do Areeiro, adult one way", "Autocarro Funchal ↔ Pico do Areeiro, adulto, ida",
+                            "Bus Funchal ↔ Pico do Areeiro, adulte, aller simple", "Bus Funchal ↔ Pico do Areeiro, Erwachsene, einfache Fahrt",
+                            "Autobus Funchal ↔ Pico do Areeiro, dorosły, w jedną stronę"),
+     "Horários do Funchal Pico do Areeiro service", {"return_eur": 20.00, "child_6_12_eur": [6.00, 12.00], "double_2_people_eur": [20.00, 35.00], "family_group_5_people_eur": [50.00, 90.00], "note": "Prices one way / return; children up to 5 free; a return ticket is valid only on the day of issue. Bought on board only, cash or card; carry cash in case the card machine isn't working (Levadinho's guide). Seat reservation by phone only, 291 705 555, 7 to 2 working days before, only from the departure stops (AV M Soares, Pico do Areeiro). Summit shuttle CAM Florestal – Parque Pico do Areeiro – Radar roundabout: every 15 min 06:40–08:30 and 09:50–14:15, €2.00 per trip, leaves with at least 4 passengers."},
      "horarios_funchal_areeiro"),
 ]
 
-# The PR1 bus (Horários do Funchal, "Pico do Areeiro" service): daily except 25 December. The 19:00 down is 18:00
-# in the winter timetable (25 Oct 2026 – 27 Mar 2027).
+# The PR1 bus (Horários do Funchal, "Pico do Areeiro" service): daily except 25 December. New service from 1 Dec 2026
+# (operator page checked 30 Nov 2026): 3 runs up, 3 down, last down 14:15; the operator says summer and winter differ.
 AREEIRO_BUS = [
     # dep, arr, from, to, leg, valid_from, valid_to
-    ("06:00", "06:45", "Funchal (Teleférico-Término 4A)", "Pico do Areeiro (Radar roundabout)", "there", None, None),
-    ("13:30", "14:15", "Funchal (Teleférico-Término 4A)", "Pico do Areeiro (Radar roundabout)", "there", None, None),
-    ("12:15", None, "Pico do Areeiro (Radar roundabout)", "Funchal", "back", None, None),
-    ("19:00", None, "Pico do Areeiro (Radar roundabout)", "Funchal", "back", None, "2026-10-24"),
-    ("18:00", None, "Pico do Areeiro (Radar roundabout)", "Funchal", "back", "2026-10-25", "2027-03-27"),
+    ("06:00", "06:45", "Funchal (Teleférico-Término 4A)", "Pico do Areeiro (Radar roundabout)", "there", None, "2026-11-30"),
+    ("13:30", "14:15", "Funchal (Teleférico-Término 4A)", "Pico do Areeiro (Radar roundabout)", "there", None, "2026-11-30"),
+    ("12:15", None, "Pico do Areeiro (Radar roundabout)", "Funchal", "back", None, "2026-11-30"),
+    ("18:00", None, "Pico do Areeiro (Radar roundabout)", "Funchal", "back", "2026-10-25", "2026-11-30"),
+    ("05:40", "06:45", "Funchal (AV M Soares)", "Pico do Areeiro (Radar roundabout)", "there", "2026-12-01", None),
+    ("06:00", "06:45", "Funchal (Teleférico-Término 4A)", "Pico do Areeiro (Radar roundabout)", "there", "2026-12-01", None),
+    ("08:30", "10:00", "Funchal (AV M Soares)", "Pico do Areeiro (Radar roundabout)", "there", "2026-12-01", None),
+    ("09:00", "10:00", "Funchal (Teleférico-Término 4A)", "Pico do Areeiro (Radar roundabout)", "there", "2026-12-01", None),
+    ("10:15", "11:40", "Funchal (AV M Soares)", "Pico do Areeiro (Radar roundabout)", "there", "2026-12-01", None),
+    ("10:40", "11:40", "Funchal (Teleférico-Término 4A)", "Pico do Areeiro (Radar roundabout)", "there", "2026-12-01", None),
+    ("08:30", "09:45", "Pico do Areeiro (Radar roundabout)", "Funchal (AV M Soares)", "back", "2026-12-01", None),
+    ("11:50", "13:05", "Pico do Areeiro (Radar roundabout)", "Funchal (AV M Soares)", "back", "2026-12-01", None),
+    ("14:15", "15:30", "Pico do Areeiro (Radar roundabout)", "Funchal (AV M Soares)", "back", "2026-12-01", None),
 ]
 
 ISLAND_TAXIS = [

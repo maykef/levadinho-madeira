@@ -72,14 +72,23 @@ def gardencable(t):
 
 
 def hfbus(t):
-    fare = re.search(r"3,00\s*€", t) and "3,00"
-    shuttle = re.search(r"1,20\s*€", t) and "1,20"
-    # last trip down: 19:00 in summer, 18:00 in winter (25 Oct–27 Mar; scripts/season_switch.py moves the pages)
-    times = [x for x in ("06:00", "06:45", "13:30", "14:15", "12:15") if x in t] + \
-            [x for x in ("18:00", "19:00") if re.search(rf"{x}\s*(?:a\))?\s*-\s*Pico do Areeiro", t)]
-    if not (fare and shuttle and len(times) == 6):
+    # New service from 1 Dec 2026: three runs up and down, fares one way / return per ticket type, shuttle €2.
+    # Returns None (alarm) unless every figure the pages state is found on the operator's page.
+    t = re.sub(r"[\xa0\s]+", " ", t)
+    def two(label):
+        m = re.search(label + r"[^€]{0,40}?(\d+,\d\d)\s*€\s*(\d+,\d\d)\s*€", t)
+        return m and f"{m.group(1)}/{m.group(2)}"
+    adult, child, double, family = two(r"Adulto"), two(r"Criança"), two(r"Duplo"), two(r"Familiar")
+    shuttle = re.search(r"Preço do bilhete[^€]{0,40}?(\d+,\d\d)\s*€", t)
+    up = re.search(r"(\d\dh\d\d) \| (\d\dh\d\d) \| (\d\dh\d\d) - Pico do Areeiro - rotunda junto ao Radar Descidas:", t)
+    down = re.search(r"Descidas: (\d\dh\d\d) \| (\d\dh\d\d) \| (\d\dh\d\d) - Pico do Areeiro", t)
+    tel = re.search(r"(\d\dh\d\d) \| (\d\dh\d\d) \| (\d\dh\d\d) - Tel.f.rico-T.rmino", t)
+    sh = re.search(r"entre as (\d\dh\d\d) e as (\d\dh\d\d) e entre as (\d\dh\d\d) e as (\d\dh\d\d)", t)
+    if not all((adult, child, double, family, shuttle, up, down, tel, sh)):
         return None
-    return {"fare": fare, "shuttle": shuttle, "times": ",".join(times)}
+    return {"adult": adult, "child": child, "double": double, "family5": family, "shuttle": shuttle.group(1),
+            "teleferico_up": ",".join(tel.groups()), "summit_arr": ",".join(up.groups()),
+            "summit_dep": ",".join(down.groups()), "shuttle_hours": "-".join(sh.groups())}
 
 
 CHECKS = [
