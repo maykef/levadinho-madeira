@@ -32,9 +32,16 @@ class Parsers(unittest.TestCase):
 
     def test_hfbus(self):
         got = cp.hfbus(fx("hfbus"))
-        self.assertEqual(got["fare"], "3,00")
-        self.assertEqual(got["shuttle"], "1,20")
-        self.assertEqual(got["times"], "06:00,06:45,13:30,14:15,12:15,19:00")
+        # new service from 1 Dec 2026 (fixture fetched 2026-11-30)
+        self.assertEqual(got["adult"], "12,00/20,00")
+        self.assertEqual(got["child"], "6,00/12,00")
+        self.assertEqual(got["double"], "20,00/35,00")
+        self.assertEqual(got["family5"], "50,00/90,00")
+        self.assertEqual(got["shuttle"], "2,00")
+        self.assertEqual(got["teleferico_up"], "06h00,09h00,10h40")
+        self.assertEqual(got["summit_arr"], "06h45,10h00,11h40")
+        self.assertEqual(got["summit_dep"], "08h30,11h50,14h15")
+        self.assertEqual(got["shuttle_hours"], "06h40-08h30-09h50-14h15")
 
     def test_redesign_is_detected(self):
         self.assertIsNone(cp.carreiros("a page without the price cards"))
