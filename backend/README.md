@@ -27,7 +27,7 @@ restart. vLLM must run with `--enable-auto-tool-choice --tool-call-parser qwen3_
 | `fee` | fees | `seed.py` |
 | `fact` | facts | `bot/pr1_facts.md` bullets (the "Not confirmed" section is stored with `confirmed=false` and never returned), `seed.py` transport rules, the bus sentences of `scripts/gen_bus.py` (5 languages) |
 | `transport` | transport | taxi table in `bot/transport_facts.md` (IFCN panels) + `seed.py` |
-| `bus_trip` | bus | `scripts/gen_bus.py` `TRAILS` + `gen_bus_hub.py` `EXTRA` + the PR1 Areeiro bus in `seed.py` |
+| `bus_trip` | bus | `scripts/gen_bus.py` `TRAILS` + `gen_bus_hub.py` `EXTRA` + the PR1 Areeiro bus in `seed.py` + the transcribed line sheets (`seo_research/facts/bus/*.json`, one row per ordered stop pair of a printed trip). Since 2026-12-02: times printed "06h00" are read; stops are stored under one full name (`stop_name()`: "Ponta Sol" → "Ponta do Sol", "Rª Brava (2)" → "Ribeira Brava"), since `bus()` matches by substring; a SUSPECT note drops only the stops it names; Rodoeste trips get their new number in `new_line` (`rodoeste_new()`, SIGA renumbering) only when the trip's stops settle it, else NULL. Re-run `python3 backend/load.py bus` after any sheet change |
 | `doc` | docs | site pages in 5 languages (via `bot/build_kb.py`'s text extraction), split at headings; `pr1_facts.md` sections. Postgres full-text search |
 | `forecast` | forecast (daily) | `reports/camtest/forecasts/*.json` (fog test, local) |
 | `place` | places (daily) | `funchal.json` places + lidos (opening rules in `scripts/update_funchal.py`; the cable car row carries the Monte rule and the last buses down) |

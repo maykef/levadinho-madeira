@@ -267,7 +267,90 @@ SHEET_DAYS = {"daily": [("daily", None)], "mon_fri": [("mon_fri", None)], "sat":
               "mon_fri_school": [("mon_fri", "school term only")],
               "mon_fri_school_period": [("mon_fri", "school term only")],
               "mon_sat": [("mon_fri", None), ("sat", None)]}
-_SHEET_TIME = re.compile(r"^(\d{1,2})[:.](\d{2})\s*(.*)$")
+_SHEET_TIME = re.compile(r"^(\d{1,2})[:.hH](\d{2})\s*(.*)$")   # "06:00", "06.00" and "06h00" (2 Dec: 100/115/163 print "h" and loaded 0 rows)
+
+# 2 Dec 2026: the sheets print abbreviations ("Ponta Sol", "Rª Brava", "Cª Lobos"), and bus() matches by substring, so
+# "Ponta do Sol" missed line 142 and "Ribeira Brava" missed every Rodoeste sheet. Stops are stored under one full name.
+_STOP_STRIP = re.compile(r"\s+(ER \d+|\((\d|Partida|Igreja|Salão|2nd column)\)|\(\d\)|[ab]\))\s*$")
+_STOP_WORDS = [(r"^Rª ", "Ribeira "), (r"^Qª Grande$", "Quinta Grande"), (r"^Qta\. ", "Quinta "),
+               (r"^Estreito (Cª|C\.) ?[Ll]obos$", "Estreito de Câmara de Lobos"), (r"^(Cª|C\.) ?Lobos$", "Câmara de Lobos"),
+               (r"^Ponta Sol$", "Ponta do Sol"), (r"^Madalena Mar$", "Madalena do Mar"), (r"^(Paúl|Pául|Paul|Paúl do) ?(do )?Mar$", "Paul do Mar"),
+               (r"^Jardim Mar$", "Jardim do Mar"), (r"^Lugar Baixo$", "Lugar de Baixo"), (r"^Ponta Pargo$", "Ponta do Pargo"),
+               (r"^Fajã Ovelha$", "Fajã da Ovelha"), (r"^Arco Calheta$", "Arco da Calheta"), (r"^Estreito Calheta$", "Estreito da Calheta"),
+               (r"^Estrela Calheta$", "Estrela da Calheta"), (r"^Vila Calheta$", "Vila da Calheta"), (r"^Fajã Calheta$", "Fajã da Calheta"),
+               (r"^C\. ?S(\.|[aá]?[uú]de) Calheta$", "Centro de Saúde da Calheta"), (r"^Achadas Cruz$", "Achadas da Cruz"),
+               (r"^Santa P\.Moniz$", "Santa (Porto Moniz)"), (r"^Arco (de )?(São|S\.) Jorge$", "Arco de São Jorge"), (r"^F\. Penedo$", "Fajã do Penedo"),
+               (r"^Fajã Penedo$", "Fajã do Penedo"), (r"^P\. Delgada$", "Ponta Delgada"), (r"^P\. ?Cruz.*$", "Porto da Cruz"),
+               (r"^Serra Água$", "Serra de Água"), (r"^Ribeira Janela$", "Ribeira da Janela"), (r"^S\. Roque do Faial$", "São Roque do Faial"),
+               (r"^St\. Cruz$", "Santa Cruz"), (r"^S\.Serra$", "Santo da Serra"), (r"^J\. Serra$", "Jardim da Serra"), (r"^R\.Machico$", "Ribeira de Machico"),
+               (r"^Rot\. Ledo$", "Rotunda do Ledo"), (r"^Ach\. Castanheiro$", "Achada do Castanheiro"), (r"^Túnel Encum\.$", "Túnel da Encumeada"),
+               (r"^L\. São João$", "Lombada de São João"), (r"^Levada Poiso$", "Levada do Poiso"), (r"^Estreito C\.Lobos$", "Estreito de Câmara de Lobos")]
+
+
+def stop_name(raw):
+    """A printed stop name → the one full name stored in kb.bus_trip (suffixes like 'ER 222', '(1)', '(Partida)' dropped)."""
+    s = raw.strip()
+    while True:
+        t = _STOP_STRIP.sub("", s)
+        if t == s:
+            break
+        s = t
+    for pat, rep in _STOP_WORDS:
+        s = re.sub(pat, rep, s)
+    return s
+
+
+# 2 Dec 2026: Rodoeste's new line numbers (SIGA line pages, "Nova numeração e denominação das carreiras"). One old line has
+# several new numbers by direction and route, so a trip gets one only when its own stops settle it; otherwise new_line stays
+# NULL (the bot must not guess: on 2 Dec it called 4/8/142 "new numbers").
+_SLOW = {"Campanário", "Quinta Grande", "Câmara de Lobos", "Estreito de Câmara de Lobos"}
+
+
+def rodoeste_new(line, stops, obs):
+    """(line, new_line) for one Rodoeste trip; stops = its timed stops in order, full names."""
+    if " / " in line:                       # route field already "6 / 300" (one printed "139 / 353,")
+        a, b = line.split(" / ", 1)
+        return a.strip(), b.strip(" ,;")
+    if line.startswith("146 → 115"):        # 115 sheet: Funchal 16h30 runs as 146 to Ribeira Brava, then 115
+        return "115", "370"
+    if line in ("380", "381"):              # sheet 80 keyed by the new numbers
+        return "80", line
+    out, back = stops[0] == "Funchal", stops[-1] == "Funchal"
+    fast = "VIA RÁPIDA" in obs.upper() or not (_SLOW & set(stops))
+    pick = lambda o, b: o if out else (b if back else None)
+    if line == "8":
+        return line, pick("328", "329")
+    if line == "80":
+        return line, pick("380", "381")
+    if line == "115":
+        return line, pick("370", "371")
+    if line in ("100", "150", "163"):
+        return line, {"100": "220", "150": "250", "163": "263"}[line]
+    if line == "4":
+        return line, pick("320" if fast else "322", "321" if fast else "323")
+    if line == "107":
+        return line, pick("372", "379" if "Madalena do Mar" in stops else "373")
+    if line == "146":
+        if not (out or back):
+            return line, "336" if stops[0] == "Ribeira Brava" else ("337" if stops[-1] == "Ribeira Brava" else None)
+        if "Monte" in stops and not fast:
+            return line, pick("334", "335")
+        return line, pick("326" if fast else "324", "327" if fast else "325")
+    if line == "142":
+        if "Madalena do Mar" in stops:
+            return line, pick("398", "399")
+        if "Vila da Calheta" in stops:
+            return line, pick("396", "397")
+        return line, None                   # 390-395: "via Canhas" vs "via Canhas e Calheta" not settled by the stops
+    if line == "6":
+        end = stops[-1] if out else (stops[0] if back else None)
+        if end == "São Vicente":
+            return line, pick("300" if fast else "302", "301" if fast else "303")
+        if end == "Arco de São Jorge":
+            return line, pick("310" if fast else "304", "311" if fast else "305")
+        if end == "Boaventura" and not fast:
+            return line, pick("306", "307")
+    return line, None
 
 
 def load_bus_sheets():
@@ -300,10 +383,18 @@ def load_bus_sheets():
                     continue
                 for days, extra_mark in SHEET_DAYS.get(daykey, []):
                     for t in trips:
-                        if not isinstance(t, dict) or "SUSPECT" in (t.get("obs") or ""):
+                        if not isinstance(t, dict):
+                            continue
+                        # 2 Dec: a SUSPECT note drops only the stops it names (it used to drop the whole trip, e.g. the
+                        # 15:00 Ponta do Sol → Funchal 142 lost over a doubtful Calheta cell); a SUSPECT naming no stop drops the trip
+                        sus = " ".join((t.get("obs") or "").split("SUSPECT:")[1:])
+                        bad = {st for st in (t.get("times") or {}) if sus and st in sus}
+                        if sus and not bad:
                             continue
                         timed = []
                         for stop, raw in (t.get("times") or {}).items():
+                            if stop in bad:
+                                continue
                             m = _SHEET_TIME.match(str(raw).strip())
                             if m:
                                 marks = [legend.get(x.strip("()"), x.strip("()"))
@@ -312,15 +403,20 @@ def load_bus_sheets():
                         timed.sort(key=lambda x: stop_order.index(x[0]) if x[0] in stop_order else 99)
                         line = str(t.get("route") or line_default)
                         obs = (t.get("obs") or "").strip()
+                        new_no = None
+                        if op == "Rodoeste" and timed:
+                            line, new_no = rodoeste_new(line, [stop_name(x[0]) for x in timed], obs)
                         base_marks = ([extra_mark] if extra_mark else []) + ([obs] if obs else [])
                         if len(timed) >= 2:
                             for i in range(len(timed) - 1):
                                 for j in range(i + 1, len(timed)):
-                                    rows.append((op, line, None, timed[i][0], timed[j][0], timed[i][1], timed[j][1],
+                                    if stop_name(timed[i][0]) == stop_name(timed[j][0]):   # Ribeira Brava (1) → (2)
+                                        continue
+                                    rows.append((op, line, new_no, stop_name(timed[i][0]), stop_name(timed[j][0]), timed[i][1], timed[j][1],
                                                  days, base_marks + timed[i][2], None, None, None, None, None,
                                                  "siga", checked))
                         elif timed and stop_order and timed[0][0] != stop_order[-1]:
-                            rows.append((op, line, None, timed[0][0], stop_order[-1], timed[0][1], None,
+                            rows.append((op, line, new_no, stop_name(timed[0][0]), stop_name(stop_order[-1]), timed[0][1], None,
                                          days, base_marks + timed[0][2], None, None, None, None, None,
                                          "siga", checked))
     return rows
