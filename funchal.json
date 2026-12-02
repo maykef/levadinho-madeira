@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-01T16:53+00:00",
+ "stamp": "2026-12-02T22:25+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-01",
-   "type": "holiday",
-   "holiday": "Restauração da Independência",
-   "bus": "sunday",
-   "sunrise": "07:51",
-   "sunset": "18:02",
-   "weather": {
-    "tmin": 18,
-    "tmax": 22,
-    "rain": 60,
-    "wtype": 2,
-    "uv": 3.0
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-02",
    "type": "weekday",
@@ -187,9 +171,28 @@
    "sunset": "18:03",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-15",
+   "type": "weekday",
+   "holiday": null,
+   "bus": "weekday",
+   "sunrise": "08:02",
+   "sunset": "18:03",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
+  {
+   "title": "Show – Natal Rock Stars",
+   "venue": "",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/show-natal-rock-stars/",
+   "src": "eventsmadeira.com"
+  },
   {
    "title": "Christmas Traditional Nights",
    "venue": "",
@@ -197,6 +200,15 @@
    "end": "2026-12-23",
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/christmas-traditional-nights/",
+   "src": "eventsmadeira.com"
+  },
+  {
+   "title": "MINUIT – Circus Arts Shows",
+   "venue": "",
+   "start": "2026-12-10",
+   "end": "2026-12-12",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/minuit-circus-arts-shows/",
    "src": "eventsmadeira.com"
   },
   {
@@ -224,6 +236,15 @@
    "end": "2026-12-15",
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/madeira-camerata-concert-ocm/",
+   "src": "eventsmadeira.com"
+  },
+  {
+   "title": "Atlântico String Quartet Concert | OCM",
+   "venue": "",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/atlantico-string-quartet-concert-ocm/",
    "src": "eventsmadeira.com"
   }
  ],
@@ -1331,8 +1352,8 @@
   "url": "https://frentemarfunchal.pt/mobilidade-2/parquimetros/"
  },
  "ok": {
-  "weather": true,
-  "sea": true,
+  "weather": false,
+  "sea": false,
   "fair": true,
   "events": true,
   "lidos": true,
