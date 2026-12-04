@@ -1,47 +1,7 @@
 {
- "stamp": "2026-12-02T22:25+00:00",
+ "stamp": "2026-12-04T01:38+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-02",
-   "type": "weekday",
-   "holiday": null,
-   "bus": "weekday",
-   "sunrise": "07:52",
-   "sunset": "18:02",
-   "weather": {
-    "tmin": 18,
-    "tmax": 22,
-    "rain": 37,
-    "wtype": 2,
-    "uv": 3.0
-   },
-   "fair": null
-  },
-  {
-   "date": "2026-12-03",
-   "type": "weekday",
-   "holiday": null,
-   "bus": "weekday",
-   "sunrise": "07:53",
-   "sunset": "18:02",
-   "weather": {
-    "tmin": 16,
-    "tmax": 22,
-    "rain": 0,
-    "wtype": 3,
-    "uv": 2.8
-   },
-   "fair": {
-    "theme": "antiques",
-    "pt": "Antiguidades e Alfarrabista",
-    "hours": [
-     "09:00",
-     "17:00"
-    ],
-    "url": "https://mercados.funchal.pt/feiras-tematicas-novembro-2026-mercado-dos-lavradores-2/"
-   }
-  },
   {
    "date": "2026-12-04",
    "type": "weekday",
@@ -51,9 +11,9 @@
    "sunset": "18:02",
    "weather": {
     "tmin": 16,
-    "tmax": 23,
-    "rain": 2,
-    "wtype": 2,
+    "tmax": 22,
+    "rain": 51,
+    "wtype": 3,
     "uv": 2.8
    },
    "fair": null
@@ -66,11 +26,11 @@
    "sunrise": "07:54",
    "sunset": "18:01",
    "weather": {
-    "tmin": 16,
+    "tmin": 17,
     "tmax": 22,
-    "rain": 4,
-    "wtype": 2,
-    "uv": 3.4
+    "rain": 8,
+    "wtype": 3,
+    "uv": 3.5
    },
    "fair": null
   },
@@ -81,7 +41,13 @@
    "bus": "sunday",
    "sunrise": "07:55",
    "sunset": "18:02",
-   "weather": null,
+   "weather": {
+    "tmin": 17,
+    "tmax": 22,
+    "rain": 2,
+    "wtype": 2,
+    "uv": 3.5
+   },
    "fair": null
   },
   {
@@ -91,7 +57,13 @@
    "bus": "weekday",
    "sunrise": "07:56",
    "sunset": "18:02",
-   "weather": null,
+   "weather": {
+    "tmin": 16,
+    "tmax": 22,
+    "rain": 20,
+    "wtype": 3,
+    "uv": 2.7
+   },
    "fair": null
   },
   {
@@ -101,7 +73,13 @@
    "bus": "sunday",
    "sunrise": "07:57",
    "sunset": "18:02",
-   "weather": null,
+   "weather": {
+    "tmin": 18,
+    "tmax": 22,
+    "rain": 41,
+    "wtype": 3,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -181,18 +159,37 @@
    "sunset": "18:03",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-16",
+   "type": "weekday",
+   "holiday": null,
+   "bus": "weekday",
+   "sunrise": "08:02",
+   "sunset": "18:03",
+   "weather": null,
+   "fair": null
+  },
+  {
+   "date": "2026-12-17",
+   "type": "weekday",
+   "holiday": null,
+   "bus": "weekday",
+   "sunrise": "08:03",
+   "sunset": "18:03",
+   "weather": null,
+   "fair": {
+    "theme": "other",
+    "pt": "Espírito Natalício – Gastronomia, Moda, Bijuteria e Decoração",
+    "hours": [
+     "09:00",
+     "17:00"
+    ],
+    "url": "https://mercados.funchal.pt/feiras-tematicas-novembro-2026-mercado-dos-lavradores-2/"
+   }
   }
  ],
  "events": [
-  {
-   "title": "Show – Natal Rock Stars",
-   "venue": "",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/show-natal-rock-stars/",
-   "src": "eventsmadeira.com"
-  },
   {
    "title": "Christmas Traditional Nights",
    "venue": "",
@@ -246,14 +243,23 @@
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/atlantico-string-quartet-concert-ocm/",
    "src": "eventsmadeira.com"
+  },
+  {
+   "title": "Winter Quartet | OCM",
+   "venue": "",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/winter-quartet-ocm/",
+   "src": "eventsmadeira.com"
   }
  ],
  "sea": {
-  "date": "2026-12-01",
+  "date": "2026-12-04",
   "sst": 22,
   "wave": [
-   0.6,
-   0.7
+   0.8,
+   1.0
   ],
   "warnings": []
  },
@@ -1352,8 +1358,8 @@
   "url": "https://frentemarfunchal.pt/mobilidade-2/parquimetros/"
  },
  "ok": {
-  "weather": false,
-  "sea": false,
+  "weather": true,
+  "sea": true,
   "fair": true,
   "events": true,
   "lidos": true,
