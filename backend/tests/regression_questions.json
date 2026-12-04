@@ -385,10 +385,26 @@
    ]
   },
   {
+   "id": "nearby-ask-pr4-en",
+   "lang": "en",
+   "source": "web-pr4",
+   "q": "Is there an easier walk nearby?",
+   "must": [
+    "Levada do Barreiro \\(PR4\\), or somewhere else\\?"
+   ],
+   "must_not": [
+    "PR6\\.[123]"
+   ],
+   "note": "4 Dec real web chat on PR4: got easy trails from all over the island; now asks where first"
+  },
+  {
    "id": "nearby-pr6-8-en",
    "lang": "en",
    "source": "web-pr6-8",
-   "q": "Is there an easier walk nearby?",
+   "before": [
+    "Is there an easier walk nearby?"
+   ],
+   "q": "Yes, near there",
    "must": [
     "PR6\\.2|PR6\\.1|PR6\\.3"
    ],
@@ -396,7 +412,8 @@
     "PR11",
     "PR3\\b",
     "famil"
-   ]
+   ],
+   "note": "4 Dec: 'nearby' with no place gets a where-are-you question first; the answer to it gets the list"
   },
   {
    "id": "park-pr6-en",

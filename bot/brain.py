@@ -984,6 +984,158 @@ def walkback_question(text, hist, lang, source):
     return (WALKBACK_ASK_PR1 if pr1 else WALKBACK_ASK).get(lang, (WALKBACK_ASK_PR1 if pr1 else WALKBACK_ASK)["en"])
 
 
+# Owner, 2026-12-04: "How can it answer nearby without location?" A web-chat visitor on the PR4 page asked "Is there an
+# easier walk nearby?" and got easy trails from all over the island (three at Rabaçal). A "nearby" question that names
+# no place is answered with a question: where are you? (on a trail page: near that trail, or somewhere else?)
+NEARBY_Q = re.compile(
+    r"\bnear(by| here| me| us)\b|close (by|to here|to me|to us)|around here|in the area|not far( from here)?|"
+    r"\b(aqui )?perto( daqui| de mim)?\b|nas proximidades|nas redondezas|\bpor aqui\b|"
+    r"pr[eè]s d'ici|à proximit[ée]|dans le coin|aux alentours|pas loin|"
+    r"in der n[äa]he|hier in der n[äa]he|\bnahe(gelegen)?\b|umgebung|nicht weit|"
+    r"w pobli[żz]u|niedaleko|\bblisko\b|w okolicy", re.I)
+NEARBY_ASK_TRAIL = {
+    "en": "Near {name} ({code}), or somewhere else? Tell me the town or place.",
+    "pt": "Perto da {name} ({code}) ou noutro sítio? Diga-me a localidade ou o local.",
+    "fr": "Près de {name} ({code}), ou ailleurs ? Dites-moi la ville ou le lieu.",
+    "de": "In der Nähe von {name} ({code}) oder woanders? Nennen Sie mir den Ort.",
+    "pl": "W pobliżu {name} ({code}) czy gdzie indziej? Napisz, jaka to miejscowość lub miejsce.",
+}
+NEARBY_ASK = {
+    "en": "Where are you? Tell me the town or place.",
+    "pt": "Onde é que está? Diga-me a localidade ou o local.",
+    "fr": "Où êtes-vous ? Dites-moi la ville ou le lieu.",
+    "de": "Wo sind Sie gerade? Nennen Sie mir den Ort.",
+    "pl": "Gdzie jesteś? Napisz, jaka to miejscowość lub miejsce.",
+}
+NEARBY_LOC = {
+    "en": "Or share your location 📍",
+    "pt": "Ou partilhe a sua localização 📍",
+    "fr": "Ou partagez votre position 📍",
+    "de": "Oder teilen Sie Ihren Standort 📍",
+    "pl": "Albo udostępnij swoją lokalizację 📍",
+}
+NEARBY_TTL = 1800
+
+
+SHARED_PIN = "[The visitor shared their location"
+
+
+def is_nearby_ask(content):
+    """Our where-are-you question (a storm/closures banner may sit in front of it)."""
+    c = (content or "").strip()
+    return any(c.endswith(v) for v in list(NEARBY_ASK.values()) + list(NEARBY_UNKNOWN.values())) or any(c.endswith(v.rsplit("}", 1)[1]) for v in NEARBY_ASK_TRAIL.values())
+
+
+def nearby_question(text, hist, lang, page_trail):
+    """The where-are-you question when the visitor asks for something "nearby" and names no place (this message or
+    earlier in the chat), unless they are answering it; else None."""
+    import brain_tools
+    if SHARED_PIN in text or not NEARBY_Q.search(text) or WHERE_SAID.search(text) or PLACE_NAMED.search(text) or trails_in(text):
+        return None
+    if brain_tools.kbtools._town(text):
+        return None
+    if hist and hist[-1].get("role") == "assistant" and is_nearby_ask(hist[-1].get("content")):
+        return None
+    if page_trail and page_trail in KB["trails"]:
+        d = NEARBY_ASK_TRAIL.get(lang) or NEARBY_ASK_TRAIL["en"]
+        return d.format(name=KB["trails"][page_trail]["name"], code=page_trail)
+    return NEARBY_ASK.get(lang, NEARBY_ASK["en"])
+
+
+# The answer after the where-are-you question is built here, not by the model (dry test 2026-12-04: the model left out
+# the easy filter, wrote the distance away as the trail length, and near_trail widened to 25 km = Rabaçal from PR4).
+EASY_Q = re.compile(r"\beas(y|ier|iest)\b|f[áa]ce?i[ls]|mais f[áa]cil|facile|leicht|łatw|latw", re.I)
+YES_HERE = re.compile(r"^\W*(yes|yeah|yep|here|there|that one|this one|sim|aqui|a[íi]|oui|ici|là|ja|hier|dort|tak|tu|tam)\b", re.I)
+NEARBY_T = {
+    "en": {"head": "Open {easy}walks starting within {km} km of {origin} (straight line, closest first):",
+           "line": "• *{name}* ({code}): {dist}, {dur}, {diff}. Start {km} km from {short}.",
+           "none": "No open {easy}walk starts within {km} km of {origin}.", "easy": "easy ", "you": "you",
+           "you_head": "where you are", "Easy": "easy", "Moderate": "moderate", "Difficult": "difficult"},
+    "pt": {"head": "Percursos {easy}abertos com início a menos de {km} km de {origin} (em linha reta, do mais perto):",
+           "line": "• *{name}* ({code}): {dist}, {dur}, {diff}. Início a {km} km de {short}.",
+           "none": "Nenhum percurso {easy}aberto começa a menos de {km} km de {origin}.", "easy": "fáceis ",
+           "easy1": "fácil ", "you": "si", "you_head": "onde está", "Easy": "fácil", "Moderate": "moderado",
+           "Difficult": "difícil"},
+    "fr": {"head": "Sentiers {easy}ouverts qui partent à moins de {km} km de {origin} (à vol d'oiseau, du plus proche) :",
+           "line": "• *{name}* ({code}) : {dist}, {dur}, {diff}. Départ à {km} km de {short}.",
+           "none": "Aucun sentier {easy}ouvert ne part à moins de {km} km de {origin}.", "easy": "faciles ",
+           "easy1": "facile ", "you": "vous", "you_head": "votre position", "Easy": "facile", "Moderate": "modéré",
+           "Difficult": "difficile"},
+    "de": {"head": "Geöffnete {easy}Wege mit Start im Umkreis von {km} km um {origin} (Luftlinie, nächster zuerst):",
+           "line": "• *{name}* ({code}): {dist}, {dur}, {diff}. Start {km} km von {short}.",
+           "none": "Kein geöffneter {easy}Weg startet im Umkreis von {km} km um {origin}.", "easy": "leichte ",
+           "easy1": "leichter ", "you": "Ihnen", "you_head": "Ihren Standort", "Easy": "leicht", "Moderate": "mittel",
+           "Difficult": "schwer"},
+    "pl": {"head": "Otwarte {easy}szlaki, które zaczynają się do {km} km od {origin} (w linii prostej, od najbliższego):",
+           "line": "• *{name}* ({code}): {dist}, {dur}, {diff}. Start {km} km od {short}.",
+           "none": "Żaden otwarty {easy}szlak nie zaczyna się do {km} km od {origin}.", "easy": "łatwe ",
+           "easy1": "łatwy ", "you": "ciebie", "you_head": "twojej lokalizacji", "Easy": "łatwy", "Moderate": "umiarkowany",
+           "Difficult": "trudny"},
+}
+
+
+def nearby_answer(lat, lon, origin, short, lang, easy, exclude=None):
+    """Open trails (easy ones when asked) starting within NEAR_KM of a point, closest first, as one fixed reply."""
+    import brain_tools
+    kb = brain_tools.kbtools
+    T = NEARBY_T.get(lang) or NEARBY_T["en"]
+    res = kb.find_trails(near_lat=lat, near_lon=lon, difficulty="Easy" if easy else None, exclude=exclude,
+                         limit=8, lang=lang)
+    km = kb.NEAR_KM
+    fmt = (lambda x: f"{x:.1f}") if lang == "en" else (lambda x: f"{x:.1f}".replace(".", ","))
+    rows = res.get("trails") or []
+    if not rows:
+        return T["none"].format(easy=T.get("easy1", T["easy"]) if easy else "", km=km, origin=origin)
+    lines = [T["head"].format(easy=T["easy"] if easy else "", km=km, origin=origin)]
+    def loc(x):
+        x = x or "?"
+        if lang in ROUND_TRIP:
+            x = re.sub(r"(\d)\.(\d)", r"\1,\2", x.replace("round trip", ROUND_TRIP[lang]))
+        else:
+            x = re.sub(r"(\d),(\d)", r"\1.\2", x)
+        return x
+    for r in rows[:6]:
+        lines.append(T["line"].format(name=r["name"], code=r["code"], dist=loc(r["distance"]), dur=r["duration"] or "?",
+                                      diff=T.get(r["difficulty"] or "", (r["difficulty"] or "?").lower()),
+                                      km=fmt(r["km_from_point"]), short=short))
+    body = "\n".join(lines)
+    codes = [r["code"] for r in rows[:6]]
+    return body.rstrip() + site_links(body, codes, lang, named=codes)
+
+
+# short names that need whole-word matching (kbtools.TOWN_ALIASES matches inside words: "lido" in "válido")
+NEAR_ALIASES = {"lido": "Funchal", "sao martinho": "Funchal", "ajuda": "Funchal", "old town": "Funchal",
+                "marina": "Funchal", "sao goncalo": "Funchal", "anjos": "Ponta do Sol"}
+NEARBY_UNKNOWN = {
+    "en": "I don't know where that is. Which town is it in or near?",
+    "pt": "Não sei onde fica. Em que localidade é, ou perto de qual?",
+    "fr": "Je ne sais pas où c'est. Dans quelle ville, ou près de laquelle ?",
+    "de": "Ich weiß nicht, wo das ist. In oder bei welchem Ort liegt es?",
+    "pl": "Nie wiem, gdzie to jest. W jakiej miejscowości lub blisko jakiej?",
+}
+ROUND_TRIP = {"pt": "ida e volta", "fr": "aller-retour", "de": "hin und zurück", "pl": "w obie strony"}
+
+
+def nearby_point(text, page_trail):
+    """Where the visitor's reply puts them → (lat, lon, origin, short, exclude), or None when we can't tell."""
+    import brain_tools
+    kb = brain_tools.kbtools
+    named = trails_in(text)
+    code = named[0] if named else (page_trail if page_trail and (YES_HERE.search(text) or
+                                   _norm(KB["trails"][page_trail]["name"]) in _norm(text)) else None)
+    if code and code in KB["trails"]:
+        r = kb._q("SELECT ST_Y(trailhead::geometry) lat, ST_X(trailhead::geometry) lon FROM kb.trail WHERE code = %s", (code,))
+        if r:
+            name = KB["trails"][code]["name"]
+            return r[0]["lat"], r[0]["lon"], f"{name} ({code})", code, code
+    plain = kb._plain(text)
+    town = next((t for a, t in NEAR_ALIASES.items() if re.search(rf"\b{a}\b", plain)), None) or kb._town(text)
+    if town:
+        lat, lon = kb.TOWNS[town]
+        return lat, lon, town, town, None
+    return None
+
+
 SHIP_Q = re.compile(r"\b(cruise\w*|ships?|navios?|cruzeiros?|croisi[eè]res?|bateaux?|paquebots?|kreuzfahrt\w*|schiff\w*|statk\w*|"
                     r"wycieczkow\w*|ashore|em terra|à terre|landgang|na l[ąa]dzie)\b", re.I)
 # A question about one of these subjects gets that page's text first even when the visitor came from elsewhere
@@ -1100,6 +1252,40 @@ def answer_tools(user, text, lang, rule, meta=None):
         named = [page_trail]
     q = text
     hist = store.history(user, HISTORY_SINCE)
+    if SHARED_PIN not in text and hist and hist[-1].get("role") == "assistant" and is_nearby_ask(hist[-1].get("content")):
+        st = (store.get_user(user) or {}).get("state") or ""
+        pend = json.loads(st.removeprefix("nearby:")) if st.startswith("nearby:") else {}
+        orig = pend.get("text") or next((m.get("content") or "" for m in reversed(hist[:-1]) if m.get("role") == "user"), "")
+        new_q = ("?" in text and len(text.split()) > 3) or len(text.split()) > 10   # "Funchal?" is a place
+        point = nearby_point(text, page_trail) if orig and not new_q else None
+        if orig and not point and not new_q and not pend.get("retry"):
+            store.set_user(user, state="nearby:" + json.dumps({**pend, "text": orig, "at": time.time(), "retry": 1}))
+            ask2 = NEARBY_UNKNOWN.get(lang, NEARBY_UNKNOWN["en"])
+            store.add_turn(user, text, ask2)
+            if meta is not None:
+                meta["ask_location"] = NEARBY_LOC.get(lang, NEARBY_LOC["en"])
+            return ask2
+        if not point:
+            store.set_user(user, state="ready")
+            orig = "" if new_q else orig   # a new question is answered as one
+        if point:
+            lat, lon, origin, short, excl = point
+            body = nearby_answer(lat, lon, origin, short, lang, bool(EASY_Q.search(orig)), excl)
+            store.set_user(user, state="ready")
+            store.add_turn(user, text, body)
+            if meta is not None:
+                meta.setdefault("tools", []).append({"tool": "find_trails", "args": {"near": short, "easy": bool(EASY_Q.search(orig))}})
+            return body
+        if orig:
+            here = (f" If they mean the trail of the page they are on (yes / here / that trail / {page_trail}), call "
+                    f"find_trails with near_trail='{page_trail}'." if page_trail else "")
+            q = (f"{orig}\n\n[Where the visitor is, in their own words: {text}. Answer the question above for exactly "
+                 "that place: call find_trails with near_place set to that town or place." + here +
+                 " List only trails find_trails returns (open, closest first) with how far each start is. Never a trail "
+                 "from another region. If find_trails doesn't know the place, never swap in another town: say you don't "
+                 "know where it is, list nothing, and ask for the nearest town.]")
+            named = [c for c in named if c != page_trail] if not trails_in(text) else trails_in(text)
+            store.set_user(user, state="ready")
     asked = set(WALKBACK_ASK_PR1.values()) | set(WALKBACK_ASK.values())
     if hist and hist[-1].get("role") == "assistant" and (hist[-1].get("content") or "").strip() in asked:
         # the reply to our where-are-you question: put the walk-back question back in front of it (22 Oct test:
@@ -1171,6 +1357,14 @@ def answer_tools(user, text, lang, rule, meta=None):
     # only off trail pages or on PR1 ones: on another trail's page the question would be about the wrong walk.
     # Never on the getting-back page: its subject IS the return from Achada do Teixeira, so the pick-up isn't a
     # guess there (owner, 2026-10-20: a web-back visitor got the clarifying question twice on 19 Oct)
+    near_ask = nearby_question(text, store.history(user, HISTORY_SINCE), lang, page_trail)
+    if near_ask:
+        store.add_turn(user, text, near_ask)
+        store.set_user(user, state="nearby:" + json.dumps({"at": time.time(), "text": text[:300]}))
+        if meta is not None:
+            meta["ask_location"] = NEARBY_LOC.get(lang, NEARBY_LOC["en"])
+            meta["events"].append(("location_requested", {"lang": lang, "for": "nearby"}))
+        return near_ask
     ask = walkback_question(text, store.history(user, HISTORY_SINCE), lang, source)
     # nor on a guide page the model reads in full (24 Oct: "how much is a taxi for a day?" on the one-day page got
     # the PR1 pick-up question; the page answers it)
@@ -1816,6 +2010,21 @@ def handle_location(user, lat, lon, meta=None):
             if body:
                 store.add_turn(user, "(shared location)", body)
                 return [{"type": "text", "body": body}]
+    if state.startswith("nearby:"):
+        store.set_user(user, state="ready")
+        pending = json.loads(state.removeprefix("nearby:"))
+        if time.time() - pending["at"] <= NEARBY_TTL:
+            meta = meta if meta is not None else {"events": []}
+            meta["lang"] = lang
+            meta["events"].append(("location_shared", {"lat": lat, "lon": lon, "lang": lang, "for": "nearby"}))
+            T = NEARBY_T.get(lang) or NEARBY_T["en"]
+            body = nearby_answer(lat, lon, T["you_head"], T["you"], lang, bool(EASY_Q.search(pending["text"])))
+            store.add_turn(user, "(shared location)", body)
+            return [{"type": "text", "body": body}]
+            q = (f"{pending['text']}\n\n{SHARED_PIN}: {lat:.5f}, {lon:.5f}. Call find_trails with "
+                 "near_lat/near_lon set to it. List only trails find_trails returns (open, closest first) with how far "
+                 "each start is.]")
+            return [{"type": "text", "body": answer(user, q, lang, meta)}]
     route, dist = geo.nearest_route(lat, lon)
     if meta is not None:
         meta["lang"] = lang

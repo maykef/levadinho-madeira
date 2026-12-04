@@ -343,7 +343,12 @@ TOWNS = {
     "Airport": (32.69896, -16.77303),
 }
 TOWN_ALIASES = {"aeroporto": "Airport", "aeroport": "Airport", "flughafen": "Airport", "lotnisko": "Airport",
-                "arieiro": "Pico do Areeiro", "areeiro": "Pico do Areeiro", "santo antonio da serra": "Santo da Serra"}
+                "arieiro": "Pico do Areeiro", "areeiro": "Pico do Areeiro", "santo antonio da serra": "Santo da Serra",
+                # places that aren't towns (owner, 2026-12-04: "At my hotel in Garajau" was put in Câmara de Lobos)
+                "garajau": "Caniço", "canico de baixo": "Caniço", "reis magos": "Caniço", "cristo rei": "Caniço",
+                "praia formosa": "Funchal", "zona velha": "Funchal", "cabo girao": "Câmara de Lobos",
+                "garachico": "Câmara de Lobos", "quinta grande": "Câmara de Lobos", "ribeira da janela": "Porto Moniz",
+                "lugar de baixo": "Ponta do Sol"}
 
 
 def _town(text):
