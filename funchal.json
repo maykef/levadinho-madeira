@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-04T01:38+00:00",
+ "stamp": "2026-12-05T08:39+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-04",
-   "type": "weekday",
-   "holiday": null,
-   "bus": "weekday",
-   "sunrise": "07:54",
-   "sunset": "18:02",
-   "weather": {
-    "tmin": 16,
-    "tmax": 22,
-    "rain": 51,
-    "wtype": 3,
-    "uv": 2.8
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-05",
    "type": "saturday",
@@ -28,9 +12,9 @@
    "weather": {
     "tmin": 17,
     "tmax": 22,
-    "rain": 8,
-    "wtype": 3,
-    "uv": 3.5
+    "rain": 0,
+    "wtype": 2,
+    "uv": 3.7
    },
    "fair": null
   },
@@ -43,10 +27,10 @@
    "sunset": "18:02",
    "weather": {
     "tmin": 17,
-    "tmax": 22,
-    "rain": 2,
+    "tmax": 23,
+    "rain": 18,
     "wtype": 2,
-    "uv": 3.5
+    "uv": 3.3
    },
    "fair": null
   },
@@ -60,9 +44,9 @@
    "weather": {
     "tmin": 16,
     "tmax": 22,
-    "rain": 20,
+    "rain": 22,
     "wtype": 3,
-    "uv": 2.7
+    "uv": 2.6
    },
    "fair": null
   },
@@ -74,11 +58,11 @@
    "sunrise": "07:57",
    "sunset": "18:02",
    "weather": {
-    "tmin": 18,
+    "tmin": 17,
     "tmax": 22,
-    "rain": 41,
+    "rain": 57,
     "wtype": 3,
-    "uv": null
+    "uv": 2.3
    },
    "fair": null
   },
@@ -89,7 +73,13 @@
    "bus": "weekday",
    "sunrise": "07:57",
    "sunset": "18:02",
-   "weather": null,
+   "weather": {
+    "tmin": 17,
+    "tmax": 22,
+    "rain": 51,
+    "wtype": 3,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -187,6 +177,16 @@
     ],
     "url": "https://mercados.funchal.pt/feiras-tematicas-novembro-2026-mercado-dos-lavradores-2/"
    }
+  },
+  {
+   "date": "2026-12-18",
+   "type": "weekday",
+   "holiday": null,
+   "bus": "weekday",
+   "sunrise": "08:03",
+   "sunset": "18:04",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
@@ -255,11 +255,11 @@
   }
  ],
  "sea": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "sst": 22,
   "wave": [
-   0.8,
-   1.0
+   0.7,
+   0.8
   ],
   "warnings": []
  },
