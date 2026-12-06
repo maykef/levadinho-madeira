@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-05T08:39+00:00",
+ "stamp": "2026-12-06T08:25+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-05",
-   "type": "saturday",
-   "holiday": null,
-   "bus": "saturday",
-   "sunrise": "07:54",
-   "sunset": "18:01",
-   "weather": {
-    "tmin": 17,
-    "tmax": 22,
-    "rain": 0,
-    "wtype": 2,
-    "uv": 3.7
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-06",
    "type": "sunday",
@@ -28,9 +12,9 @@
    "weather": {
     "tmin": 17,
     "tmax": 23,
-    "rain": 18,
+    "rain": 14,
     "wtype": 2,
-    "uv": 3.3
+    "uv": 3.6
    },
    "fair": null
   },
@@ -44,9 +28,9 @@
    "weather": {
     "tmin": 16,
     "tmax": 22,
-    "rain": 22,
+    "rain": 31,
     "wtype": 3,
-    "uv": 2.6
+    "uv": 2.4
    },
    "fair": null
   },
@@ -60,9 +44,9 @@
    "weather": {
     "tmin": 17,
     "tmax": 22,
-    "rain": 57,
+    "rain": 51,
     "wtype": 3,
-    "uv": 2.3
+    "uv": 2.5
    },
    "fair": null
   },
@@ -74,11 +58,11 @@
    "sunrise": "07:57",
    "sunset": "18:02",
    "weather": {
-    "tmin": 17,
+    "tmin": 18,
     "tmax": 22,
-    "rain": 51,
+    "rain": 39,
     "wtype": 3,
-    "uv": null
+    "uv": 2.8
    },
    "fair": null
   },
@@ -89,7 +73,13 @@
    "bus": "weekday",
    "sunrise": "07:58",
    "sunset": "18:02",
-   "weather": null,
+   "weather": {
+    "tmin": 17,
+    "tmax": 21,
+    "rain": 25,
+    "wtype": 3,
+    "uv": null
+   },
    "fair": {
     "theme": "handcraft",
     "pt": "Artesanato",
@@ -187,6 +177,16 @@
    "sunset": "18:04",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-19",
+   "type": "saturday",
+   "holiday": null,
+   "bus": "saturday",
+   "sunrise": "08:04",
+   "sunset": "18:04",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
@@ -255,11 +255,11 @@
   }
  ],
  "sea": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "sst": 22,
   "wave": [
-   0.7,
-   0.8
+   0.8,
+   0.9
   ],
   "warnings": []
  },
