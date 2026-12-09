@@ -17,7 +17,7 @@
     "wind_kmh": 36,
     "wind_strong": false
   },
-  "stamp": "2026-12-09 16:58",
+  "stamp": "2026-12-09 17:09",
   "date": "2026-12-09",
   "source": {
     "name": "IFCN",
@@ -25,9 +25,9 @@
     "updated": ""
   },
   "counts": {
-    "OPEN": 22,
-    "PARTIAL": 1,
-    "CLOSED": 14
+    "OPEN": 24,
+    "PARTIAL": 0,
+    "CLOSED": 12
   },
   "regions": [
     {
@@ -464,30 +464,30 @@
     "storm": null,
     "ahead_text": null,
     "partial": {
-      "closed": 14,
-      "total": 37,
+      "closed": 12,
+      "total": 36,
       "pr1": false,
       "source": "https://ifcn.madeira.gov.pt/pt/?view=article&id=627:percursos-pedestres-avisos&catid=146:avisos",
       "text": {
         "en": {
           "head": "Many trails are closed.",
-          "body": "14 of 37 classified trails are closed on IFCN's list. Check each trail's status before you go."
+          "body": "12 of 36 classified trails are closed on IFCN's list. Check each trail's status before you go."
         },
         "pt": {
           "head": "Muitos percursos estão encerrados.",
-          "body": "14 dos 37 percursos classificados estão encerrados na lista do IFCN. Confirme o estado de cada percurso antes de ir."
+          "body": "12 dos 36 percursos classificados estão encerrados na lista do IFCN. Confirme o estado de cada percurso antes de ir."
         },
         "fr": {
           "head": "De nombreux sentiers sont fermés.",
-          "body": "14 des 37 sentiers classés sont fermés sur la liste de l'IFCN. Vérifiez l'état de chaque sentier avant de partir."
+          "body": "12 des 36 sentiers classés sont fermés sur la liste de l'IFCN. Vérifiez l'état de chaque sentier avant de partir."
         },
         "de": {
           "head": "Viele Wege sind gesperrt.",
-          "body": "14 von 37 klassifizierten Wegen sind laut IFCN-Liste gesperrt. Prüfen Sie vor dem Losgehen den Status jedes Weges."
+          "body": "12 von 36 klassifizierten Wegen sind laut IFCN-Liste gesperrt. Prüfen Sie vor dem Losgehen den Status jedes Weges."
         },
         "pl": {
           "head": "Wiele szlaków jest zamkniętych.",
-          "body": "14 z 37 sklasyfikowanych szlaków jest zamkniętych według listy IFCN. Sprawdź stan szlaku przed wyjściem."
+          "body": "12 z 36 sklasyfikowanych szlaków jest zamkniętych według listy IFCN. Sprawdź stan szlaku przed wyjściem."
         }
       }
     }
