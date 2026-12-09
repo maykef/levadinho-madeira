@@ -104,12 +104,14 @@ TRANSLATE_LANGS = ("en", "fr", "de", "pl")     # mirrored via MyMemory (en is re
 MYMEMORY_MAX_BYTES = 450                       # MyMemory rejects q > 500 bytes; chunk below that
 
 # --- IFCN list parsing ---------------------------------------------------------
+_SP = r"(?:\s|&nbsp;|\xa0)*"
 HEADINGS = [   # (regex over the raw HTML, status, heading name for logs)
     # 12 Nov 2026 (partial reopening after storm Charles): IFCN wrote plain "ENCERRADOS" and dropped the
     # PARCIALMENTE TRANSITÁVEIS section. Each heading may appear at most once; TRANSITÁVEIS must be there.
-    (r">\s*ENCERRADOS(?:\s*/\s*CONDICIONADOS)?\s*:?\s*<", "CLOSED", "ENCERRADOS/CONDICIONADOS"),
-    (r">\s*PARCIALMENTE\s+TRANSIT(?:Á|&Aacute;)VEIS\s*:?\s*<", "PARTIAL", "PARCIALMENTE TRANSITÁVEIS"),
-    (r">\s*TRANSIT(?:Á|&Aacute;)VEIS\s*:?\s*<", "OPEN", "TRANSITÁVEIS"),
+    # 9 Dec 2026: IFCN wrote "<strong>TRANSITÁVEIS&nbsp;</strong>": a non-breaking space counts as space (_SP).
+    (rf">{_SP}ENCERRADOS(?:{_SP}/{_SP}CONDICIONADOS)?{_SP}:?{_SP}<", "CLOSED", "ENCERRADOS/CONDICIONADOS"),
+    (rf">{_SP}PARCIALMENTE(?:\s|&nbsp;|\xa0)+TRANSIT(?:Á|&Aacute;)VEIS{_SP}:?{_SP}<", "PARTIAL", "PARCIALMENTE TRANSITÁVEIS"),
+    (rf">{_SP}TRANSIT(?:Á|&Aacute;)VEIS{_SP}:?{_SP}<", "OPEN", "TRANSITÁVEIS"),
 ]
 STATUS_RANK = {"OPEN": 0, "PARTIAL": 1, "CLOSED": 2}
 # Heading labels prefixed to each section of a multi-heading note (PR1). Fixed
