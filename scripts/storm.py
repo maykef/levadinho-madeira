@@ -618,22 +618,24 @@ PARTIAL_PR1 = {"en": ", including PR1 Vereda do Areeiro (Pico do Areeiro)",
 IFCN_LIST = "https://ifcn.madeira.gov.pt/pt/?view=article&id=627:percursos-pedestres-avisos&catid=146:avisos"
 
 
-def partial(trails, b):
-    """The "many trails closed" notice for status.json alert.partial, or None (also during a blanket closure)."""
+def partial(trails, b, counts=None):
+    """The "many trails closed" notice for status.json alert.partial, or None (also during a blanket closure).
+    counts = status.json counts (IFCN's list as it reads, owner 2026-12-09); without them, the board's trails."""
     if not trails or b.get("state") == "closed":
         return None
     closed = [t["code"] for t in trails if t.get("status") == "CLOSED"]
     pr1 = "PR1" in closed
-    if not (pr1 or len(closed) >= PARTIAL_SHARE * len(trails)):
+    n, total = (counts.get("CLOSED", 0), sum(counts.values())) if counts else (len(closed), len(trails))
+    if not (pr1 or n >= PARTIAL_SHARE * total):
         return None
-    return {"closed": len(closed), "total": len(trails), "pr1": pr1, "source": IFCN_LIST,
+    return {"closed": n, "total": total, "pr1": pr1, "source": IFCN_LIST,
             "text": {lang: {"head": PARTIAL_HEAD[lang],
-                            "body": PARTIAL_BODY[lang].format(n=len(closed), total=len(trails),
+                            "body": PARTIAL_BODY[lang].format(n=n, total=total,
                                                               pr1=PARTIAL_PR1[lang] if pr1 else "")}
                      for lang in PARTIAL_HEAD}}
 
 
-def alert(b, ipma, forecast=None, trails=None):
+def alert(b, ipma, forecast=None, trails=None, counts=None):
     """The status.json "alert" block that status.js / dashboard.js show as a banner (None = no banner)."""
     ah = ahead(ipma)
     a = {"blanket": b.get("state"), "blanket_from": b.get("from"), "blanket_reopen": b.get("reopen"),
@@ -646,7 +648,7 @@ def alert(b, ipma, forecast=None, trails=None):
          "ahead_text": ahead_text(ah, forecast, reopened=bool(ah) and not b.get("state") and reopened_notice(),
                                   closing_at=b.get("closing_at"), closed=b.get("state") == "closed",
                                   storm=b.get("storm")),
-         "partial": partial(trails, b)}
+         "partial": partial(trails, b, counts)}
     return a if (a["blanket"] or a["ipma_level"] or ah or a["partial"]) else None   # warnings ahead alone keep the notice (owner, 2026-11-09)
 
 

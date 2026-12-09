@@ -80,6 +80,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import storm  # noqa: E402  blanket closures + IPMA warnings (2026-10-10)
 import ipma_forecast  # noqa: E402  IPMA 5-day forecast + "bad weather coming" outlook (2026-11-08)
 
+# Counts as IFCN's own list reads (owner, 2026-12-09): every Madeira line under each heading, PR1's two lines
+# included, trails without a site page included, Porto Santo and the trails IFCN omits (Visit Madeira fallback) left out.
+IFCN_COUNTS = {}
+IFCN_CODES = set()   # site trails whose status comes from IFCN's list (the board's "Closed:" names list only these)
 IFCN_UPDATED = ""   # the "ATUALIZADO: dd/mm/yyyy" date printed on the IFCN page, set by ifcn_statuses()
 IFCN_AVISOS = ("https://ifcn.madeira.gov.pt/pt/?view=article&id=627:percursos-pedestres-avisos"
                "&catid=146:avisos")
@@ -311,6 +315,7 @@ def ifcn_statuses():
 
     # entries[code] = list of (status, label, name, qualifier)
     entries = {}
+    lines = {"OPEN": 0, "PARTIAL": 0, "CLOSED": 0}
     for pattern, status, label in HEADINGS:
         hits = list(re.finditer(pattern, page))
         if len(hits) > 1 or (not hits and status == "OPEN"):
@@ -331,6 +336,7 @@ def ifcn_statuses():
             if PORTO_SANTO_RE.search(text):
                 print(f"ifcn: skip Porto Santo item ({label}): {text!r}", file=sys.stderr)
                 continue
+            lines[status] += 1
             code, name, qual = _split_item(text)
             if code is None:
                 folded = _fold(text)
@@ -361,6 +367,8 @@ def ifcn_statuses():
             print(f"ifcn: {code} {stale[0][2]!r} is listed as reopened and still under {stale[0][1]}: "
                   f"taking the reopening", file=sys.stderr)
             rows = [r for r in rows if r not in stale]
+            for r in stale:                     # the leftover line is not a closed trail on IFCN's list
+                lines[r[0]] -= 1
         if reopened:
             rows = [(st, l, n, "" if REOPENED_RE.search(q) else q) for st, l, n, q in rows]
         statuses = {s for s, *_ in rows}
@@ -373,6 +381,9 @@ def ifcn_statuses():
             status = rows[0][0]
             segments = [(None, q) for *_x, q in rows if q]
         out[code] = {"status": status, "name": rows[0][2], "segments": segments}
+    global IFCN_COUNTS, IFCN_CODES
+    IFCN_COUNTS, IFCN_CODES = lines, set(out)
+    print(f"ifcn: list counts (Madeira lines) {lines}", file=sys.stderr)
     return out
 
 
@@ -1261,7 +1272,8 @@ def write_static_status(data):
                     txt += " " + ah["head"] + " " + ah["body"]
                 return mm.group(1) + htmllib.escape(txt, quote=False) + mm.group(3)
             for st, fmt in zip(("CLOSED", "PARTIAL"), STATIC_BOARD_LISTS.get(lang, STATIC_BOARD_LISTS["en"])):
-                names = [f"{t['name']} ({t['code']})" for t in data["trails"] if t["status"] == st]
+                names = [f"{t['name']} ({t['code']})" for t in data["trails"] if t["status"] == st
+                         and (not IFCN_CODES or t["code"] in IFCN_CODES)]   # IFCN's list only, as the counts
                 if names:
                     line += " " + fmt.format(", ".join(names))
             ann = [f"{t['name']} ({t['code']}): {storm.fmt_ranges(t['closure']['ranges'], lang)}" for t in data["trails"]
@@ -1368,12 +1380,18 @@ def main():
             forecast = json.load(open(STATUS_JSON, encoding="utf-8")).get("forecast") or {}
         except (OSError, ValueError):
             forecast = {}
-    if storm.apply(trails, blanket):
+    blanket_on = storm.apply(trails, blanket)
+    if blanket_on:
         print(f"storm: IFCN blanket closure in force -> all {len(trails)} trails CLOSED", file=sys.stderr)
     apply_trail_closures(trails, storm.trail_closures())
     for t in trails:
         assert_not_contradictory(t["status"], t.get("note"), what=t["code"])
-    alert = storm.alert(blanket, ipma, forecast, trails)
+    counts = {"OPEN": 0, "PARTIAL": 0, "CLOSED": 0}
+    for t in trails:
+        counts[t["status"]] = counts.get(t["status"], 0) + 1
+    if IFCN_COUNTS:   # IFCN's list loaded: count as IFCN does (owner, 2026-12-09); otherwise (list down) the board's own
+        counts = ({"OPEN": 0, "PARTIAL": 0, "CLOSED": sum(IFCN_COUNTS.values())} if blanket_on else dict(IFCN_COUNTS))
+    alert = storm.alert(blanket, ipma, forecast, trails, counts)
     if alert:
         print(f"storm: alert {alert}", file=sys.stderr)
 
@@ -1404,9 +1422,6 @@ def main():
         t["page"] = PAGES[t["code"]]
         if "note" in t:                       # keep "note" last, as before
             t["note"] = t.pop("note")
-    counts = {"OPEN": 0, "PARTIAL": 0, "CLOSED": 0}
-    for t in trails:
-        counts[t["status"]] = counts.get(t["status"], 0) + 1
     regions = [dict({"key": k, "place": REGION_PLACE[k]}, **region_wx.get(k, _REGION_WX_EMPTY))
                for k, _sid, _lat, _lon in REGIONS]
 
