@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-09T17:09+00:00",
+ "stamp": "2026-12-10T14:57+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-09",
-   "type": "weekday",
-   "holiday": null,
-   "bus": "weekday",
-   "sunrise": "07:57",
-   "sunset": "18:02",
-   "weather": {
-    "tmin": 18,
-    "tmax": 22,
-    "rain": 41,
-    "wtype": 3,
-    "uv": 2.9
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-10",
    "type": "weekday",
@@ -27,10 +11,10 @@
    "sunset": "18:02",
    "weather": {
     "tmin": 17,
-    "tmax": 21,
-    "rain": 12,
+    "tmax": 22,
+    "rain": 22,
     "wtype": 3,
-    "uv": 2.5
+    "uv": 2.3
    },
    "fair": {
     "theme": "handcraft",
@@ -51,10 +35,10 @@
    "sunset": "18:02",
    "weather": {
     "tmin": 16,
-    "tmax": 21,
-    "rain": 22,
+    "tmax": 20,
+    "rain": 60,
     "wtype": 3,
-    "uv": 2.2
+    "uv": 2.4
    },
    "fair": null
   },
@@ -67,10 +51,10 @@
    "sunset": "18:02",
    "weather": {
     "tmin": 16,
-    "tmax": 20,
-    "rain": 33,
+    "tmax": 21,
+    "rain": 20,
     "wtype": 3,
-    "uv": 2.1
+    "uv": 2.2
    },
    "fair": null
   },
@@ -82,11 +66,11 @@
    "sunrise": "08:00",
    "sunset": "18:02",
    "weather": {
-    "tmin": 17,
+    "tmin": 16,
     "tmax": 21,
-    "rain": 6,
-    "wtype": 3,
-    "uv": 2.3
+    "rain": 4,
+    "wtype": 2,
+    "uv": 2.6
    },
    "fair": null
   },
@@ -97,7 +81,13 @@
    "bus": "weekday",
    "sunrise": "08:01",
    "sunset": "18:03",
-   "weather": null,
+   "weather": {
+    "tmin": 14,
+    "tmax": 21,
+    "rain": 4,
+    "wtype": 3,
+    "uv": 1.7
+   },
    "fair": null
   },
   {
@@ -187,6 +177,16 @@
    "sunset": "18:05",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-23",
+   "type": "weekday",
+   "holiday": null,
+   "bus": null,
+   "sunrise": "08:06",
+   "sunset": "18:06",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
@@ -252,14 +252,23 @@
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/winter-quartet-ocm/",
    "src": "eventsmadeira.com"
+  },
+  {
+   "title": "Reid’s Palace – Festive Christmas Dinner at The Dining Room",
+   "venue": "",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/reids-palace-festive-christmas-dinner-at-the-dining-room/",
+   "src": "eventsmadeira.com"
   }
  ],
  "sea": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "sst": 21,
   "wave": [
-   0.9,
-   1.2
+   1.0,
+   1.3
   ],
   "warnings": []
  },
