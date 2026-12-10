@@ -46,7 +46,7 @@ exposes): trail status and facts, nearby trails, fees and rules, buses, taxis, w
 market, museums, lidos), notices (cruise ships, events), **webcam** (the latest Rabaçal / Achada do Teixeira /
 Pico do Areeiro frame, sent as a picture) and page search. Owner rule: **answer exactly what was asked**. The canned
 answers of `answers.py` are no longer used for follow-ups (only "thanks" needs no model). `brain_tools.SYSTEM` holds
-the tool-per-question rules; `answer_tools` adds the page's trail ("nearby" = near it) and the Madeira date/time.
+the tool-per-question rules; `answer_tools` adds the page's trail and the Madeira date/time. Since 2026-12-04 a "nearby" question that names no place gets a where-are-you question first (`nearby_question`, location button); the reply (town, "yes" = the page's trail, or a pin) gets a list built in code (`nearby_answer`: open trails ≤15 km, easy when asked, closest first, page links).
 `guard.py` checks every reply: status only when asked or the trail is CLOSED, never "partly open", printed bus
 timetables when the reply leaves departures out, no company names or offers, no invented workarounds, Monte = cable
 car (never taxis). Regression: `python3 backend/tests/regression.py tools OUT.json` (49 questions, 49/49 on 2026-10-10).
