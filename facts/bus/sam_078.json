@@ -1,0 +1,122 @@
+{
+ "source": "SIGA / CAM (Companhia de Autocarros da Madeira) — 'Nº 78 FAIAL - Via Santo da Serra e Portela' (columns Funchal – Machico – S.Serra – FAIAL/PORTO CRUZ and back), file 0ba9ad6d-sam_78.pdf (PDF created 2024-06-14); the new number 825 is NOT printed on this sheet; no 'em vigor' date printed; school-period dates printed for 2024 only (PAST YEAR, see notes).",
+ "notes": [
+  "IMPORTANT: although the title says 'Via Santo da Serra e Portela', the sheet has NO Portela column: not a single time at Portela is printed. Columns are Funchal | Machico | S.Serra (St.Serra on Sundays) | FAIAL | FAIAL | S.Serra | Machico | Funchal. Do not derive Portela times from this sheet.",
+  "On the weekday table the end column is headed 'PORTO CRUZ' (not FAIAL): the single weekday trip ends at Porto da Cruz. Saturday and Sunday tables are headed 'FAIAL'.",
+  "Layout: one table per day type; the end-point heading spans two columns: left = arrival of the outbound trip, right = departure of the return trip. Left and right halves of a row are separate trips and are split here. '-' = not served.",
+  "Day types as printed: 'Dias úteis - Weekdays', 'Sábados - Saturdays', 'Domingos e Feriados - Sundays and holidays'. No return trip is printed on weekdays or Saturdays.",
+  "Footnote marks after a time are kept as printed ('b Tsc' read as b + T + sc).",
+  "OBSERVAÇÕES: a - Via Aeroporto (via the airport)",
+  "OBSERVAÇÕES: A - A partir / Até Achada (from / to Achada)",
+  "OBSERVAÇÕES: B - De/Até Boqueirão (from/to Boqueirão)",
+  "OBSERVAÇÕES: b - Via Bemposta (via Bemposta)",
+  "OBSERVAÇÕES: c - Via Centro Saúde (via the health centre)",
+  "OBSERVAÇÕES: D - Só Domingos (Sundays only)",
+  "OBSERVAÇÕES: d - Expresso Directo (direct express)",
+  "OBSERVAÇÕES: E - Expresso (express)",
+  "OBSERVAÇÕES: e - Via Escondidinho (via Escondidinho)",
+  "OBSERVAÇÕES: es - de / até Escola (from / to the school)",
+  "OBSERVAÇÕES: f - Via Fazenda (via Fazenda)",
+  "OBSERVAÇÕES: F - Só Feriados (public holidays only)",
+  "OBSERVAÇÕES: FR - Via Fajã dosRolos (via Fajã dos Rolos)",
+  "OBSERVAÇÕES: FS - Via Fonte St. Serra (via Fonte St. Serra)",
+  "OBSERVAÇÕES: g - Via Gaula (via Gaula)",
+  "OBSERVAÇÕES: La - Até Larano (to Larano)",
+  "OBSERVAÇÕES: LF - via Lombo Faias (via Lombo Faias)",
+  "OBSERVAÇÕES: M - Via Maroços (via Maroços)",
+  "OBSERVAÇÕES: MS - Via M. Serra (via M. Serra)",
+  "OBSERVAÇÕES: m - Partida Maiata (departs Maiata)",
+  "OBSERVAÇÕES: P - Via Penha D'Aguia (via Penha d'Águia)",
+  "OBSERVAÇÕES: PE - Periodo Escolar (school period)",
+  "OBSERVAÇÕES: PNE - Periodo NÃO Escolar (non-school period)",
+  "OBSERVAÇÕES: Q - Só Quartas (Wednesdays only)",
+  "OBSERVAÇÕES: Qi - Só Quintas (Thursdays only)",
+  "OBSERVAÇÕES: RS - Via Ribeira Seca (via Ribeira Seca)",
+  "OBSERVAÇÕES: sc - De / Até S.Cruz (from / to Santa Cruz)",
+  "OBSERVAÇÕES: T - Transbordo/Change Bus (change bus (transbordo))",
+  "OBSERVAÇÕES: t - torre machico (Torre (Machico))",
+  "OBSERVAÇÕES: ve - Via Expresso (via expressway)",
+  "Informações: PE - Periodo Escolar/School Period 01 Janeiro a 24 Março 2024; 08 Abril a 23 Junho 2024; 12 Setembro a 20 Dezembro 2024.",
+  "Informações: PNE - Periodo Não Escolar/School Holidays 25 Março a 07 Abril 2024; 24 Junho a 11 Setembro 2024; 21 Dezembro a 31 Dezembro 2024.",
+  "Informações: No dia 25 de Dezembro não efectuamos viagens / 25th December buses don't run.",
+  "The PDF's hidden text layer (shifted font encoding) contains fragments not visible on the rendered page (e.g. 'PORTO CRUZ 15:45 g b', '08:30', '10:30'); only the visible page was transcribed.",
+  "SUSPECT (staleness): the only dates printed are the 2024 school / non-school periods (PDF created June 2024); this sheet may be the 2024 edition, and the line has since been renumbered (825 per the brief, not on the sheet). Confirm it is still current before publishing.",
+  "SUSPECT: Saturday Machico 17:30 → S.Serra 17:35 is 5 min, against 20 min on weekdays (17:00→17:20) and 10–20 min on Sundays.",
+  "SUSPECT: Sunday return S.Serra 17:55 → Machico 18:45 b Tsc is 50 min (outbound Machico → S.Serra takes 10–20 min); 'T' = change bus, 'sc' = from/to Santa Cruz, so this may involve a change.",
+  "Sunday return Faial departure carries the marks 'b g' (Via Bemposta, Via Gaula) in the Faial cell, as printed."
+ ],
+ "funchal_to_faial": {
+  "stops": [
+   "Funchal",
+   "Machico",
+   "S.Serra",
+   "Porto da Cruz",
+   "Faial"
+  ],
+  "mon_fri": [
+   {
+    "route": "78",
+    "times": {
+     "Machico": "17:00",
+     "S.Serra": "17:20",
+     "Porto da Cruz": "17:50"
+    },
+    "obs": "weekday end column headed 'PORTO CRUZ'; Funchal '-'"
+   }
+  ],
+  "sat": [
+   {
+    "route": "78",
+    "times": {
+     "Funchal": "16:30 g b",
+     "Machico": "17:30",
+     "S.Serra": "17:35",
+     "Faial": "18:15"
+    },
+    "obs": "SUSPECT: Machico→S.Serra 5 min"
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "78",
+    "times": {
+     "Funchal": "08:00 g b",
+     "Machico": "09:00",
+     "S.Serra": "09:10",
+     "Faial": "09:50"
+    },
+    "obs": "S.Serra column headed 'St.Serra'"
+   },
+   {
+    "route": "78",
+    "times": {
+     "Funchal": "13:15 g b",
+     "Machico": "14:15",
+     "S.Serra": "14:35",
+     "Faial": "15:05"
+    },
+    "obs": "S.Serra column headed 'St.Serra'"
+   }
+  ]
+ },
+ "faial_to_funchal": {
+  "stops": [
+   "Faial",
+   "S.Serra",
+   "Machico",
+   "Funchal"
+  ],
+  "sun_hol": [
+   {
+    "route": "78",
+    "times": {
+     "Faial": "17:30 b g",
+     "S.Serra": "17:55",
+     "Machico": "18:45 b Tsc",
+     "Funchal": "19:45"
+    },
+    "obs": "SUSPECT: S.Serra→Machico 50 min, see notes"
+   }
+  ]
+ }
+}

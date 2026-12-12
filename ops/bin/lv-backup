@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Backup (job `backup`, nightly) → /backup = /mnt/tank/levadinho_restore on the host (tank survives an OS reinstall).
+#   latest/   what install.sh restores: levadinho.dump (public + kb + collect), bot/.env, bot/.visitor_key, bot/levadinho.db,
+#             secrets/ (~/.config/levadinho), notices/, storm/, bot/routes_private/, bot/tracklog/, MANIFEST + sha256
+#   daily/levadinho-<date>.dump   30 days of database dumps
+# The model is NOT here: install.sh copies it from tank's nightly disk mirror (/mnt/tank/nvme8tb-backup/huggingface_cache).
+set -euo pipefail
+B=/backup
+[ -d "$B" ] || { echo "no /backup mount (compose.yml: LV_BACKUP_DIR)"; exit 1; }
+cd /app
+url=$(grep '^DB_URL=' bot/.env | cut -d= -f2-)
+tmp="$B/.latest.new"; rm -rf "$tmp"; mkdir -p "$tmp" "$B/daily"
+pg_dump "$url" -Fc --no-owner -n public -n kb -n collect -f "$tmp/levadinho.dump"
+mkdir -p "$tmp/bot" "$tmp/secrets"
+cp -a bot/.env bot/.visitor_key "$tmp/bot/"
+# the bot's own SQLite store (visitors' language + consent, WhatsApp 24-h windows, audio-guide tokens): a consistent copy
+[ -f bot/levadinho.db ] && python -c "import sqlite3,sys; s=sqlite3.connect('bot/levadinho.db'); d=sqlite3.connect(sys.argv[1]); s.backup(d); d.close()" "$tmp/bot/levadinho.db"
+for d in routes_private tracklog; do [ -d "bot/$d" ] && cp -a "bot/$d" "$tmp/bot/"; done
+cp -a /home/app/.config/levadinho/. "$tmp/secrets/" 2>/dev/null || true
+for d in notices storm reports stats; do [ -d "data/$d" ] && cp -a "data/$d" "$tmp/"; done
+[ -f bot/geoip/dbip-country-lite.mmdb ] && mkdir -p "$tmp/bot/geoip" && cp -a bot/geoip/dbip-country-lite.mmdb "$tmp/bot/geoip/"
+( cd "$tmp" && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS )
+{ echo "Levadinho restore bundle, $(date '+%F %T %Z')"; echo "repo commit: $(git rev-parse --short HEAD 2>/dev/null)";
+  echo "tables: $(pg_restore -l "$tmp/levadinho.dump" | grep -c ' TABLE DATA ')"; du -sh "$tmp" | cut -f1; } > "$tmp/MANIFEST"
+chmod -R go-rwx "$tmp"
+rm -rf "$B/latest.old"; [ -d "$B/latest" ] && mv "$B/latest" "$B/latest.old"; mv "$tmp" "$B/latest"; rm -rf "$B/latest.old"
+cp "$B/latest/levadinho.dump" "$B/daily/levadinho-$(date +%F).dump"
+find "$B/daily" -name 'levadinho-*.dump' -mtime +30 -delete
+cat "$B/latest/MANIFEST"
+echo "ROWS $(pg_restore -l "$B/latest/levadinho.dump" | grep -c ' TABLE DATA ')"

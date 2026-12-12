@@ -1,0 +1,421 @@
+{
+ "source": "SIGA Rodoeste — PDF 23c4a234-A7986371-1A86-40CF-BD74-2B02A9B7BC6E.pdf (PDF created 2026-04-21), 2 pages, two DIFFERENT sheets both labelled 'Carreira/Line nº 139': page 1 'FUNCHAL - PORTO MONIZ via SÃO VICENTE', 'Nova numeração 340 / 341'; page 2 'FUNCHAL - SANTA PORTO MONIZ via SÃO VICENTE', 'Nova numeração 350 / 351 / 352 / 353' (a corridor sheet also listing connecting lines 6, 7 and 150). No validity / 'em vigor' date printed on either page.",
+ "notes": [
+  "Page 1 heading: 'HORÁRIO de PASSAGEM APROXIMADA' (approximate passing times). Column headings: 340 'Todos os Dias - Everyday'; 341 '2ª a 6ª Feira / Weekdays' and 'Sábados, Domingos e Feriados / Weekends and Holidays'.",
+  "Page 1, 341 Porto Moniz → Funchal: between Rosário and Serra de Água both columns show an arrow with 'Túnel Encumeada' (no time, no Encumeada stop); between Ribeira Brava (Partida) and Estrada Monumental an arrow with 'Via Rápida' (no time).",
+  "Page 1 OBSERVAÇÕES: 'Não se realizam viagens no dia 25 de Dezembro. / No service - December 25th.'",
+  "Page 2 heading: 'Horário de passagem aproximado'. Each column carries the old line number (red box) above the new number (blue box); kept here in 'route' as 'old / new'.",
+  "Page 2 column headings: 'Todos os Dias / Everyday', '2ª a Sábado / Monday to Saturday', '2ª a 6ª Feira / Monday to Friday', 'Sábados / Saturdays', 'Fim-Semana e Feriados / Weekends and Holidays'.",
+  "Page 2: 'Rª Brava' and 'São Vicente' are printed twice in a row with no arrival/departure label; keyed '(1)' and '(2)' here in printed order (the suffix is NOT printed). '----' / '---' = not served. 'VIA RÁPIDA' = expressway, no times for the stops it spans. Dashed lines between the two São Vicente / Rª Brava rows mark a change of bus (per the footnotes); curved arrows link a column that ends to the column that continues.",
+  "Page 2 OBSERVAÇÕES: a) Em São Vicente muda para a carreira 150 / 250. (In São Vicente bus change to line nr. 150 / 250.)",
+  "Page 2 OBSERVAÇÕES: b) Na Ribeira Brava muda para a carreira 139 / 352. (In Ribeira Brava bus change to line nr. 139 / 352.)",
+  "Page 2 OBSERVAÇÕES: c) Aos Domingos termina nas Achadas da Cruz pelas 11.30. (On Sundays it ends at Achadas da Cruz at about 11.30.)",
+  "Page 2 OBSERVAÇÕES: d) Na Ribeira Brava muda para a carreira 7 / 200. (In Ribeira Brava bus change to line nr. 7 / 200.)",
+  "Page 2 OBSERVAÇÕES: e) Em São Vicente muda para a carreira 6 / 311. (In São Vicente bus change to line nr. 6 / 311.)",
+  "Page 2 OBSERVAÇÕES: f) Em São Vicente muda para a carreira 6 / 305. (In São Vicente bus change to line nr. 6 / 305.)",
+  "Page 2 OBSERVAÇÕES: Não se realizam viagens no dia 25 de Dezembro. / No service - December 25th.",
+  "Time separators kept as printed: page 1 uses ':'; page 2 uses '.' except 'São Vicente 09:50 a)'.",
+  "SUSPECT (conflicting sheets): both pages are labelled line 139 but carry different new numbers (340/341 vs 350–353) and different trips: the page-1 trips (Funchal 09:00 daily; Porto Moniz 17:00 Mon–Fri / 17:30 weekends) appear nowhere on page 2, and page 2's 139 trips (Funchal 18.20 Mon–Fri; Santa 06.00 and 12.00 Mon–Fri) appear nowhere on page 1. Neither page has a validity date. Confirm with Rodoeste which sheet is current (page 1 may be a separate/seasonal service) before publishing either.",
+  "SUSPECT: page 1, 341 Porto Moniz → Funchal: Rosário → Serra de Água through the Encumeada tunnel is printed as 5 minutes (17:55 → 18:00; 18:25 → 18:30), while page 2 gives 15–20 minutes for the same leg (e.g. Rosário 08.00 → Túnel 08.10 → Serra Água 08.20).",
+  "SUSPECT: page 2, 139 / '353,' Mon–Fri column: Porto Moniz 06.10 and Eira Achada 06.10 are identical (Ribeira Janela '----'), and Porto Moniz → São Vicente takes 20 min (06.10 → 06.30) against 40–45 min in every other column (e.g. 06.40 → 07.20, 12.10 → 12.45). The '353,' number box also ends in a stray comma. Treat the northern times of this column as unverified.",
+  "Interpretation (not printed explicitly): note b) sends the Saturday 6 / 209 passengers onto line 139 / 352 at Ribeira Brava; no column is headed 352, so the times after the dashed line in the 6 / 209 column (Rª Brava 19.00 onwards) are presumably that 352 bus.",
+  "Interpretation (not printed explicitly): the Mon–Fri 6 / 300 (Funchal 19.05) ends at São Vicente 20.00 with an arrow into the 139 / 350 column's São Vicente 20.00 departure; the 7 / 200 (Funchal 14.10) ends at Rª Brava 14.45 with an arrow into the 6 / 306 Rª Brava 15.00 departure. Do not publish these as separate through services."
+ ],
+ "p1_340_funchal_to_porto_moniz": {
+  "stops": [
+   "Funchal",
+   "Estrada Monumental",
+   "Câmara de Lobos",
+   "Estreito Cª Lobos",
+   "Cabo Girão",
+   "Aviceiro / Qta. Grande",
+   "Campanário",
+   "Ribeira Brava",
+   "Ribeira Brava (Partida)",
+   "Serra de Água",
+   "Encumeada",
+   "Rosário",
+   "São Vicente",
+   "São Vicente (Partida)",
+   "Seixal",
+   "Ribeira da Janela",
+   "Porto Moniz"
+  ],
+  "daily": [
+   {
+    "route": "139 / 340",
+    "times": {
+     "Funchal": "09:00",
+     "Estrada Monumental": "09:10",
+     "Câmara de Lobos": "09:30",
+     "Estreito Cª Lobos": "09:40",
+     "Cabo Girão": "09:50",
+     "Aviceiro / Qta. Grande": "09:55",
+     "Campanário": "10:00",
+     "Ribeira Brava": "10:25",
+     "Ribeira Brava (Partida)": "11:00",
+     "Serra de Água": "11:10",
+     "Encumeada": "11:20",
+     "Rosário": "11:35",
+     "São Vicente": "11:50",
+     "São Vicente (Partida)": "12:00",
+     "Seixal": "12:10",
+     "Ribeira da Janela": "12:20",
+     "Porto Moniz": "12:30"
+    },
+    "obs": "Stops at Encumeada 11:20 (old road over the pass)."
+   }
+  ]
+ },
+ "p1_341_porto_moniz_to_funchal": {
+  "stops": [
+   "Porto Moniz",
+   "Ribeira da Janela",
+   "Seixal",
+   "São Vicente",
+   "São Vicente (Partida)",
+   "Rosário",
+   "Serra de Água",
+   "Ribeira Brava",
+   "Ribeira Brava (Partida)",
+   "Estrada Monumental",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "139 / 341",
+    "times": {
+     "Porto Moniz": "17:00",
+     "Ribeira da Janela": "17:05",
+     "Seixal": "17:15",
+     "São Vicente": "17:30",
+     "São Vicente (Partida)": "17:45",
+     "Rosário": "17:55",
+     "Serra de Água": "18:00",
+     "Ribeira Brava": "18:15",
+     "Ribeira Brava (Partida)": "18:30",
+     "Estrada Monumental": "18:50",
+     "Funchal": "19:15"
+    },
+    "obs": "Via Túnel Encumeada (no Encumeada stop); Via Rápida Ribeira Brava → Estrada Monumental."
+   }
+  ],
+  "sat_sun_hol": [
+   {
+    "route": "139 / 341",
+    "times": {
+     "Porto Moniz": "17:30",
+     "Ribeira da Janela": "17:35",
+     "Seixal": "17:45",
+     "São Vicente": "18:00",
+     "São Vicente (Partida)": "18:15",
+     "Rosário": "18:25",
+     "Serra de Água": "18:30",
+     "Ribeira Brava": "18:45",
+     "Ribeira Brava (Partida)": "19:00",
+     "Estrada Monumental": "19:15",
+     "Funchal": "19:40"
+    },
+    "obs": "Via Túnel Encumeada (no Encumeada stop); Via Rápida Ribeira Brava → Estrada Monumental."
+   }
+  ]
+ },
+ "p2_funchal_to_santa_porto_moniz": {
+  "stops": [
+   "Funchal",
+   "Cª Lobos",
+   "Estreito C.Lobos",
+   "Qª Grande",
+   "Campanário",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Meia Légua",
+   "Serra Água",
+   "Encumeada",
+   "Túnel Encum.",
+   "Rosário",
+   "Ginjas",
+   "Terra Chã",
+   "São Vicente (1)",
+   "São Vicente (2)",
+   "Seixal",
+   "Ribeira Janela",
+   "Eira Achada",
+   "Porto Moniz",
+   "Lamaceiros",
+   "Santa",
+   "Achadas Cruz"
+  ],
+  "daily": [
+   {
+    "route": "6 / 304",
+    "times": {
+     "Funchal": "07.35",
+     "Cª Lobos": "07.55",
+     "Estreito C.Lobos": "08.05",
+     "Qª Grande": "08.15",
+     "Campanário": "08.30",
+     "Rª Brava (1)": "08.45",
+     "Rª Brava (2)": "09.05",
+     "Meia Légua": "09.10",
+     "Serra Água": "09.15",
+     "Encumeada": "09.25",
+     "Rosário": "09.35",
+     "São Vicente (1)": "09:50 a)",
+     "São Vicente (2)": "10.15",
+     "Seixal": "10.25",
+     "Ribeira Janela": "10.35",
+     "Eira Achada": "10.45",
+     "Porto Moniz": "10.55",
+     "Lamaceiros": "11.05",
+     "Santa": "11.15"
+    },
+    "obs": "Encumeada 09.25 (old road over the pass, Túnel Encum. '----'). Dashed line under São Vicente 09:50 a): change bus at São Vicente to line 150 / 250 (note a). Achadas Cruz cell shows only 'c)' (no time): 'Aos Domingos termina nas Achadas da Cruz pelas 11.30'."
+   }
+  ],
+  "mon_sat": [
+   {
+    "route": "6 / 306",
+    "times": {
+     "Funchal": "13.30",
+     "Cª Lobos": "13.55",
+     "Estreito C.Lobos": "14.10",
+     "Qª Grande": "14.25",
+     "Campanário": "14.30",
+     "Rª Brava (1)": "14.45",
+     "Rª Brava (2)": "15.00",
+     "Meia Légua": "15.05",
+     "Serra Água": "15.15",
+     "Túnel Encum.": "15.25",
+     "Rosário": "15.30",
+     "São Vicente (1)": "15.45 a)",
+     "São Vicente (2)": "16.10",
+     "Seixal": "16.20",
+     "Ribeira Janela": "16.30",
+     "Eira Achada": "16.40",
+     "Porto Moniz": "16.50",
+     "Lamaceiros": "17.00",
+     "Santa": "17.10",
+     "Achadas Cruz": "17.20"
+    },
+    "obs": "Dashed line under São Vicente 15.45 a): change bus at São Vicente to line 150 / 250 (note a). The 7 / 200 Mon–Fri bus (Funchal 14.10) feeds this column's Rª Brava 15.00 departure (printed arrow)."
+   }
+  ],
+  "mon_fri": [
+   {
+    "route": "7 / 200",
+    "times": {
+     "Funchal": "14.10",
+     "Rª Brava (1)": "14.45"
+    },
+    "obs": "VIA RÁPIDA Funchal → Rª Brava; ends at Rª Brava 14.45, printed arrow pointing to the 6 / 306 (2ª a Sábado) column's Rª Brava 15.00 departure (connection onwards to Serra Água, Rosário, São Vicente, Porto Moniz, Achadas Cruz)."
+   },
+   {
+    "route": "139 / 350",
+    "times": {
+     "Funchal": "18.20",
+     "Rª Brava (1)": "18.55",
+     "Rª Brava (2)": "19.00",
+     "Meia Légua": "19.05",
+     "Serra Água": "19.15",
+     "Túnel Encum.": "19.20",
+     "Rosário": "19.25",
+     "Ginjas": "19.30",
+     "Terra Chã": "19.40",
+     "São Vicente (1)": "19.45",
+     "São Vicente (2)": "20.00",
+     "Seixal": "20.10",
+     "Ribeira Janela": "20.20",
+     "Eira Achada": "20.30",
+     "Porto Moniz": "20.45",
+     "Lamaceiros": "20.50",
+     "Santa": "21.00",
+     "Achadas Cruz": "21.15"
+    },
+    "obs": "VIA RÁPIDA Funchal → Rª Brava; via Túnel Encumeada, Ginjas and Terra Chã. Its São Vicente 20.00 departure also receives the 6 / 300 bus (printed arrow)."
+   },
+   {
+    "route": "6 / 300",
+    "times": {
+     "Funchal": "19.05",
+     "Rª Brava (1)": "19.35",
+     "Rª Brava (2)": "19.35",
+     "Meia Légua": "19.40",
+     "Serra Água": "19.45",
+     "Túnel Encum.": "19.50",
+     "Rosário": "19.55",
+     "São Vicente (1)": "20.00"
+    },
+    "obs": "VIA RÁPIDA Funchal → Rª Brava; ends at São Vicente 20.00, printed arrow pointing to the 139 / 350 column's São Vicente 20.00 departure (onwards to Seixal, Ribeira Janela, Eira Achada, Porto Moniz, Lamaceiros, Santa, Achadas Cruz)."
+   }
+  ],
+  "sat": [
+   {
+    "route": "6 / 209",
+    "times": {
+     "Funchal": "17.35",
+     "Qª Grande": "18.05",
+     "Campanário": "18.10",
+     "Rª Brava (1)": "18.25 b)",
+     "Rª Brava (2)": "19.00",
+     "Meia Légua": "19.05",
+     "Serra Água": "19.15",
+     "Túnel Encum.": "19.20",
+     "Rosário": "19.25",
+     "São Vicente (1)": "19.40",
+     "São Vicente (2)": "20.00",
+     "Seixal": "20.10",
+     "Ribeira Janela": "20.20",
+     "Eira Achada": "20.30",
+     "Porto Moniz": "20.45",
+     "Lamaceiros": "20.50",
+     "Santa": "21.00",
+     "Achadas Cruz": "21.15"
+    },
+    "obs": "VIA RÁPIDA only across the Cª Lobos / Estreito C.Lobos rows (Qª Grande 18.05, Campanário 18.10 printed). Dashed line under Rª Brava 18.25 b): change bus at Ribeira Brava to line 139 / 352 (note b), which departs Rª Brava 19.00."
+   }
+  ]
+ },
+ "p2_santa_porto_moniz_to_funchal": {
+  "stops": [
+   "Achadas Cruz",
+   "Santa",
+   "Lamaceiros",
+   "Porto Moniz",
+   "Ribeira Janela",
+   "Eira Achada",
+   "Seixal",
+   "São Vicente (1)",
+   "São Vicente (2)",
+   "Terra Chã",
+   "Ginjas",
+   "Rosário",
+   "Túnel Encum.",
+   "Encumeada",
+   "Serra Água",
+   "Meia Légua",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Campanário",
+   "Qª Grande",
+   "Estreito C. Lobos",
+   "Cª Lobos",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "139 / 353,",
+    "times": {
+     "Santa": "06.00",
+     "Lamaceiros": "06.05",
+     "Porto Moniz": "06.10",
+     "Eira Achada": "06.10",
+     "Seixal": "06.15",
+     "São Vicente (1)": "06.30",
+     "São Vicente (2)": "06.30",
+     "Rosário": "06.35",
+     "Túnel Encum.": "06.40",
+     "Serra Água": "06.50",
+     "Meia Légua": "06.55",
+     "Rª Brava (1)": "07.00 d)",
+     "Rª Brava (2)": "07.00",
+     "Funchal": "07.30"
+    },
+    "obs": "New number printed as '353,' (with a trailing comma). Note d) at Rª Brava: change bus at Ribeira Brava to line 7 / 200. VIA RÁPIDA Rª Brava → Funchal. See SUSPECT note."
+   },
+   {
+    "route": "150 / 250",
+    "times": {
+     "Achadas Cruz": "06.20",
+     "Santa": "06.30",
+     "Lamaceiros": "06.35",
+     "Porto Moniz": "06.40",
+     "Ribeira Janela": "06.45",
+     "Eira Achada": "06.50",
+     "Seixal": "07.10",
+     "São Vicente (1)": "07.20 e)",
+     "São Vicente (2)": "07.45",
+     "Rosário": "08.00",
+     "Túnel Encum.": "08.10",
+     "Serra Água": "08.20",
+     "Meia Légua": "08.30",
+     "Rª Brava (1)": "08.45",
+     "Rª Brava (2)": "08.45",
+     "Funchal": "09.15"
+    },
+    "obs": "Dashed line under São Vicente 07.20 e): change bus at São Vicente to line 6 / 311 (note e). VIA RÁPIDA Rª Brava → Funchal."
+   },
+   {
+    "route": "139 / 351",
+    "times": {
+     "Santa": "12.00",
+     "Lamaceiros": "12.05",
+     "Porto Moniz": "12.10",
+     "Ribeira Janela": "12.15",
+     "Seixal": "12.30",
+     "São Vicente (1)": "12.45",
+     "São Vicente (2)": "13.00",
+     "Rosário": "13.05",
+     "Túnel Encum.": "13.10",
+     "Serra Água": "13.15",
+     "Meia Légua": "13.20",
+     "Rª Brava (1)": "13.30",
+     "Rª Brava (2)": "13.30",
+     "Funchal": "14.05"
+    },
+    "obs": "VIA RÁPIDA Rª Brava → Funchal."
+   }
+  ],
+  "sat_sun_hol": [
+   {
+    "route": "150 / 250",
+    "times": {
+     "Achadas Cruz": "06.45",
+     "Santa": "06.50",
+     "Lamaceiros": "06.55",
+     "Porto Moniz": "07.00",
+     "Ribeira Janela": "07.05",
+     "Eira Achada": "07.10",
+     "Seixal": "07.25",
+     "São Vicente (1)": "07.35 e)",
+     "São Vicente (2)": "07.45",
+     "Rosário": "08.00",
+     "Túnel Encum.": "08.10",
+     "Serra Água": "08.20",
+     "Meia Légua": "08.30",
+     "Rª Brava (1)": "08.45",
+     "Rª Brava (2)": "09.05",
+     "Funchal": "09.35"
+    },
+    "obs": "Column heading 'Fim-Semana e Feriados / Weekends and Holidays'. Dashed line under São Vicente 07.35 e): change bus at São Vicente to line 6 / 311 (note e). VIA RÁPIDA Rª Brava → Funchal."
+   }
+  ],
+  "mon_sat": [
+   {
+    "route": "150 / 250",
+    "times": {
+     "Santa": "14.00",
+     "Lamaceiros": "14.05",
+     "Porto Moniz": "14.10",
+     "Ribeira Janela": "14.15",
+     "Eira Achada": "14.20",
+     "Seixal": "14.40",
+     "São Vicente (1)": "14.55 f)",
+     "São Vicente (2)": "15.30",
+     "Rosário": "15.35",
+     "Encumeada": "16.00",
+     "Serra Água": "16.10",
+     "Meia Légua": "16.15",
+     "Rª Brava (1)": "16.25",
+     "Rª Brava (2)": "16.35",
+     "Campanário": "16.50",
+     "Qª Grande": "17.00",
+     "Estreito C. Lobos": "17.15",
+     "Cª Lobos": "17.30",
+     "Funchal": "18.05"
+    },
+    "obs": "Dashed line under São Vicente 14.55 f): change bus at São Vicente to line 6 / 305 (note f). Over the Encumeada pass (Encumeada 16.00, Túnel Encum. '----') and by the old coast road Rª Brava → Funchal."
+   }
+  ]
+ }
+}

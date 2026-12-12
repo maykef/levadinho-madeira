@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 ROOT = __import__("os").path.dirname(__import__("os").path.dirname(__import__("os").path.abspath(__file__)))
-r = subprocess.run(["gh", "run", "list", "--workflow", "update.yml", "-L", "1", "--json",
+r = subprocess.run(["gh", "run", "list", "-R", "maykef/levadinho-madeira", "--workflow", "update.yml", "-L", "1", "--json",
                     "conclusion,status,createdAt,event,url"], cwd=ROOT, capture_output=True, text=True, timeout=60)
 if r.returncode:
     sys.exit(f"gh run list failed: {r.stderr.strip()}")

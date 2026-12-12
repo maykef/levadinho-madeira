@@ -9,6 +9,27 @@ No framework, no build step. Every page is a self-contained `.html` (inline CSS 
 from this repo by GitHub Pages. What keeps ~300 URLs consistent is a set of Python generators and one
 daily data pipeline.
 
+## Install / run (the back end, one container)
+
+The website needs nothing: GitHub Pages serves this repo and GitHub Actions runs the daily update. Everything
+else (the WhatsApp/web-chat bot and its model, the database, storm watch, the weather and PR1-webcam jobs,
+prices, cruise days, backups) runs in **one Docker container**:
+
+```
+git clone https://github.com/maykef/levadinho-madeira.git && cd levadinho-madeira
+./install.sh          # restores /mnt/tank/levadinho_restore/latest, model from tank's mirror, builds + starts
+./lv status           # processes and every scheduled job
+./lv bot up           # load the model (check the GPU first)
+```
+
+| Part | Where |
+|---|---|
+| Container | `Dockerfile` (pinned vLLM base + PostgreSQL/PostGIS + Chrome), `compose.yml`, `ops/supervisord.conf` |
+| Jobs | `ops/jobs.yaml`, run by `ops/run.py` once a minute; quiet hours 22:00–09:00 |
+| Data | `data/` (git-ignored): logs, notices, storm state, forecasts, PR1 frames, cruise, stats |
+| Backup | nightly `backup` job → `/mnt/tank/levadinho_restore/latest` (what `install.sh` restores) + 30 daily dumps |
+| Settings | `./.env` (compose, from `.env.example`), `bot/.env` (the bot), `~/.config/levadinho/` (keys) |
+
 ## How the site is organised
 
 - **The hub** — `/` is a live "open or closed today?" board for all ~37 classified PR trails.

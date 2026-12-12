@@ -1,0 +1,14 @@
+{
+ "_about": "Capacities not on Wikipedia/Wikidata, from operator or trade pages (2026-10-11). Guests at standard (double) occupancy unless noted.",
+ "SEVEN SEAS GRANDEUR": {"capacity": 746, "source": "https://www.cruisetradenews.com/regent-seven-seas-takes-delivery-of-new-ship-grandeur/", "how": "trade press (Regent)"},
+ "EXPLORA I": {"capacity": 922, "source": "https://www.theglobeandmail.com/life/travel/article-the-cruise-ship-that-feels-more-like-a-private-yacht", "how": "press (maximum)"},
+ "EXPLORA II": {"capacity": 922, "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii", "how": "agency ship profile"},
+ "EXPLORA VI": {"capacity": 926, "source": "https://www.cruisemapper.com/deckplans/MSC-Explora-6-2190", "how": "ship profile (planned, 2027-28)"},
+ "SILVER DAWN": {"capacity": 596, "source": "https://www.silversea.com/ships/silver-dawn", "how": "operator website"},
+ "ALLURA": {"capacity": 1200, "source": "https://www.travelmarketreport.com/top-story/articles/oceania-cruises-welcomes-allura-what-to-expect-from-the-new-ship/", "how": "trade press (Oceania)"},
+ "SONATA": {"capacity": 1390, "source": "https://www.aspiretravelclub.co.uk/news/oceania-sonata-to-feature-new-suite-category-and-introduce-two-dining-venues", "how": "trade press (planned, 2027)"},
+ "HANSEATIC NATURE": {"capacity": 230, "source": "https://www.travelweekly-asia.com/Cruise/Hapag-Lloyd-Cruises/HANSEATIC-nature", "how": "ship profile (maximum)"},
+ "HANSEATIC SPIRIT": {"capacity": 230, "source": "https://www.travelweekly-asia.com/Cruise/Hapag-Lloyd-Cruises/HANSEATIC-spirit", "how": "ship profile (maximum)"},
+ "HANSEATIC INSPIRATION": {"capacity": 230, "source": "https://www.travelweekly-asia.com/Cruise/Hapag-Lloyd-Cruises/HANSEATIC-inspiration", "how": "ship profile (maximum)"},
+ "LE LAPEROUSE": {"capacity": 184, "source": "https://www.travelweekly-asia.com/Cruise/Ponant/Le-Laperouse", "how": "ship profile"}
+}

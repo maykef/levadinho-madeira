@@ -9,9 +9,6 @@ re-reads the official sources (scripts/storm.py): this script only decides *when
 Signals:
   - IFCN AVISOS page (storm.blanket): closure / reopening notices;
   - IPMA warnings (storm.ipma_alert): orange/red for Madeira now or within 24 h;
-  - IFCN Facebook + Instagram and Protecção Civil Facebook through the watcher's RSSHub (watch/, 127.0.0.1:18402):
-    a post saying all classified trails close/reopen often comes before the website notice, so it starts a run
-    and keeps retrying every 15 min for 3 h until the site has it (social posts never change a status by themselves).
   - IFCN's dated closures of single trails (storm.trail_closures, 2026-10-11): a new notice, the flip from "announced"
     to "closed" just after midnight on a closure day, and the day after the last one;
   - the live https://levadinho-madeira.com/status.json "alert" block and trails[].closure.
@@ -21,7 +18,6 @@ at least once an hour (fresh weather, the midnight flip from "announced" to "clo
 15 minutes. --dry-run prints the decision and triggers nothing (add --log to keep it in the log: shadow mode). State + log: /mnt/tank/levadinho/storm/.
 """
 import datetime
-import html
 import hashlib
 import json
 import os
@@ -36,15 +32,10 @@ import ipma_forecast  # noqa: E402  "bad weather coming" outlook (2026-11-08)
 
 REPO = "maykef/levadinho-madeira"
 SITE_STATUS = "https://levadinho-madeira.com/status.json"
-RSSHUB = os.environ.get("RSSHUB_URL", "http://127.0.0.1:18402")
-# IFCN Instagram: RSSHub needs a login since 2026-10-08 (503); the phone capture writes this feed (watch/ig_feeds.py)
-IG_FEED = "file://" + os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "watch", "state", "feeds",
-                                   "instagram_ifcn_madeira.xml")
-SOCIAL = [("IFCN Facebook", "/facebook/page/IFCNIP"), ("IFCN Instagram", IG_FEED),
-          ("Protecção Civil Facebook", "/facebook/page/procivmadeira")]
-SOCIAL_FRESH_H = 3
 MIN_GAP_MIN, ACTIVE_EVERY_MIN = 15, 60
-DIR = os.environ.get("STORM_DIR", "/mnt/tank/levadinho/storm")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = (os.environ.get("LEVADINHO_DATA") or os.path.join(ROOT, "data"))
+DIR = os.environ.get("STORM_DIR") or os.path.join(DATA, "storm")
 STATE, LOG = os.path.join(DIR, "state.json"), os.path.join(DIR, "watch.jsonl")
 UA = {"User-Agent": "Mozilla/5.0 (compatible; LevadinhoStormWatch/1.0; +https://levadinho-madeira.com)"}
 
@@ -53,47 +44,6 @@ def get(url, timeout=60):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read().decode("utf-8", "replace")
 
 
-BACKOFF = os.path.join(DIR, "rsshub_backoff.json")
-BACKOFF_H = 3      # owner, 2026-10-12: Facebook rate-limited the home IP; after a failed RSSHub fetch, rest that page 3 h
-
-
-def social_signals(now):
-    """Posts from the last SOCIAL_FRESH_H hours that say all classified trails close / reopen."""
-    out, errors = [], []
-    try:
-        rest = json.load(open(BACKOFF))
-    except Exception:
-        rest = {}
-    for name, route in SOCIAL:
-        if not route.startswith("file://") and rest.get(route, "") > now.isoformat():
-            errors.append(f"{name}: resting until {rest[route][:16]} after a failed fetch")
-            continue
-        try:
-            xml = get(route if route.startswith("file://") else RSSHUB + route, timeout=90)
-        except Exception as e:
-            errors.append(f"{name}: {e}")
-            if not route.startswith("file://"):
-                rest[route] = (now + datetime.timedelta(hours=BACKOFF_H)).isoformat(timespec="seconds")
-                try:
-                    json.dump(rest, open(BACKOFF, "w"))
-                except Exception:
-                    pass
-            continue
-        for item in re.findall(r"<item>(.*?)</item>", xml, re.S):
-            m = re.search(r"<pubDate>(.*?)</pubDate>", item)
-            if not m:
-                continue
-            posted = datetime.datetime.strptime(m.group(1).strip(), "%a, %d %b %Y %H:%M:%S %Z").replace(tzinfo=datetime.UTC)
-            if now - posted > datetime.timedelta(hours=SOCIAL_FRESH_H):
-                continue
-            body = re.search(r"<description>(.*?)</description>", item, re.S)
-            text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(body.group(1) if body else ""))))
-            kind = storm.classify(text)
-            if kind:
-                link = re.search(r"<link>(.*?)</link>", item)
-                out.append({"source": name, "kind": kind, "posted": posted.isoformat(), "link": link.group(1) if link else "",
-                            "text": text[:200]})
-    return out, errors
 
 
 # Changes between IFCN notices (owner, 2026-11-09: "the thing to monitor is changes between notices"; IFCN's notices
@@ -101,9 +51,9 @@ def social_signals(now):
 # splits IFCN's AVISOS page into announcements (each "O Instituto das Florestas…" / "O IFCN informa…" sentence group)
 # and compares them with the previous run: a new or removed announcement is archived in notices/ifcn.jsonl, written to
 # reports/data/official_alert.md (read at every session start) and starts the site update.
-NOTICES_ARCHIVE = "/mnt/tank/levadinho/notices/ifcn.jsonl"
+NOTICES_ARCHIVE = os.path.join(DATA, "notices", "ifcn.jsonl")
 SEEN = os.path.join(DIR, "ifcn_announcements.json")
-ALERT_MD = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "reports", "data", "official_alert.md")
+ALERT_MD = os.path.join(DATA, "reports", "official_alert.md")
 
 
 def announcements(page_html):
@@ -252,7 +202,6 @@ def main(dry):
         closures = None
         rec["closures_error"] = repr(e)
     ipma = storm.ipma_alert()
-    social, social_err = social_signals(now)
     try:
         site_all = json.loads(get(SITE_STATUS))
         site = site_all.get("alert") or {}
@@ -266,12 +215,10 @@ def main(dry):
                       if t.get("closure")})
 
     rec.update(ifcn=b.get("state"), ipma=ipma.get("level") if ipma.get("ok") else "unknown",
-               social=[f"{s['source']}:{s['kind']}" for s in social], site_blanket=(site or {}).get("blanket"),
+               site_blanket=(site or {}).get("blanket"),
                site_ipma=(site or {}).get("ipma_level"),
                closures=[f"{c}:{s}" for c, s, _r in src_cl] if closures is not None else "unknown",
                site_closures=[f"{c}:{s}" for c, s, _r in site_cl])
-    if social_err:
-        rec["social_errors"] = social_err
 
     # IPMA's "bad weather coming" outlook (owner, 2026-11-08): the bad days the forecast shows now vs the site's.
     try:
@@ -302,10 +249,6 @@ def main(dry):
             reasons.append(f"IPMA {ipma.get('level')} vs site {site.get('ipma_level')}")
         if closures is not None and src_cl != site_cl:
             reasons.append(f"IFCN trail closures {[c[:2] for c in src_cl]} vs site {[c[:2] for c in site_cl]}")
-    for s in social:
-        site_closed = (site or {}).get("blanket") in ("closed", "announced")
-        if (s["kind"] == "closure") != site_closed:
-            reasons.append(f"{s['source']} says {s['kind']} ({s['posted']})")
     active = b.get("state") in ("closed", "announced") or (ipma.get("ok") and ipma.get("level")) or bool(src_days)
     last = state.get("last_trigger")
     mins = (now - datetime.datetime.fromisoformat(last)).total_seconds() / 60 if last else 1e9

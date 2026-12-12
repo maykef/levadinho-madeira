@@ -1,0 +1,825 @@
+{
+ "source": "SIGA / CAM — 'Carreira 155 - Ponta da Oliveira - Funchal' (new no. 555), https://siga.madeira.gov.pt/storage/horarios_pdf/5F0B3170-0F43-431B-B018-784FE40DA06A.pdf (SIGA page /horarios/3006), image-only PDF transcribed 2026-10-26; route Zimbreiros – Ponta da Oliveira – Vargem – Garajau/Figueirinhas – Cancela – Montanha – Funchal; departures only at each end.",
+ "notes": [
+  "OBSERVAÇÕES: a - Via Garajau (via Garajau)",
+  "OBSERVAÇÕES: b - Via Figueirinhas (via Figueirinhas)",
+  "OBSERVAÇÕES: Exp - Expresso, pela via rápida (express, by the expressway)",
+  "Left out: Saturdays 08:10 c) from Ponta da Oliveira, which runs only between Ponta da Oliveira and Vargem.",
+  "Only terminus departures are printed; no arrival times. No trips on 25 December."
+ ],
+ "oliveira_to_funchal": {
+  "stops": [
+   "Ponta da Oliveira (Caniço de Baixo)",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "06:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "07:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "07:30 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "07:45 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "08:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "08:30 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "08:55 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "10:00 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "10:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "11:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "12:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "13:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "14:15 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "15:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "16:00 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "16:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "17:00 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "17:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "18:10 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "18:30 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "18:45 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "20:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "22:45 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "23:30 a"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "07:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "08:55 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "10:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "11:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "12:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "13:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "14:15 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "15:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "16:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "17:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "18:10 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "18:45 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "20:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "20:45 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "23:30 a"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "07:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "07:45 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "09:00 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "10:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "11:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "12:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "13:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "14:15 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "15:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "16:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "17:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "18:10 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "20:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Ponta da Oliveira (Caniço de Baixo)": "23:30 a"
+    },
+    "obs": ""
+   }
+  ]
+ },
+ "funchal_to_oliveira": {
+  "stops": [
+   "Funchal",
+   "Ponta da Oliveira (Caniço de Baixo)"
+  ],
+  "mon_fri": [
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "06:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "07:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "07:35 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "08:00 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "08:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "09:00 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "09:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "10:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "11:30 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "12:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "13:30 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "14:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "15:30 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "15:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "16:30 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "16:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "17:15 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "18:00 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "18:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "18:45 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "19:10 Exp"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "19:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "20:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "21:45 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "23:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "00:10 a"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "06:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "07:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "07:35 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "08:10 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "09:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "10:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "11:50 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "12:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "13:30 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "14:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "15:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "16:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "17:15 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "18:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "19:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "20:00 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "21:45 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "00:10 a"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "06:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "07:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "08:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "09:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "10:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "11:50 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "12:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "13:30 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "14:15 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "15:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "16:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "17:15 b"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "17:30 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "18:45 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "21:45 a"
+    },
+    "obs": ""
+   },
+   {
+    "route": "155",
+    "times": {
+     "Funchal": "00:10 a"
+    },
+    "obs": ""
+   }
+  ]
+ }
+}

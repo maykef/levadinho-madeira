@@ -1,0 +1,178 @@
+{
+ "source": "SIGA / Rodoeste, 'Carreira/Line nº 80 — Nova numeração 380 381', 'FUNCHAL - PORTO MONIZ via CALHETA' (380 FUNCHAL - PORTO MONIZ, 381 PORTO MONIZ - FUNCHAL). File 45d80cf1-6B1E0B53-B03C-4ED6-96C5-B7A43462413E.pdf (1 page). No validity date printed (only the code 'SR/FM' at the bottom right).",
+ "notes": [
+  "Header on both tables: 'HORÁRIO de PASSAGEM APROXIMADA' (approximate passing times).",
+  "OBSERVAÇÕES: 'Não se realizam viagens no dia 25 de Dezembro.' / 'No service - December 25th.'",
+  "Day columns as printed: '2ª a 6ª Feira / Weekdays' and 'Sábados, Domingos e Feriados / Weekends and Holidays' (keys mon_fri and sat_sun_hol).",
+  "Dashes ('----' / '-----') = trip does not serve that stop; those stops are omitted from the trip. Blank cells next to a 'Via EXPRESSO' arrow = trip runs express and skips the stops in that span; also omitted.",
+  "'Via Rápida' (expressway) and 'Via EXPRESSO' (express) are printed as arrows between rows; each trip's 'obs' says which span they cover.",
+  "Only one trip per direction per day type is printed.",
+  "Stop spellings kept as printed, including the inconsistency 'Paul do Mar' (380 table) vs 'Paúl do Mar' (381 table).",
+  "SUSPECT: 380 table prints 'Estreito Calheta ER 223' while the 381 table and every other road label on the sheet say 'ER 222'. Possibly a typo for ER 222; transcribed as printed. Times are not affected."
+ ],
+ "funchal_to_porto_moniz": {
+  "route": "380",
+  "stops": [
+   "Funchal",
+   "Estrada Monumental",
+   "Ribeira Brava",
+   "Ribeira Brava (Partida)",
+   "Lugar de Baixo",
+   "Ponta do Sol",
+   "Madalena do Mar",
+   "Fajã Calheta",
+   "Vila da Calheta",
+   "Estrela Calheta",
+   "Estreito Calheta ER 223",
+   "Jardim do Mar",
+   "Paul do Mar",
+   "Fajã Ovelha (Igreja)",
+   "Ponta Pargo (Salão)",
+   "Cabo",
+   "Achadas da Cruz",
+   "Santa P.Moniz",
+   "Porto Moniz"
+  ],
+  "mon_fri": [
+   {
+    "route": "380",
+    "times": {
+     "Funchal": "10:00",
+     "Estrada Monumental": "10:10",
+     "Ribeira Brava": "10:55",
+     "Ribeira Brava (Partida)": "11:00",
+     "Lugar de Baixo": "11:02",
+     "Ponta do Sol": "11:05",
+     "Madalena do Mar": "11:15",
+     "Fajã Calheta": "11:20",
+     "Vila da Calheta": "11:25",
+     "Estrela Calheta": "11:30",
+     "Estreito Calheta ER 223": "11:35",
+     "Jardim do Mar": "11:45",
+     "Paul do Mar": "11:50",
+     "Fajã Ovelha (Igreja)": "12:00",
+     "Ponta Pargo (Salão)": "12:10",
+     "Cabo": "12:25",
+     "Achadas da Cruz": "12:35",
+     "Santa P.Moniz": "12:45",
+     "Porto Moniz": "13:05"
+    },
+    "obs": "Via Rápida between Estrada Monumental and Ribeira Brava; Via EXPRESSO between Fajã Ovelha (Igreja) and Ponta Pargo (Salão)."
+   }
+  ],
+  "sat_sun_hol": [
+   {
+    "route": "380",
+    "times": {
+     "Funchal": "10:00",
+     "Estrada Monumental": "10:10",
+     "Ribeira Brava": "10:55",
+     "Ribeira Brava (Partida)": "11:00",
+     "Lugar de Baixo": "11:02",
+     "Ponta do Sol": "11:05",
+     "Madalena do Mar": "11:15",
+     "Fajã Calheta": "11:20",
+     "Vila da Calheta": "11:25",
+     "Jardim do Mar": "11:35",
+     "Paul do Mar": "11:40",
+     "Fajã Ovelha (Igreja)": "11:50",
+     "Ponta Pargo (Salão)": "12:00",
+     "Achadas da Cruz": "12:20",
+     "Santa P.Moniz": "12:30",
+     "Porto Moniz": "12:45"
+    },
+    "obs": "Via Rápida between Estrada Monumental and Ribeira Brava; Via EXPRESSO from Vila da Calheta to Jardim do Mar (Estrela Calheta and Estreito Calheta ER 223 blank); Via EXPRESSO between Fajã Ovelha (Igreja) and Ponta Pargo (Salão); Cabo '-----' (not served)."
+   }
+  ]
+ },
+ "porto_moniz_to_funchal": {
+  "route": "381",
+  "stops": [
+   "Porto Moniz",
+   "Santa P.Moniz",
+   "Achadas da Cruz",
+   "Ponta Pargo (Salão)",
+   "Fajã Ovelha ER 222",
+   "Fajã Ovelha (Igreja)",
+   "Paúl do Mar",
+   "Jardim do Mar",
+   "Raposeira ER 222",
+   "Prazeres ER 222",
+   "Estreito Calheta ER 222",
+   "Estrela Calheta",
+   "Vila da Calheta",
+   "Vila da Calheta (Partida)",
+   "Fajã Calheta",
+   "C.Saúde Calheta",
+   "Atouguia",
+   "Arco Calheta ER 222",
+   "Moledos ER 222",
+   "Madalena do Mar",
+   "Canhas ER 222",
+   "Ponta do Sol",
+   "Lugar de Baixo",
+   "Lombada ER 222",
+   "Tabúa (Igreja)",
+   "Ribeira Brava",
+   "Ribeira Brava (Partida)",
+   "Estrada Monumental",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "381",
+    "times": {
+     "Porto Moniz": "16:00",
+     "Santa P.Moniz": "16:10",
+     "Achadas da Cruz": "16:15",
+     "Ponta Pargo (Salão)": "16:40",
+     "Fajã Ovelha ER 222": "16:50",
+     "Raposeira ER 222": "16:55",
+     "Prazeres ER 222": "17:00",
+     "Estreito Calheta ER 222": "17:10",
+     "Estrela Calheta": "17:15",
+     "Vila da Calheta": "17:25",
+     "Vila da Calheta (Partida)": "17:45",
+     "C.Saúde Calheta": "17:50",
+     "Atouguia": "17:55",
+     "Arco Calheta ER 222": "18:00",
+     "Moledos ER 222": "18:05",
+     "Canhas ER 222": "18:15",
+     "Ponta do Sol": "18:30",
+     "Lombada ER 222": "18:35",
+     "Tabúa (Igreja)": "18:40",
+     "Ribeira Brava": "18:55",
+     "Ribeira Brava (Partida)": "19:00",
+     "Estrada Monumental": "19:20",
+     "Funchal": "19:40"
+    },
+    "obs": "Runs via the ER 222 stops (Fajã Ovelha ER 222, Raposeira, Prazeres, Estreito Calheta ER 222, Arco Calheta, Moledos, Canhas, Lombada); '----' at Fajã Ovelha (Igreja), Paúl do Mar, Jardim do Mar, Fajã Calheta, Lugar de Baixo; '-----' at Madalena do Mar; Via Rápida between Ribeira Brava (Partida) and Estrada Monumental."
+   }
+  ],
+  "sat_sun_hol": [
+   {
+    "route": "381",
+    "times": {
+     "Porto Moniz": "16:00",
+     "Santa P.Moniz": "16:10",
+     "Achadas da Cruz": "16:15",
+     "Ponta Pargo (Salão)": "16:40",
+     "Fajã Ovelha (Igreja)": "16:50",
+     "Paúl do Mar": "17:00",
+     "Jardim do Mar": "17:05",
+     "Vila da Calheta": "17:15",
+     "Vila da Calheta (Partida)": "17:30",
+     "Fajã Calheta": "17:35",
+     "Madalena do Mar": "17:40",
+     "Ponta do Sol": "17:45",
+     "Lugar de Baixo": "17:50",
+     "Ribeira Brava": "18:00",
+     "Ribeira Brava (Partida)": "18:05",
+     "Estrada Monumental": "18:20",
+     "Funchal": "18:40"
+    },
+    "obs": "Runs down via Fajã Ovelha (Igreja), Paúl do Mar, Jardim do Mar ('----' at Fajã Ovelha ER 222); Via EXPRESSO from Jardim do Mar to Vila da Calheta (Raposeira, Prazeres, Estreito Calheta ER 222, Estrela Calheta blank); Via EXPRESSO from Fajã Calheta to Madalena do Mar (C.Saúde Calheta, Atouguia, Arco Calheta, Moledos blank); '----' at Canhas ER 222, Lombada ER 222, Tabúa (Igreja); Via Rápida between Ribeira Brava (Partida) and Estrada Monumental."
+   }
+  ]
+ }
+}

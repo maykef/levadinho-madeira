@@ -1,0 +1,913 @@
+{
+ "source": "SIGA / Horários do Funchal, 'SERVIÇO URBANO | URBAN SERVICE — 021 Monte (via Largo da Fonte)'. File 3c9626bd-81563E35-9E0D-44F0-AE75-2E34B1F58D72.pdf (1 page). Document code/date printed 'DE/HF - 06.04.2026' (no explicit 'em vigor' wording).",
+ "notes": [
+  "Only departure times from the two terminuses are printed ('Partidas de: / Departures from:'). No intermediate times and no journey time printed.",
+  "a) Até/ Dos Lombos (não passa na paragem Monte PQ Corujeira (1557)) [to/from Lombos; does not call at Monte PQ Corujeira (1557)].",
+  "b) Até Lombos e Lajinhas [to Lombos and Lajinhas].",
+  "c) Até/ Das Lajinhas (não passa na paragem Monte PQ Corujeira (1557)) [to/from Lajinhas; does not call at Monte PQ Corujeira (1557)].",
+  "d) Até paragem Monte, Tanque, D (534) (não passa na paragem Monte PQ Corujeira (1557)) [only to the stop Monte, Tanque, D (534); does not call at Monte PQ Corujeira (1557)].",
+  "Ligação direta à Est. Monumental/ Direct connection to Est. Monumental — printed on a green band together with 'e) Efetua o trajeto da carreira 001/ Route path 001'; the only time with e), Sundays/holidays 12:30 e) from Monte, is highlighted in the same green.",
+  "e) Efetua o trajeto da carreira 001/ Route path 001.",
+  "Dia 25 de Dezembro: Não se efetuam viagens. Dias 24 e 31 de Dezembro, 3ª feira de Carnaval e 5ª feira Santa: Serviço de Sábado (exceto se Domingo ou feriado). [No service on 25 December. On 24 and 31 December, Carnival Tuesday and Maundy Thursday: Saturday timetable (unless Sunday or holiday).]",
+  "Map legend: bus icon = Início carreira/Starting point; red dot = Término/Terminus; circle = Paragem/Bus stop; (A) = Código de Paragem/Bus stop code.",
+  "route_stops are given in travel order. The sheet prints two stop columns. The left one runs top to bottom from Monte PQ Corujeira (1557) (start icon) to Alfândega (154) (terminus) and passes 'Coruj Dentro', so it is the 'Monte (via C Dentro)' route. The right one starts at R 31 Janeiro, S (9) (start icon, bottom) and ends at Monte PQ Corujeira (1557) (terminus, top) via 'Largo Fonte', so it is the 'Centro (via L Fonte)' route. It is printed top to bottom from Monte and has been reversed here into travel order. Matching the columns to the departure headers is an inference from the 'via' labels and the start/terminus icons.",
+  "Day types: 'Dias úteis / Working days' = mon_fri; 'Sábados / Saturdays' = sat; 'Domingos e Feriados / Sundays and Holidays' = sun_hol.",
+  "Sundays/holidays departures from Monte are printed in the order 11:05, 12:30 e), 13:55 c) (chronological); no ordering anomaly found.",
+  "No SUSPECT values found."
+ ],
+ "departures_from_centro": {
+  "stops": [
+   "Centro (via L Fonte)"
+  ],
+  "route_stops": [
+   "R 31 Janeiro, S (9)",
+   "R 31 Janeiro Finanças (9C)",
+   "Centro C Bom Jesus (921)",
+   "Artistas (921A)",
+   "Jardins de STA Luzia (767B)",
+   "R Til, ENT R Carne Azeda (529)",
+   "Centro, APS Vermelhos, S (531)",
+   "Final Recta Til, S (533)",
+   "ESCL Bartolomeu, S (533A)",
+   "ESCL B Perestrelo, S (535)",
+   "Antes CZ LEV STA Luzia, S (537)",
+   "Igreja I C M, S (539)",
+   "Depois Igreja I C M (541)",
+   "Monte, Penha França, S (543)",
+   "CZ CAM dos Saltos (545)",
+   "Monte, Pinheirinho, S (547)",
+   "CZ Livramento, S (549)",
+   "Monte, Pedreira, S (551)",
+   "Depois Pedreira, S (553)",
+   "Monte, Antes Miradouro, S (555)",
+   "Monte, Miradouro, S (557)",
+   "Entrada Sanatório, S (559)",
+   "Monte, Centro Saúde, S (1135)",
+   "Hospital Marmeleiros, S (561)",
+   "Monte, Tanque, S (563)",
+   "ESTR Marmeleiros 223, S (563A)",
+   "ESTR Marmeleiros, S (565)",
+   "Antes Largo da Fonte (567)",
+   "Largo Fonte (569)",
+   "Tílias, Para Corujeira (542)",
+   "CAM Corujeira Dentro, BC (544)",
+   "Monte PQ Corujeira (1557)"
+  ],
+  "mon_fri": [
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "06:25 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "07:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "07:10 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "07:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "07:45 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "08:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "09:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "09:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "09:55 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "10:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "10:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "11:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "12:05 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "12:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "13:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "13:30 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "13:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "14:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "14:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "15:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "15:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "17:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "17:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "18:15 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "18:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "20:50 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "22:45 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "23:45 d)"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "06:25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "06:55 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "07:25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "07:40 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "08:25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "09:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "10:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "11:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "12:05 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "14:35 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "15:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "17:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "18:05 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "20:05 c)"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "06:35 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "07:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "07:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "10:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "12:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "13:25 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "13:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "14:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "15:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "17:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "18:05 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Centro (via L Fonte)": "20:05 c)"
+    },
+    "obs": ""
+   }
+  ]
+ },
+ "departures_from_monte": {
+  "stops": [
+   "Monte (via C Dentro)"
+  ],
+  "route_stops": [
+   "Monte PQ Corujeira (1557)",
+   "CAM Corujeira, D1 (546)",
+   "CAM Corujeira D1A (546A)",
+   "CAM Corujeira, D2A (548)",
+   "CAM Corujeira, D3A (550)",
+   "Coruj Dentro, Reforço, D (552)",
+   "Chão Marcos, Corj Fora, D (554)",
+   "Corujeira Fora, D (556)",
+   "Antes Tanque, CAM Corujeira (556A)",
+   "Monte, Tanque, D (534)",
+   "Hospital Marmeleiros, D (532)",
+   "Monte, Centro Saúde, D (1086)",
+   "Entrada Sanatório, D (530)",
+   "Monte, Miradouro, D (528)",
+   "Monte, Depois Miradouro, D (526)",
+   "Monte, Rua 1 de Maio, D (524)",
+   "Monte, Pedreira, D (522)",
+   "CZ Livramento, D (520)",
+   "Monte, Pinheirinho, D (518)",
+   "Antes CZ CAM dos Saltos (516)",
+   "Monte, Penha França, D (514)",
+   "Antes Igreja I C M (512)",
+   "Igreja I C M, D (510)",
+   "Depois CZ LEV STA Luzia, D (508)",
+   "ESCL B Perestrelo, D (506)",
+   "Rua Til, D (504)",
+   "R Til, APS Vermelhos, D (502)",
+   "R Til Ant CZ R 31 Jan, D (500)",
+   "Cambridge School (150)",
+   "Tribunal, D (150A)",
+   "Esfera (152)",
+   "Alfândega (154)"
+  ],
+  "mon_fri": [
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "05:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "06:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "06:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "06:50 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "07:10 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "07:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "07:40 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "07:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "08:15 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "09:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "09:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "09:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "10:20 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "11:25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "11:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "12:35 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "13:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "13:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "14:00 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "14:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "14:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "15:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "15:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "16:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "17:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "17:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "18:40 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "19:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "21:20 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "23:10 c)"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "05:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "06:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "06:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "07:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "07:30 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "08:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "08:15 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "08:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "09:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "10:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "11:25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "12:35 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "15:00 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "15:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "18:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "18:45 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "20:30 c)"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "06:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "06:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "07:25 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "08:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "08:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "11:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "12:30 e)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "13:55 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "14:25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "14:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "16:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "18:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "18:35 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "021",
+    "times": {
+     "Monte (via C Dentro)": "20:30 c)"
+    },
+    "obs": ""
+   }
+  ]
+ }
+}

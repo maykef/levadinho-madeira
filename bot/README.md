@@ -216,18 +216,26 @@ publicly readable at levadinho-madeira.com/bot/. Secrets live only in the git-ig
 
 ## Running it
 
+**Since the slim-down (Dec 2026) the bot runs in the one Levadinho container** (`compose.yml`, see the repo
+README: model, database, webhook and job scheduler under supervisord). From the host:
+
 ```
-bot/start.sh   # model → webhook + guide → Tailscale Funnel → points Meta's webhook at it → checks the token
-bot/stop.sh    # stops all three, frees the GPU
+./lv status            # processes + every job
+./lv bot up            # checks the GPU, starts the model, waits until it answers
+./lv bot down          # stops the model, frees the GPU; the webhook stays up and queues questions
+./lv bot restart       # FULL restart: model + webhook, GPU shown in between
+./lv webhook           # webhook only (wording or .env changes)
 ```
 
-**Check the GPU is free before starting.** `start.sh` still starts the model straight away; with
-wake-on-demand (below) it is enough to keep the webhook running and let the model come and go.
-The model takes about 85 GB. The container has
-`--restart no`, so the bot is off after a reboot until started.
-- **Model:** vLLM in Docker `levadinho-llm`, Qwen3.6-35B-A3B-FP8, `127.0.0.1:8001`. Takes about 2 min
+`bot/start.sh`, `stop.sh`, `watchdog.sh` and `db/backup.sh` are gone: their jobs are `levadinho bot up/down`,
+the `watchdog` job (ops/bin/lv-watchdog) and the `backup` job (ops/bin/lv-backup → /mnt/tank/levadinho_restore).
+The notes below describe the bot itself; where they say `start.sh`/`stop.sh`, read `./lv bot up`/`down`.
+
+**Check the GPU is free before starting.** The model takes about 85 GB and is off when the container starts
+(`LV_MODEL_AUTOSTART=false`); with wake-on-demand the webhook starts it by itself when a queued question waits.
+- **Model:** vLLM (supervisord program `llm` in the container), Qwen3.6-35B-A3B-FP8, `127.0.0.1:8001`. Takes about 2 min
   to load; answers take about 0.5–1.5 s with thinking disabled.
-- **Webhook:** uvicorn `app:app` on `127.0.0.1:5020`, PID in `app.pid`, log in `app.log`. Each
+- **Webhook:** uvicorn `app:app` on `127.0.0.1:5020` (program `webhook`), log in `data/logs/webhook.log`. Each
   incoming message logs its type and the last 4 digits of the sender.
 - **Public URL (since 2026-09-28):** Tailscale Funnel, path `/levadinho` → `127.0.0.1:5020`, so
   the permanent base is `https://microscopy-rig-system.tail53cc58.ts.net/levadinho` (the prefix is

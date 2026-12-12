@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+# Container start (root): prepare folders, make sure the database exists and has every schema, then hand over to
+# supervisord. First start on a new machine: if data/restore/levadinho.dump exists (install.sh puts the backup there),
+# the database is restored from it before the schemas are applied (they are idempotent).
+set -euo pipefail
+PGDATA=/var/lib/postgresql/levadinho
+PGBIN=/usr/lib/postgresql/16/bin
+mkdir -p /run/supervisor /run/postgresql /app/data/logs
+chown app:app /run/supervisor /app/data /app/data/logs
+# anything a root `docker exec` left in data/ goes back to the app user (the database files are not under /app/data)
+find /app/data -xdev -user 0 -not -path '/app/data/pg*' -exec chown app:app {} + 2>/dev/null || true
+chown postgres:postgres /run/postgresql
+export LV_MODEL_AUTOSTART=${LV_MODEL_AUTOSTART:-false} LV_SCHEDULER_AUTOSTART=${LV_SCHEDULER_AUTOSTART:-true}
+# git inside the container: pushes over HTTPS with the GitHub token from secrets/gh-token (install.sh writes it)
+cd /
+git config --system --replace-all safe.directory /app
+git config --system url."https://github.com/".insteadOf git@github.com:
+git config --system credential.https://github.com.helper '!gh auth git-credential'
+[ -n "${LV_GIT_NAME:-}" ] && git config --system user.name "$LV_GIT_NAME"
+[ -n "${LV_GIT_EMAIL:-}" ] && git config --system user.email "$LV_GIT_EMAIL"
+
+[ -f /app/bot/.env ] || { echo "bot/.env is missing: restore it (install.sh) before starting"; exit 1; }
+# DB_URL in bot/.env decides the role, password, port and database: postgresql://user:pass@127.0.0.1:5433/levadinho
+read -r DBUSER DBPASS DBPORT DBNAME < <(python3 - <<'P'
+import re, urllib.parse
+url = next(l.split("=", 1)[1].strip() for l in open("/app/bot/.env") if l.startswith("DB_URL="))
+u = urllib.parse.urlparse(url)
+print(u.username, urllib.parse.unquote(u.password or ""), u.port or 5432, u.path.lstrip("/"))
+P
+)
+
+pg() { su postgres -s /bin/bash -c "$*"; }
+if [ ! -s "$PGDATA/PG_VERSION" ]; then
+  echo "initialising the database in $PGDATA"
+  mkdir -p "$PGDATA"; chown postgres:postgres "$PGDATA"; chmod 700 "$PGDATA"
+  pg "$PGBIN/initdb -D $PGDATA -E UTF8 --locale=C.UTF-8 -A scram-sha-256 -U postgres --pwfile=<(echo $DBPASS)" >/dev/null
+  cat >> "$PGDATA/postgresql.conf" <<C
+listen_addresses = '127.0.0.1'
+port = $DBPORT
+unix_socket_directories = '/run/postgresql'
+timezone = 'Atlantic/Madeira'
+log_timezone = 'Atlantic/Madeira'
+C
+  echo "local all postgres peer" > "$PGDATA/pg_hba.conf"
+  echo "host all all 127.0.0.1/32 scram-sha-256" >> "$PGDATA/pg_hba.conf"
+fi
+sed -i "s/^port = .*/port = $DBPORT/" "$PGDATA/postgresql.conf"
+
+pg "$PGBIN/pg_ctl -D $PGDATA -w -o '-c listen_addresses=' start" >/dev/null
+P() { su postgres -s /bin/bash -c "psql -X -q -v ON_ERROR_STOP=1 -p $DBPORT -h /run/postgresql $*"; }
+P "-d postgres" <<S
+DO \$\$ BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = '$DBUSER') THEN CREATE ROLE "$DBUSER" LOGIN; END IF;
+END \$\$;
+ALTER ROLE "$DBUSER" WITH LOGIN PASSWORD '$DBPASS';
+S
+if ! P "-d postgres -tAc \"SELECT 1 FROM pg_database WHERE datname = '$DBNAME'\"" | grep -q 1; then
+  P "-d postgres -c 'CREATE DATABASE \"$DBNAME\" OWNER \"$DBUSER\"'"
+  P "-d $DBNAME" <<S
+CREATE EXTENSION IF NOT EXISTS postgis; CREATE EXTENSION IF NOT EXISTS pg_trgm;
+CREATE EXTENSION IF NOT EXISTS unaccent; CREATE EXTENSION IF NOT EXISTS fuzzystrmatch;
+S
+  if [ -s /app/data/restore/levadinho.dump ]; then
+    echo "restoring the database from data/restore/levadinho.dump"
+    su postgres -s /bin/bash -c "pg_restore -p $DBPORT -h /run/postgresql -d $DBNAME --no-owner --no-acl --role=$DBUSER /app/data/restore/levadinho.dump" \
+      2>&1 | grep -v "spatial_ref_sys" | tail -20 || true
+  fi
+fi
+for f in /app/bot/db/schema.sql /app/backend/schema.sql /app/ops/schema.sql; do
+  su postgres -s /bin/bash -c "psql -X -q -p $DBPORT -h /run/postgresql -d $DBNAME -c 'SET ROLE \"$DBUSER\"' -f $f" >/dev/null 2>/app/data/logs/schema.err \
+    || su postgres -s /bin/bash -c "psql -X -q -v ON_ERROR_STOP=1 -p $DBPORT -h /run/postgresql -d $DBNAME -f $f" >/dev/null
+done
+P "-d $DBNAME" <<S
+GRANT ALL ON SCHEMA public TO "$DBUSER";
+DO \$\$ DECLARE s text; BEGIN
+  FOREACH s IN ARRAY ARRAY['public','kb','collect'] LOOP
+    EXECUTE format('GRANT ALL ON ALL TABLES IN SCHEMA %I TO %I', s, '$DBUSER');
+    EXECUTE format('GRANT ALL ON ALL SEQUENCES IN SCHEMA %I TO %I', s, '$DBUSER');
+    EXECUTE format('GRANT USAGE, CREATE ON SCHEMA %I TO %I', s, '$DBUSER');
+  END LOOP; END \$\$;
+S
+pg "$PGBIN/pg_ctl -D $PGDATA -w stop" >/dev/null
+echo "database ready (port $DBPORT)"
+exec /usr/bin/supervisord -c /etc/supervisor/supervisord.conf

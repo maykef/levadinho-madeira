@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# One `ops/run.py tick` at the start of every minute (it replaces the host's `* * * * *` cron line).
+cd /app || exit 1
+. /usr/local/bin/lv-env
+while true; do
+  python ops/run.py tick
+  sleep $(( 60 - $(date +%-S) ))
+done

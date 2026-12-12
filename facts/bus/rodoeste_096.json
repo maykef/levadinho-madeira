@@ -1,0 +1,1179 @@
+{
+ "source": "SIGA / Rodoeste, 'Carreira 96 - FUNCHAL - CORTICEIRAS, JARDIM SERRA e CORRIDA'. File 89eab2f5-471E790A-3436-48E4-9679-DAC75FBD3F66.pdf (2 pages: p.1 'Segunda a Sexta-feira (dias úteis)'; p.2 'Sábados úteis' and 'Domingos e Feriados'). No validity date printed.",
+ "notes": [
+  "Observações (printed on both pages):",
+  "a) Partida do Marco e Fonte da Pedra [departs from Marco and Fonte da Pedra].",
+  "c) via Fonte da Rocha.",
+  "VR - VIA RÁPIDA [expressway].",
+  "PE. - realiza-se no Período Escolar, sujeito ao horário lectivo [runs in the school period only, subject to the school timetable].",
+  "* - No Período Não Escolar circula pela Estrada Regional até ao FUNCHAL [outside the school period it runs on the regional road to Funchal] (used on weekday 07:30 VR* at Estreito).",
+  "T - Transbordo no Estreito de Câmara de Lobos [change of bus at Estreito de Câmara de Lobos].",
+  "d) - Circula na Carreira nº 137 - Funchal - Covão (paragem junto à Escola do Estreito) [runs as line 137 Funchal - Covão, stop by the Estreito school].",
+  "e) - Circula na Carreira nº 137 - Estreito - Covão - Funchal [runs as line 137 Estreito - Covão - Funchal].",
+  "Não se realizam viagens a 25 de Dezembro [no service on 25 December].",
+  "Nota: Eventualmente este horário, poderá ser alterado ou reajustado a pedido dos utentes sem AVISO PRÉVIO [the timetable may be changed at users' request WITHOUT PRIOR NOTICE].",
+  "Column headers, outbound: 'FUNCHAL PARTIDA' (departure), 'ESTREITO Passagem Prevista' (expected passing time), 'Destino Final' (final destination, kept in 'destination'), 'Observações' (route variant, kept in 'obs'). Times at Corticeiras/Jardim Serra/Corrida are not printed for outbound trips.",
+  "Column headers, inbound: 'CORRIDA PARTIDA', 'J. SERRA PARTIDA', 'Corticeiras Passagem Prevista', 'Observações' (route variant, kept in 'obs'), 'ESTREITO Passagem Prevista', 'FUNCHAL CHEGADA Prevista' (expected arrival).",
+  "'----' cells = not served; omitted. Inbound trips marked 'T' at Estreito have a blank, grey-shaded Funchal cell (no Funchal arrival printed).",
+  "On the outbound tables the Estreito cell is grey-shaded on the 'T -' trips and on the weekday 18:35 PE trip; the sheet does not explain the shading (probably the transfer trips).",
+  "Day types: 'Segunda a Sexta-feira (dias úteis)' = mon_fri; 'Sábados úteis' = sat (working Saturdays); 'Domingos e Feriados' = sun_hol. Two sun_hol rows are marked Sundays only: outbound '(só ao Domingo)' Estreito 10:15, inbound '(só aos Domingos) - 06h35'.",
+  "Weekday times '18.20' (outbound Funchal) and '16.30' (inbound J. Serra) are printed with a dot instead of a colon; kept as printed.",
+  "SUSPECT: weekday outbound trip Funchal 19:15 (Corrida via Castelejo/Fontes/Marco) shows Estreito 'Passagem Prevista' 13:45, which is before its departure. Probably a misprint (other Funchal departures reach Estreito 25-45 min later). Do not publish the Estreito time for this trip.",
+  "SUSPECT/AMBIGUOUS: sun_hol inbound row '(só aos Domingos) - 06h35' is printed across both the Corrida and the J. Serra departure columns, so the departure stop for 06:35 cannot be told from the sheet. Only Corticeiras 06:40 and Estreito 06:50 T are clear."
+ ],
+ "funchal_to_corticeiras_jardim_serra_corrida": {
+  "stops": [
+   "Funchal",
+   "Estreito"
+  ],
+  "mon_fri": [
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "07:00",
+     "Estreito": "07:35"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 07:30",
+     "Estreito": "08:10"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "08:15 VR",
+     "Estreito": "08:50"
+    },
+    "destination": "Corrida",
+    "obs": "via C. Podão/Marco F. Pedra"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "09:00",
+     "Estreito": "09:45"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "09:45",
+     "Estreito": "10:25"
+    },
+    "destination": "Corrida",
+    "obs": "via Fontes/Marco F. Pedra"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 09:45",
+     "Estreito": "10:25"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "10:45",
+     "Estreito": "11:25"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "11:30",
+     "Estreito": "12:10"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fontes/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 11:30",
+     "Estreito": "12:10"
+    },
+    "destination": "Corrida",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "12:15",
+     "Estreito": "13:00"
+    },
+    "destination": "Corrida",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "13:20 VR PE.",
+     "Estreito": "13:45"
+    },
+    "destination": "Fôro-Corticeiras-Fontes",
+    "obs": "(printed across the Destino Final and Observações columns)"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "13:20",
+     "Estreito": "14:00"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "14:15",
+     "Estreito": "15:00"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 14:15",
+     "Estreito": "15:00"
+    },
+    "destination": "Corrida",
+    "obs": "via Castelejo/Fontes/Marco"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "15:15 c)",
+     "Estreito": "16:00"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "16:15",
+     "Estreito": "17:00"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 16:15",
+     "Estreito": "17:00"
+    },
+    "destination": "Corrida",
+    "obs": "via Fontes/Marco F. Pedra"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "16:45",
+     "Estreito": "17:30"
+    },
+    "destination": "Corrida",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "16:45",
+     "Estreito": "17:30"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "17:15",
+     "Estreito": "18:00"
+    },
+    "destination": "Corrida",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "17:15",
+     "Estreito": "18:00"
+    },
+    "destination": "Corticeiras",
+    "obs": "via Fontes/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 17:30 VR",
+     "Estreito": "18:00"
+    },
+    "destination": "Corticeiras",
+    "obs": "via Fontes/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "17:30",
+     "Estreito": "18:10"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "18:00 VR",
+     "Estreito": "18:25"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Estreito": "18:35 PE"
+    },
+    "destination": "Corrida",
+    "obs": "via Fontes/Marco F. Pedra (no Funchal departure printed: Funchal cell blank/shaded; starts at Estreito)"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "18:15 VR",
+     "Estreito": "18:45"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "18.20",
+     "Estreito": "19:05"
+    },
+    "destination": "Corrida",
+    "obs": "via Fontes/Marco F. Pedra"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "18:45",
+     "Estreito": "19:25"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "19:15",
+     "Estreito": "13:45"
+    },
+    "destination": "Corrida",
+    "obs": "via Castelejo/Fontes/Marco (SUSPECT: Estreito time 13:45 is before the 19:15 Funchal departure)"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 19:15",
+     "Estreito": "19:55"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 19:15",
+     "Estreito": "19:55"
+    },
+    "destination": "Corticeiras",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "19:50",
+     "Estreito": "20:25"
+    },
+    "destination": "Corticeiras",
+    "obs": "via C. Podão/Corticeiras/Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "20:15",
+     "Estreito": "20:50"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 21:15",
+     "Estreito": "21:50"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "22:15 d)",
+     "Estreito": "22:55"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fontes/Corticeiras"
+   }
+  ],
+  "sat": [
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "07:00",
+     "Estreito": "07:35"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 08:05",
+     "Estreito": "08:50"
+    },
+    "destination": "Corrida",
+    "obs": "via C. Podão/Marco F. Pedra"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "09:00",
+     "Estreito": "09:45"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "11:15",
+     "Estreito": "12:00"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Castelejo/Fontes/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "12:05",
+     "Estreito": "12:45"
+    },
+    "destination": "Corrida",
+    "obs": "via C. Podão/Marco F. Pedra"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "13:05",
+     "Estreito": "13:45"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "14:05",
+     "Estreito": "14:45"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "15:05",
+     "Estreito": "15:45"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "16:05 c)",
+     "Estreito": "16:45"
+    },
+    "destination": "Corrida",
+    "obs": "via C. Podão/Marco F. Pedra"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "17:30",
+     "Estreito": "18:10"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "17:30 c)",
+     "Estreito": "18:10"
+    },
+    "destination": "Corrida",
+    "obs": "via Fontes/Marco F.Pedra"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "18:45",
+     "Estreito": "19:25"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "19:50",
+     "Estreito": "20:25"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "21:15",
+     "Estreito": "21:50"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "07:00",
+     "Estreito": "07:35"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "T - 08:05",
+     "Estreito": "08:50"
+    },
+    "destination": "Corrida",
+    "obs": "via Castelejo/Fontes/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "09:00",
+     "Estreito": "09:45"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Estreito": "10:15"
+    },
+    "destination": "Corticeiras",
+    "obs": "via Fontes/Corticeiras; Funchal cell reads '(só ao Domingo)' [Sundays only] instead of a time"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "11:15",
+     "Estreito": "12:00"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Castelejo/Fontes/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "13:05",
+     "Estreito": "13:45"
+    },
+    "destination": "Corrida",
+    "obs": "via C. Podão/Marco F. Pedra"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "15:05",
+     "Estreito": "15:45"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "16:05 c)",
+     "Estreito": "16:45"
+    },
+    "destination": "Corrida",
+    "obs": "via C. Podão/Marco F. Pedra"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "17:30",
+     "Estreito": "18:10"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "18:45",
+     "Estreito": "19:25"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "19:50",
+     "Estreito": "20:25"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Funchal": "21:15",
+     "Estreito": "21:50"
+    },
+    "destination": "Jardim Serra",
+    "obs": "via C. Podão/Corticeiras"
+   }
+  ]
+ },
+ "corrida_jardim_serra_corticeiras_to_funchal": {
+  "stops": [
+   "Corrida",
+   "J. Serra",
+   "Corticeiras",
+   "Estreito",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "05:45",
+     "Estreito": "05:55",
+     "Funchal": "06:35"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "06:10 a)",
+     "Corticeiras": "06:15",
+     "Estreito": "06:25",
+     "Funchal": "07:10"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corticeiras": "06:40",
+     "Estreito": "06:50",
+     "Funchal": "07:35"
+    },
+    "obs": "via Fontes"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "06:50 a)",
+     "Corticeiras": "07:00",
+     "Estreito": "07:15",
+     "Funchal": "08:00"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "06:55",
+     "Estreito": "07:15 VR",
+     "Funchal": "07:45"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corticeiras": "07:00 PE.",
+     "Estreito": "07:15 VR",
+     "Funchal": "07:45"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "07:05",
+     "Corticeiras": "07:10",
+     "Estreito": "07:30 VR*",
+     "Funchal": "08:00"
+    },
+    "obs": "via Fontes"
+   },
+   {
+    "route": "96",
+    "times": {},
+    "obs": "Row printed as text across the Corrida/J. Serra/Corticeiras columns: 'P.Escolar 07:20 - CORTICEIRAS, MARCO, CORRIDA, FÔRO' and across the Estreito/Funchal columns: 'Termina na Escola Estreito' [school period only, 07:20, Corticeiras, Marco, Corrida, Fôro; ends at the Estreito school]. No stop-column time printed."
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "07:45",
+     "Estreito": "08:00 VR",
+     "Funchal": "08:35"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "07:45 a)",
+     "Estreito": "08:15 VR",
+     "Funchal": "08:45"
+    },
+    "obs": "via Fontes"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corticeiras": "08:05",
+     "Estreito": "08:15 VR",
+     "Funchal": "08:45"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "08:00",
+     "Corticeiras": "08:05",
+     "Estreito": "08:15 c)",
+     "Funchal": "09:00"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "08:45",
+     "Estreito": "09:00",
+     "Funchal": "09:45"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corticeiras": "08:50 PE.",
+     "Estreito": "09:15 VR",
+     "Funchal": "09:45"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "09:00 a)",
+     "Corticeiras": "09:05",
+     "Estreito": "09:15",
+     "Funchal": "10:00"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "10:15",
+     "Corticeiras": "10:20",
+     "Estreito": "10:30",
+     "Funchal": "11:15"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "11:00",
+     "Estreito": "11:15 T"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "11:00 a)",
+     "Corticeiras": "11:05",
+     "Estreito": "11:15",
+     "Funchal": "12:00"
+    },
+    "obs": "via Fontes"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "12:00",
+     "Corticeiras": "12:05",
+     "Estreito": "12:15",
+     "Funchal": "13:00"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "12:40",
+     "Estreito": "12:50 T"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "12:45",
+     "Corticeiras": "12:50",
+     "Estreito": "13:05",
+     "Funchal": "13:45"
+    },
+    "obs": "via Fontes"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Estreito": "13:45 VR",
+     "Funchal": "14:15"
+    },
+    "obs": "Text printed across the Corrida/J. Serra/Corticeiras/Observações columns: 'Saída do Estreito às 13h15, Fontes, Corticeiras e Fôro' [leaves Estreito 13:15, via Fontes, Corticeiras and Fôro]."
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "13:30",
+     "Corticeiras": "13:35",
+     "Estreito": "13:45",
+     "Funchal": "14:30"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "14:30",
+     "Corticeiras": "14:35",
+     "Estreito": "14:45",
+     "Funchal": "15:30"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "15:15 a)",
+     "Estreito": "15:40 T"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "15:30",
+     "Corticeiras": "15:35",
+     "Estreito": "15:45",
+     "Funchal": "16:30"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "16.30",
+     "Corticeiras": "16:35",
+     "Estreito": "16:45 VR",
+     "Funchal": "17:15"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "17:20 a)",
+     "Estreito": "17:30 T"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "17:30",
+     "Corticeiras": "17:35",
+     "Estreito": "17:45",
+     "Funchal": "18:30"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "17:45",
+     "Estreito": "17:55 VR",
+     "Funchal": "18:25"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "18:00",
+     "Corticeiras": "18:05",
+     "Estreito": "18:10 VR",
+     "Funchal": "18:40"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "18:50",
+     "Corticeiras": "18:55",
+     "Estreito": "19:00",
+     "Funchal": "19:45"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "20:00",
+     "Corticeiras": "20:05",
+     "Estreito": "20:20",
+     "Funchal": "20:55"
+    },
+    "obs": "via C.Podão"
+   }
+  ],
+  "sat": [
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "05:45",
+     "Estreito": "05:55",
+     "Funchal": "06:35"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "06:35 a)",
+     "Estreito": "06:45",
+     "Funchal": "07:30"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "07:50 a)",
+     "Corticeiras": "08:00",
+     "Estreito": "08:15 c)",
+     "Funchal": "08:55"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corticeiras": "08:05",
+     "Estreito": "08:15 T"
+    },
+    "obs": "via Fontes"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "08:00",
+     "Estreito": "08:15 VR",
+     "Funchal": "08:45"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "09:00 a)",
+     "Corticeiras": "09:05",
+     "Estreito": "09:15",
+     "Funchal": "10:00"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "10:15",
+     "Corticeiras": "10:20",
+     "Estreito": "10:25",
+     "Funchal": "11:10"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corticeiras": "11:00",
+     "Estreito": "11:05",
+     "Funchal": "11:50"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "12:30",
+     "Corticeiras": "12:35",
+     "Estreito": "12:45",
+     "Funchal": "13:30"
+    },
+    "obs": "via Fontes/Castelejo"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "13:00 a)",
+     "Corticeiras": "13:05",
+     "Estreito": "13:15",
+     "Funchal": "13:55"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "14:05",
+     "Estreito": "14:15",
+     "Funchal": "15:00"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "15:05",
+     "Corticeiras": "15:10",
+     "Estreito": "15:15",
+     "Funchal": "16:00"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "16:05",
+     "Corticeiras": "16:10",
+     "Estreito": "16:15",
+     "Funchal": "17:00"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "17:00 a)",
+     "Corticeiras": "17:05",
+     "Estreito": "17:15 T"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "18:35",
+     "Corticeiras": "18:40",
+     "Estreito": "18:45",
+     "Funchal": "19:25"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "20:00",
+     "Corticeiras": "20:05",
+     "Estreito": "20:15",
+     "Funchal": "20:55"
+    },
+    "obs": "via C.Podão"
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "05:45",
+     "Corticeiras": "05:50",
+     "Estreito": "05:55",
+     "Funchal": "06:35"
+    },
+    "obs": "via C. Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corticeiras": "06:40",
+     "Estreito": "06:50 T"
+    },
+    "obs": "Text printed across the Corrida and J. Serra departure columns: '(só aos Domingos) - 06h35' [Sundays only, 06:35; the sheet does not say from which stop]; via C. Podão; Funchal cell blank/shaded."
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "06:35 a)",
+     "Estreito": "06:50 e)",
+     "Funchal": "08:00"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "08:00",
+     "Estreito": "08:15 e)",
+     "Funchal": "09:15"
+    },
+    "obs": "via Fôro"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "09:00 a)",
+     "Corticeiras": "09:05",
+     "Estreito": "09:15",
+     "Funchal": "10:00"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "10:15",
+     "Corticeiras": "10:20",
+     "Estreito": "10:25",
+     "Funchal": "11:10"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corticeiras": "11:00",
+     "Estreito": "11:05",
+     "Funchal": "11:50"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "12:45",
+     "Corticeiras": "12:50",
+     "Estreito": "13:00",
+     "Funchal": "13:40"
+    },
+    "obs": "via Fontes"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "14:00 a)",
+     "Corticeiras": "14:05",
+     "Estreito": "14:15",
+     "Funchal": "14:55"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "16:05",
+     "Corticeiras": "16:10",
+     "Estreito": "16:15",
+     "Funchal": "17:00"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "Corrida": "17:00 a)",
+     "Corticeiras": "17:05",
+     "Estreito": "17:15 T"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "18:35",
+     "Corticeiras": "18:40",
+     "Estreito": "18:45",
+     "Funchal": "19:25"
+    },
+    "obs": "via C.Podão"
+   },
+   {
+    "route": "96",
+    "times": {
+     "J. Serra": "20:00",
+     "Corticeiras": "20:05",
+     "Estreito": "20:15",
+     "Funchal": "20:55"
+    },
+    "obs": "via C.Podão"
+   }
+  ]
+ }
+}

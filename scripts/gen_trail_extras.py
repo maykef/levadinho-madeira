@@ -22,7 +22,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FACTS = os.path.join(ROOT, "seo_research", "facts", "tunnels_exposure.json")
+FACTS = os.path.join(ROOT, "facts", "tunnels_exposure.json")
 OUT = os.path.join(ROOT, "trail_extras.json")
 IFCN_LIST = ("https://ifcn.madeira.gov.pt/en/atividades-de-natureza/percursos-pedestres-recomendados/"
              "percursos-pedestres-recomendados.html")

@@ -1,0 +1,273 @@
+{
+ "source": "SIGA Rodoeste — 'Horário da carreira regular de transporte colectivo de passageiros', FUNCHAL - CARVALHAL, Carreira n.º 146; downloaded from siga.madeira.gov.pt/horarios on 2026-12-02 (rod_146.pdf, PDF created 2024-06-19); no validity date printed.",
+ "notes": [
+  "New numbering (SIGA page): 324/325 Funchal - Carvalhal via Estrada Regional, 326/327 VIA RÁPIDA.",
+  "OBSERVAÇÕES: Não se realizam viagens a 25 de Dezembro (no trips on 25 December).",
+  "'Rª Brava' is printed twice in a row with no label; keyed '(1)' and '(2)' in printed order. 'VIA RÁPIDA' = expressway, no times for the stops it spans.",
+  "Funchal → Carvalhal Mon–Fri: 18h30 (old road, Rª Brava 19h45) and 19h05 (VIA RÁPIDA, Rª Brava 19h35) both reach Rª Brava for ONE 20h00 departure; shared times repeated.",
+  "Carvalhal → Funchal Mon–Fri: the 07h45 Socorro bus reaches Rª Brava 08h35 and splits: 08h45 VIA RÁPIDA (Funchal 09h20) and 08h50 old road (Funchal 10h05); shared times repeated.",
+  "Local columns not to Funchal: Mon–Fri Ponta Sol 12.30 → Achada 12.40 → L. São João 12.45, and back L. São João 12.45 / Achada 12.40 / Monte 12.50 → Ponta Sol 13.00 (printed as such; Achada before L. São João on the return looks inconsistent) — left out."
+ ],
+ "funchal_to_carvalhal": {
+  "stops": [
+   "Funchal",
+   "Cª Lobos",
+   "Estreito C.Lobos",
+   "Qª Grande",
+   "Campanário",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Tabúa",
+   "Lugar Baixo",
+   "Lombada",
+   "Ponta Sol",
+   "Monte",
+   "Achada",
+   "L. São João",
+   "Canhas",
+   "Levada Poiso",
+   "Carvalhal",
+   "Socorro"
+  ],
+  "mon_fri": [
+   {
+    "route": "146",
+    "times": {
+     "Funchal": "14.15",
+     "Cª Lobos": "14.40",
+     "Estreito C.Lobos": "14.55",
+     "Qª Grande": "15.05",
+     "Campanário": "15.15",
+     "Rª Brava (1)": "15.30",
+     "Rª Brava (2)": "15.40",
+     "Tabúa": "15.45",
+     "Lombada": "15.50",
+     "Ponta Sol": "15.55",
+     "Monte": "16.05",
+     "Levada Poiso": "16.20",
+     "Carvalhal": "16.25",
+     "Socorro": "16.30"
+    }
+   },
+   {
+    "route": "146",
+    "times": {
+     "Funchal": "16.30",
+     "Rª Brava (1)": "17.05",
+     "Rª Brava (2)": "17.30",
+     "Tabúa": "17.35",
+     "Lugar Baixo": "17.35",
+     "Ponta Sol": "17.45",
+     "Achada": "18.00",
+     "Levada Poiso": "18.10",
+     "Carvalhal": "18.15",
+     "Socorro": "18.20"
+    },
+    "obs": "Funchal → Rª Brava VIA RÁPIDA."
+   },
+   {
+    "route": "146",
+    "times": {
+     "Funchal": "18.20",
+     "Rª Brava (1)": "18.55",
+     "Rª Brava (2)": "19.00",
+     "Tabúa": "19.05",
+     "Lombada": "19.10",
+     "Ponta Sol": "19.15",
+     "Achada": "19.25",
+     "Levada Poiso": "19.35",
+     "Carvalhal": "19.40",
+     "Socorro": "19.45"
+    },
+    "obs": "Funchal → Rª Brava VIA RÁPIDA."
+   },
+   {
+    "route": "146",
+    "times": {
+     "Funchal": "18.30",
+     "Cª Lobos": "18.55",
+     "Estreito C.Lobos": "19.10",
+     "Qª Grande": "19.20",
+     "Campanário": "19.30",
+     "Rª Brava (1)": "19.45",
+     "Rª Brava (2)": "20.00",
+     "Tabúa": "20.05",
+     "Lombada": "20.10",
+     "Ponta Sol": "20.15",
+     "Canhas": "20.25",
+     "Levada Poiso": "20.30",
+     "Carvalhal": "20.35"
+    }
+   },
+   {
+    "route": "146",
+    "times": {
+     "Funchal": "19.05",
+     "Rª Brava (1)": "19.35",
+     "Rª Brava (2)": "20.00",
+     "Tabúa": "20.05",
+     "Lombada": "20.10",
+     "Ponta Sol": "20.15",
+     "Canhas": "20.25",
+     "Levada Poiso": "20.30",
+     "Carvalhal": "20.35"
+    },
+    "obs": "Funchal → Rª Brava VIA RÁPIDA; from Rª Brava the same bus as the 18.30."
+   }
+  ],
+  "sat": [
+   {
+    "route": "146",
+    "times": {
+     "Funchal": "17.35",
+     "Qª Grande": "17.55",
+     "Campanário": "18.05",
+     "Rª Brava (1)": "18.20",
+     "Rª Brava (2)": "19.00",
+     "Tabúa": "19.05",
+     "Lombada": "19.10",
+     "Ponta Sol": "19.15",
+     "Canhas": "19.30"
+    },
+    "obs": "Funchal → Qª Grande VIA RÁPIDA."
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "146",
+    "times": {
+     "Funchal": "19.05",
+     "Cª Lobos": "19.30",
+     "Estreito C.Lobos": "19.40",
+     "Qª Grande": "19.50",
+     "Campanário": "20.00",
+     "Rª Brava (1)": "20.10",
+     "Rª Brava (2)": "20.25",
+     "Tabúa": "20.30",
+     "Lombada": "20.35",
+     "Ponta Sol": "20.35",
+     "Canhas": "20.45",
+     "Levada Poiso": "20.50",
+     "Carvalhal": "20.55"
+    },
+    "obs": "Column 'Dom. Feriados'."
+   }
+  ]
+ },
+ "carvalhal_to_funchal": {
+  "stops": [
+   "Socorro",
+   "Carvalhal",
+   "Levada Poiso",
+   "Canhas",
+   "L. São João",
+   "Achada",
+   "Monte",
+   "Ponta Sol",
+   "Lombada",
+   "Lugar Baixo",
+   "Tabúa",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Campanário",
+   "Qª Grande",
+   "Estreito C.Lobos",
+   "Cª Lobos",
+   "Funchal"
+  ],
+  "sat": [
+   {
+    "route": "146",
+    "times": {
+     "Carvalhal": "06.00",
+     "Levada Poiso": "06.00",
+     "Canhas": "06.05",
+     "Ponta Sol": "06.10",
+     "Lombada": "06.15",
+     "Tabúa": "06.20",
+     "Rª Brava (1)": "06.30",
+     "Rª Brava (2)": "06.35",
+     "Campanário": "06.45",
+     "Qª Grande": "06.55",
+     "Funchal": "07.35"
+    },
+    "obs": "Qª Grande → Funchal VIA RÁPIDA."
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "146",
+    "times": {
+     "Carvalhal": "06.00",
+     "Levada Poiso": "06.00",
+     "Canhas": "06.05",
+     "Ponta Sol": "06.10",
+     "Lombada": "06.15",
+     "Tabúa": "06.20",
+     "Rª Brava (1)": "06.30",
+     "Rª Brava (2)": "06.35",
+     "Campanário": "06.45",
+     "Qª Grande": "06.55",
+     "Estreito C.Lobos": "07.10",
+     "Cª Lobos": "07.25",
+     "Funchal": "07.50"
+    },
+    "obs": "Column 'Domingo se Feriados'."
+   }
+  ],
+  "mon_fri": [
+   {
+    "route": "146",
+    "times": {
+     "Socorro": "06.15",
+     "Carvalhal": "06.15",
+     "Levada Poiso": "06.20",
+     "Achada": "06.30",
+     "Ponta Sol": "06.40",
+     "Lombada": "06.45",
+     "Tabúa": "06.50",
+     "Rª Brava (1)": "07.00",
+     "Rª Brava (2)": "07.00",
+     "Funchal": "07.30"
+    },
+    "obs": "Rª Brava → Funchal VIA RÁPIDA."
+   },
+   {
+    "route": "146",
+    "times": {
+     "Socorro": "07.45",
+     "Carvalhal": "07.45",
+     "Levada Poiso": "07.50",
+     "Monte": "08.00",
+     "Ponta Sol": "08.15",
+     "Lombada": "08.20",
+     "Tabúa": "08.25",
+     "Rª Brava (1)": "08.35",
+     "Rª Brava (2)": "08.45",
+     "Funchal": "09.20"
+    },
+    "obs": "Rª Brava → Funchal VIA RÁPIDA."
+   },
+   {
+    "route": "146",
+    "times": {
+     "Socorro": "07.45",
+     "Carvalhal": "07.45",
+     "Levada Poiso": "07.50",
+     "Monte": "08.00",
+     "Ponta Sol": "08.15",
+     "Lombada": "08.20",
+     "Tabúa": "08.25",
+     "Rª Brava (1)": "08.35",
+     "Rª Brava (2)": "08.50",
+     "Campanário": "09.00",
+     "Qª Grande": "09.10",
+     "Estreito C.Lobos": "09.25",
+     "Cª Lobos": "09.40",
+     "Funchal": "10.05"
+    },
+    "obs": "Same bus as the 07.45 to Rª Brava, then by the old road."
+   }
+  ]
+ }
+}

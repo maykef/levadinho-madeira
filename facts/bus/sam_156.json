@@ -1,0 +1,617 @@
+{
+ "source": "SIGA / CAM (Companhia de Autocarros da Madeira) — 'Nº 156 MAROÇOS' (Funchal – Machico – Maroços), file 9d3b6c69-sam_156.pdf (PDF created 2024-06-16); no 'em vigor' date printed; school-period dates printed for 2024 only (see notes).",
+ "notes": [
+  "IMPORTANT: the visible sheet is line Nº 156 MAROÇOS (Funchal – Machico – Maroços), NOT 'Funchal – Machico – Portela – Santo da Serra'. The PDF's hidden text layer also contains fragments of other timetables (Portela, Santo Serra, Porto da Cruz, Santa Cruz, Faial…) that are NOT visible on the rendered page (checked with poppler and Ghostscript, and with the page box enlarged); only the visible page was transcribed.",
+  "Layout: one table per day type; the MAROÇOS heading spans two columns: the left one is the arrival of the Funchal → Machico → Maroços trip on the same row, the right one is the departure of the Maroços → Machico → Funchal trip. Left and right halves of a row are separate trips.",
+  "Day types as printed: 'Dias úteis - Weekdays', 'Sábados - Saturdays', 'Domingos e Feriados - Sundays and holidays'. '-' = not served.",
+  "Footnote letters after a time are kept as printed; compound marks such as 'Ta', 'bg', 'Eb', 'Tb', 'TEa', 'Ea', 'Tsc', 'b sc', 'a sc' are combinations of the single-letter legend codes (e.g. 'Ta' = T + a). 'rs' (lowercase) and 'SC' (uppercase) appear in cells while the legend has 'RS' and 'sc'.",
+  "OBSERVAÇÕES: a - Via Aeroporto (via the airport)",
+  "OBSERVAÇÕES: A - A partir / Até Achada (from / to Achada)",
+  "OBSERVAÇÕES: B - De/Até Boqueirão (from/to Boqueirão)",
+  "OBSERVAÇÕES: b - Via Bemposta",
+  "OBSERVAÇÕES: c - Via Centro Saúde (via the health centre)",
+  "OBSERVAÇÕES: D - Só Domingos (Sundays only)",
+  "OBSERVAÇÕES: d - Expresso Directo (direct express)",
+  "OBSERVAÇÕES: E - Expresso (express)",
+  "OBSERVAÇÕES: e - Via Escondidinho",
+  "OBSERVAÇÕES: es - de / até Escola (from / to the school)",
+  "OBSERVAÇÕES: f - Via Fazenda",
+  "OBSERVAÇÕES: F - Só Feriados (public holidays only)",
+  "OBSERVAÇÕES: FR - Via Fajã dosRolos",
+  "OBSERVAÇÕES: FS - Via Fonte St. Serra",
+  "OBSERVAÇÕES: g - Via Gaula",
+  "OBSERVAÇÕES: La - Até Larano (to Larano)",
+  "OBSERVAÇÕES: LF - via Lombo Faias",
+  "OBSERVAÇÕES: M - Via Maroços",
+  "OBSERVAÇÕES: MS - Via M. Serra",
+  "OBSERVAÇÕES: m - Partida Maiata (departs Maiata)",
+  "OBSERVAÇÕES: P - Via Penha D'Aguia",
+  "OBSERVAÇÕES: PE - Periodo Escolar (school period)",
+  "OBSERVAÇÕES: PNE - Periodo NÃO Escolar (school holidays)",
+  "OBSERVAÇÕES: Q - Só Quartas (Wednesdays only)",
+  "OBSERVAÇÕES: Qi - Só Quintas (Thursdays only)",
+  "OBSERVAÇÕES: RS - Via Ribeira Seca",
+  "OBSERVAÇÕES: sc - De / Até S.Cruz (from / to Santa Cruz)",
+  "OBSERVAÇÕES: T - Transbordo/Change Bus",
+  "OBSERVAÇÕES: t - torre machico",
+  "OBSERVAÇÕES: ve - Via Expresso",
+  "Informações/Informations: PE - Periodo Escolar/School Period 01 Janeiro a 24 Março 2024; 08 Abril a 23 Junho 2024; 12 Setembro a 20 Dezembro 2024",
+  "Informações/Informations: PNE - Periodo Não Escolar/School Holidays 25 Março a 07 Abril 2024; 24 Junho a 11 Setembro 2024; 21 Dezembro a 31 Dezembro 2024",
+  "No dia 25 de Dezembro não efectuamos viagens / 25 th December buses don´t run",
+  "SUSPECT (staleness): the only dates printed are the 2024 school / non-school periods; this sheet may be the 2024 edition. Confirm it is still current before publishing.",
+  "Time separators are kept as printed: mostly ':' but some cells use '.' (e.g. '20.00').",
+  "SUSPECT: weekdays Funchal → Maroços, Funchal 21:30 g b row: Machico 22:30 but Maroços 22:25 (arrives before it leaves Machico).",
+  "SUSPECT: weekdays Funchal → Maroços, Funchal 23:45 g b row: Machico '23:45rs' equals the Funchal departure time (Funchal–Machico takes ~45–60 min on every other trip); Maroços 00:45. Compare Sat/Sun same trip: Machico 00:30 RS, Maroços 00:40.",
+  "SUSPECT: weekdays Maroços → Funchal, last row: Funchal arrival printed '23:454' (malformed; probably 23:45 like Sat/Sun, but not printed so).",
+  "SUSPECT: Saturday 'Funchal 19:00 b SC' → Machico 19:15 and Sunday 'Funchal 19:00 b sc' → Machico 19:15: 15 minutes Funchal–Machico is not possible; the 'sc' mark (De / Até S.Cruz) suggests the 19:00 is a Santa Cruz departure printed in the Funchal column. Do not publish as a Funchal departure."
+ ],
+ "funchal_to_marocos": {
+  "stops": [
+   "Funchal",
+   "Machico",
+   "Maroços"
+  ],
+  "mon_fri": [
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "06:45 g b",
+     "Machico": "07:45",
+     "Maroços": "07:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "08:00 g b",
+     "Machico": "09:00",
+     "Maroços": "09:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Machico": "13:40 PE es",
+     "Maroços": "14:00"
+    },
+    "obs": "PE es: school period only, from/to school"
+   },
+   {
+    "route": "156",
+    "times": {
+     "Machico": "15:15",
+     "Maroços": "15:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Machico": "16:15 es",
+     "Maroços": "16:35"
+    },
+    "obs": "es: from/to school"
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "16:00 E",
+     "Machico": "16:45",
+     "Maroços": "16:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "19:00 g b",
+     "Machico": "20:00",
+     "Maroços": "20:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "20.00 g a",
+     "Machico": "21:00",
+     "Maroços": "21:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "21:30 g b",
+     "Machico": "22:30",
+     "Maroços": "22:25"
+    },
+    "obs": "SUSPECT: Maroços 22:25 earlier than Machico 22:30"
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "22:30 g b",
+     "Machico": "23:30",
+     "Maroços": "23:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "23:45 g b",
+     "Machico": "23:45rs",
+     "Maroços": "00:45"
+    },
+    "obs": "SUSPECT: Machico 23:45 same as Funchal departure"
+   }
+  ],
+  "sat": [
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "06:45 g b",
+     "Machico": "07:35",
+     "Maroços": "07:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "08:00 g b",
+     "Machico": "08:55",
+     "Maroços": "09:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Machico": "11:00 RS",
+     "Maroços": "11.25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Machico": "12:20 RS",
+     "Maroços": "12:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "13:45 g b",
+     "Machico": "14:35",
+     "Maroços": "14:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Machico": "16:20 RS",
+     "Maroços": "16.40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Machico": "17:30",
+     "Maroços": "17:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Machico": "18:05 RS",
+     "Maroços": "18:25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "19:00 b SC",
+     "Machico": "19:15",
+     "Maroços": "19:30"
+    },
+    "obs": "SUSPECT: 'b SC' — 15 min Funchal–Machico; likely a Santa Cruz departure"
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "19:00 g b",
+     "Machico": "19:50",
+     "Maroços": "20:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "21:30 g b",
+     "Machico": "22:15 RS",
+     "Maroços": "22:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "22:30 g b",
+     "Machico": "23:15 RS",
+     "Maroços": "23:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "23:45 g b",
+     "Machico": "00:30 RS",
+     "Maroços": "00:40"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "156",
+    "times": {
+     "Machico": "08:00",
+     "Maroços": "08:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Machico": "10:15",
+     "Maroços": "10:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "12:15 g b",
+     "Machico": "13:15",
+     "Maroços": "13:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "15:45 g b",
+     "Machico": "16:35 RS",
+     "Maroços": "16:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "19:00 b sc",
+     "Machico": "19:15",
+     "Maroços": "19:30"
+    },
+    "obs": "SUSPECT: 'b sc' — 15 min Funchal–Machico; likely a Santa Cruz departure"
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "20:00 g b",
+     "Machico": "20:50 RS",
+     "Maroços": "21:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "21:30 g b",
+     "Machico": "22:15 RS",
+     "Maroços": "22:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "22:30 g b",
+     "Machico": "23:15 RS",
+     "Maroços": "23:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Funchal": "23:45 g b",
+     "Machico": "00:30 RS",
+     "Maroços": "00:40"
+    },
+    "obs": ""
+   }
+  ]
+ },
+ "marocos_to_funchal": {
+  "stops": [
+   "Maroços",
+   "Machico",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "05:50 t",
+     "Machico": "06:00 Ta",
+     "Funchal": "07:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "06:50 t",
+     "Machico": "07:05 bg",
+     "Funchal": "08:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "07:20 c",
+     "Machico": "07:30 E",
+     "Funchal": "08:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "07:30 t",
+     "Machico": "07:50 bg",
+     "Funchal": "08:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "07:50 c PE",
+     "Machico": "08:00"
+    },
+    "obs": "PE: school period only; no Funchal time printed"
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "08:15",
+     "Machico": "08:40 bg",
+     "Funchal": "09:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "09:45 t",
+     "Machico": "10:00 TEa",
+     "Funchal": "10:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "15:30 t",
+     "Machico": "15:45 bg",
+     "Funchal": "16:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "17:00 c",
+     "Machico": "17:30Ea",
+     "Funchal": "18:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "19:00 t",
+     "Machico": "19:15 bg",
+     "Funchal": "20:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "21:10 c",
+     "Machico": "21:20",
+     "Funchal": "22:20"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "22:35 c",
+     "Machico": "22:45 bg",
+     "Funchal": "23:454"
+    },
+    "obs": "SUSPECT: Funchal arrival printed '23:454'"
+   }
+  ],
+  "sat": [
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "05:50 t",
+     "Machico": "06:00 a",
+     "Funchal": "07:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "06:15 t",
+     "Machico": "06:25 bg",
+     "Funchal": "07:25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "08:15 t",
+     "Machico": "08:30 Eb",
+     "Funchal": "09:20"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "09:30 t",
+     "Machico": "09:40 b sc",
+     "Funchal": "10:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "11:30 t",
+     "Machico": "12:00 Ta",
+     "Funchal": "13:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "12:45 c",
+     "Machico": "13:00 Tb",
+     "Funchal": "14:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "16:50 t",
+     "Machico": "17:05"
+    },
+    "obs": "no Funchal time printed"
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "17:50 c",
+     "Machico": "18:05"
+    },
+    "obs": "no Funchal time printed"
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "22:35 c",
+     "Machico": "22:45 bg",
+     "Funchal": "23:45"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "05:50 t",
+     "Machico": "06:00 bg",
+     "Funchal": "07:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "06:50 t",
+     "Machico": "07:05 Ta",
+     "Funchal": "08:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "08:15 t",
+     "Machico": "08:30 bg",
+     "Funchal": "09:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "10:30 c",
+     "Machico": "10:45 a sc"
+    },
+    "obs": "no Funchal time printed"
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "15:45 t",
+     "Machico": "16:00 Tsc",
+     "Funchal": "17:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "17:00 c",
+     "Machico": "17:10"
+    },
+    "obs": "no Funchal time printed"
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "19:40 c",
+     "Machico": "19:55 bg",
+     "Funchal": "20:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "156",
+    "times": {
+     "Maroços": "22:35 c",
+     "Machico": "22:45 bg",
+     "Funchal": "23:45"
+    },
+    "obs": ""
+   }
+  ]
+ }
+}

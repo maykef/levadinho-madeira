@@ -1,0 +1,99 @@
+{
+ "source": "SIGA / CAM (Companhia de Autocarros da Madeira) — 'Rede Santana | Santana Network', two pages: 'com destino a/to: SANTANA - S. JORGE - ARCO S. JORGE' and 'com destino a/to: FUNCHAL', file 2480cf69-44398B04-BC0E-4791-902D-7802101575ED.pdf (siga.madeira.gov.pt/storage/horarios_pdf/44398B04-BC0E-4791-902D-7802101575ED.pdf, linked from siga.madeira.gov.pt/horarios/5000, old line 56 → new 801/803/804). Transcribed 2026-10-21 from the rendered pages (image-only PDF, no text layer).",
+ "notes": [
+  "Carreira numbers are printed per row (Car. column): 801, 802, 850, 860, 875, 885. SIGA's line page maps old 56 to new 801 (Funchal/Santana), 803 (Santana/Achada Cedro Gordo), 804 (Santana/Arco S. Jorge and Santana/Lombo Galego).",
+  "Lombo Galego is printed 'Lº Galego'; it has no column of its own. It appears in Obs. ('Via Lº Galego…', 'Até Lº Galego…', '*Serviço a pedido: … Lº Galego') and in the Lº GALEGO - SANTANA / SANTANA - Lº GALEGO mini-tables, transcribed as their own directions below with the stop named 'Lombo Galego'.",
+  "SUSPECT: to_funchal mon_fri trip Car. 801 'Via Achada do Cedro Gordo' prints P. Cruz (Túnel) '14.05' and Funchal (chegada) '14.55', EARLIER than the preceding stops (Santana 15.30 a), Faial 15.44, Cruzinhas 15.54, S. Roque do Faial 16.10). Probably a misprint for 16.05/16.55. The two impossible cells are left out of 'times'; the Santana→S. Roque do Faial part is kept (see the trip's obs).",
+  "to_funchal mon_fri Car. 860 12.15 row: the Santana cell prints TWO times, '13.10' and '13.25', and every later column is '—' (no Funchal arrival). Kept as one trip Arco de S. Jorge → Santana 13.10, with the second printed time in obs.",
+  "to_funchal mon_fri Car. 801 12.30 row prints two time sets: Período Escolar as the main times, and 'Período Não Escolar (Via Lº Galego)' times in parentheses. Transcribed as two separate trips with the period in obs.",
+  "The 'Funchal (chegada)' column is transcribed as stop 'Funchal' (it is the arrival in Funchal).",
+  "Day types as printed: '2ª a 6ª Feira / Monday to Friday', 'Sábados / Saturdays', 'Domingos e Feriados / Sundays and Holidays'.",
+  "Time separators as printed: '.' throughout.",
+  "OBSERVAÇÕES: a - Viagens de ligação direta ao Parque Temático da Madeira (Direct connection to Madeira Theme Park)",
+  "* Serviço a pedido: booking required, preferably by email info@cam-madeira.pt or phone 291 201 150, by 16:00 of the previous working day.",
+  "Intermediate times are approximate ('horas aproximadas de passagem'); the timetable may change with traffic or adverse weather; Carnival Tuesday runs the weekday non-school timetable; no services on 25 December."
+ ],
+ "funchal_to_santana_arco": {
+  "stops": ["Funchal", "Poiso", "P. Cruz (Túnel)", "Ribeiro Frio", "S. Roque do Faial", "Cruzinhas", "Faial", "Santana", "São Jorge", "Cabanas", "Arco de S. Jorge"],
+  "mon_fri": [
+   {"route": "850", "times": {"Funchal": "07.30", "P. Cruz (Túnel)": "08.10", "S. Roque do Faial": "08.15", "Cruzinhas": "08.30", "Faial": "08.40", "Santana": "09.00 a"}, "obs": "Via Ilha"},
+   {"route": "801", "times": {"Funchal": "08.10", "Poiso": "08.40", "Ribeiro Frio": "08.50", "S. Roque do Faial": "09.10", "Faial": "09.20", "Santana": "10.00 a"}, "obs": "Via Lº Galego e St. António (passes Lombo Galego)"},
+   {"route": "801", "times": {"Funchal": "09.00", "Poiso": "09.33", "Ribeiro Frio": "09.41", "Cruzinhas": "10.04", "Faial": "10.10", "Santana": "10.25"}, "obs": ""},
+   {"route": "801", "times": {"Funchal": "10.00", "Poiso": "10.33", "Ribeiro Frio": "10.41", "Cruzinhas": "11.04", "Faial": "11.10", "Santana": "11.25"}, "obs": ""},
+   {"route": "802", "times": {"Funchal": "13.45", "Poiso": "14.21", "Ribeiro Frio": "14.31", "S. Roque do Faial": "14.47", "Cruzinhas": "14.59", "Faial": "15.09", "Santana": "15.27", "São Jorge": "16.15", "Cabanas": "16.29", "Arco de S. Jorge": "16.40"}, "obs": "Via Cº Chão, Silveira, A. Marques e Ilha"},
+   {"route": "850", "times": {"Funchal": "16.00", "P. Cruz (Túnel)": "16.40", "Faial": "16.45", "Santana": "17.00", "São Jorge": "17.35", "Cabanas": "17.52", "Arco de S. Jorge": "18.05"}, "obs": "Via St. António"},
+   {"route": "801", "times": {"Funchal": "17.05", "P. Cruz (Túnel)": "17.45", "S. Roque do Faial": "17.55", "Cruzinhas": "18.10", "Faial": "18.20"}, "obs": "Até Lº Galego. Via Ach. C. Gordo (ends at Lombo Galego after Faial; no Lombo Galego time printed)"},
+   {"route": "850", "times": {"Funchal": "18.00", "P. Cruz (Túnel)": "18.43", "Faial": "18.47", "Santana": "19.02", "São Jorge": "19.25", "Cabanas": "19.40", "Arco de S. Jorge": "19.50"}, "obs": ""},
+   {"route": "875", "times": {"Funchal": "18.30", "Poiso": "19.06", "Ribeiro Frio": "19.18", "S. Roque do Faial": "19.39", "Cruzinhas": "19.50", "Faial": "20.00", "Santana": "20.07", "São Jorge": "20.45"}, "obs": "Via Silveira, A. Marques e Ilha"},
+   {"route": "875", "times": {"Funchal": "19.30", "P. Cruz (Túnel)": "20.10", "S. Roque do Faial": "20.15", "Cruzinhas": "20.32", "Faial": "20.40", "Santana": "20.57", "São Jorge": "21.15", "Cabanas": "21.30"}, "obs": "*Serviço a pedido: St. António"}
+  ],
+  "sat": [
+   {"route": "850", "times": {"Funchal": "07.30", "Poiso": "08.03", "Ribeiro Frio": "08.12", "S. Roque do Faial": "08.33", "Cruzinhas": "08.44", "Faial": "08.53", "Santana": "09.13 a", "São Jorge": "10.01", "Cabanas": "10.14", "Arco de S. Jorge": "10.25"}, "obs": "Via St. António e Ilha"},
+   {"route": "801", "times": {"Funchal": "10.00", "Poiso": "10.30", "Ribeiro Frio": "10.42", "S. Roque do Faial": "10.59", "Faial": "11.05", "Santana": "11.20 a"}, "obs": ""},
+   {"route": "850", "times": {"Funchal": "13.30", "Poiso": "14.04", "Ribeiro Frio": "14.13", "Cruzinhas": "14.30", "Faial": "14.40", "Santana": "14.55", "São Jorge": "15.15", "Cabanas": "15.25", "Arco de S. Jorge": "15.35"}, "obs": "*Serviço a pedido: S. Roque do Faial"},
+   {"route": "850", "times": {"Funchal": "18.00", "Poiso": "18.30", "Ribeiro Frio": "18.40", "S. Roque do Faial": "19.00", "Cruzinhas": "19.10", "Faial": "19.20", "Santana": "19.35", "São Jorge": "20.00", "Cabanas": "20.15", "Arco de S. Jorge": "20.25"}, "obs": "*Serviço a pedido: St. António e Ilha"}
+  ],
+  "sun_hol": [
+   {"route": "850", "times": {"Funchal": "07.30", "Poiso": "08.03", "Ribeiro Frio": "08.12", "S. Roque do Faial": "08.33", "Cruzinhas": "08.45", "Faial": "08.58", "Santana": "09.18 a", "São Jorge": "10.03", "Cabanas": "10.15", "Arco de S. Jorge": "10.25"}, "obs": "Via St. António e Ilha"},
+   {"route": "801", "times": {"Funchal": "10.30", "Poiso": "11.05", "Ribeiro Frio": "11.15", "Cruzinhas": "11.30", "Faial": "11.35", "Santana": "12.00 a"}, "obs": ""},
+   {"route": "850", "times": {"Funchal": "18.00", "Poiso": "18.30", "Ribeiro Frio": "18.40", "Cruzinhas": "18.55", "Faial": "19.05", "Santana": "19.20", "São Jorge": "19.40", "Cabanas": "19.55", "Arco de S. Jorge": "20.05"}, "obs": "*Serviço a pedido: S. Roque do Faial, St. António e Ilha"}
+  ]
+ },
+ "santana_arco_to_funchal": {
+  "stops": ["Arco de S. Jorge", "Cabanas", "São Jorge", "Santana", "Faial", "Cruzinhas", "S. Roque do Faial", "Ribeiro Frio", "Poiso", "P. Cruz (Túnel)", "Funchal"],
+  "mon_fri": [
+   {"route": "885", "times": {"Cabanas": "05.20", "São Jorge": "05.35", "Santana": "06.17", "Faial": "06.31", "S. Roque do Faial": "06.39", "Ribeiro Frio": "06.56", "Poiso": "07.05", "Funchal": "07.40"}, "obs": "Via Ilha, A. Marques e Silveira. *Serviço a pedido: F. Câmara St. António"},
+   {"route": "801", "times": {"Faial": "06.30", "Cruzinhas": "06.38", "S. Roque do Faial": "06.54", "P. Cruz (Túnel)": "07.00", "Funchal": "07.45"}, "obs": "De Água d'Alto, às 06h15. *Serviço a pedido: F. Murta e Lº Galego (serves Lombo Galego on request)"},
+   {"route": "860", "times": {"Arco de S. Jorge": "06.20", "Cabanas": "06.34", "São Jorge": "06.42", "Santana": "07.02", "Faial": "07.18", "P. Cruz (Túnel)": "07.21", "Funchal": "08.20"}, "obs": ""},
+   {"route": "860", "times": {"Arco de S. Jorge": "07.20", "Cabanas": "07.31", "São Jorge": "07.45", "Santana": "08.15", "Faial": "08.40", "P. Cruz (Túnel)": "08.45", "Funchal": "09.30"}, "obs": "Período Escolar (Via St. António)"},
+   {"route": "885", "times": {"Santana": "08.39", "Faial": "08.45", "P. Cruz (Túnel)": "08.50", "Funchal": "09.40"}, "obs": "Período Não Escolar (Via Ilha, A. Marques, Silveira, Cº Chão e St. António)"},
+   {"route": "801", "times": {"Santana": "11.00", "Faial": "11.15", "Cruzinhas": "11.30", "Ribeiro Frio": "11.40", "Poiso": "11.55", "Funchal": "12.30"}, "obs": ""},
+   {"route": "885", "times": {"Arco de S. Jorge": "10.00", "Cabanas": "10.12", "São Jorge": "10.25", "Santana": "11.00", "Faial": "11.20", "Cruzinhas": "11.32", "S. Roque do Faial": "11.43", "P. Cruz (Túnel)": "11.50", "Funchal": "12.40"}, "obs": "Via St. António"},
+   {"route": "801", "times": {"Santana": "12.30", "Faial": "12.45", "Cruzinhas": "13.00", "S. Roque do Faial": "13.10", "Ribeiro Frio": "13.15", "Poiso": "13.30", "Funchal": "14.25"}, "obs": "Período Escolar"},
+   {"route": "801", "times": {"Santana": "12.30", "Faial": "13.10", "Cruzinhas": "13.20", "S. Roque do Faial": "13.30", "Ribeiro Frio": "13.45", "Poiso": "14.00", "Funchal": "14.25"}, "obs": "Período Não Escolar (Via Lº Galego; parenthetical time set of the 12.30 row; Funchal arrival printed once for both)"},
+   {"route": "860", "times": {"Arco de S. Jorge": "12.15", "Cabanas": "12.26", "São Jorge": "12.38", "Santana": "13.10"}, "obs": "Santana cell prints a second time, 13.25; no later stop and no Funchal arrival printed (trip ends at Santana)"},
+   {"route": "801", "times": {"Santana": "15.30 a", "Faial": "15.44", "Cruzinhas": "15.54", "S. Roque do Faial": "16.10"}, "obs": "Via Achada do Cedro Gordo. P. Cruz (Túnel) and Funchal columns left out here: printed '14.05'/'14.55', impossible after 16.10 — see the sheet-misprint note in 'notes'"},
+   {"route": "860", "times": {"Arco de S. Jorge": "16.30", "Cabanas": "16.38", "São Jorge": "16.50", "Santana": "17.25 a", "Faial": "17.50", "Cruzinhas": "18.00", "Ribeiro Frio": "18.12", "Poiso": "18.23", "Funchal": "19.00"}, "obs": "Via Ilha e St. António"}
+  ],
+  "sat": [
+   {"route": "860", "times": {"Arco de S. Jorge": "06.00", "Cabanas": "06.13", "São Jorge": "06.25", "Santana": "06.45", "Faial": "07.00", "Cruzinhas": "07.08", "Ribeiro Frio": "07.25", "Poiso": "07.30", "Funchal": "08.10"}, "obs": "*Serviço a pedido: Silveira, St. António, Lº Galego e S. Roque do Faial (serves Lombo Galego on request)"},
+   {"route": "801", "times": {"Santana": "12.00", "Faial": "12.16", "Cruzinhas": "12.27", "S. Roque do Faial": "12.40", "P. Cruz (Túnel)": "12.50", "Funchal": "13.30"}, "obs": ""},
+   {"route": "860", "times": {"Arco de S. Jorge": "12.30", "Cabanas": "12.41", "São Jorge": "12.55", "Santana": "13.15 a", "Faial": "13.30", "P. Cruz (Túnel)": "13.35", "Funchal": "14.20"}, "obs": ""},
+   {"route": "860", "times": {"Arco de S. Jorge": "16.30", "Cabanas": "16.38", "São Jorge": "16.48", "Santana": "17.28 a", "Faial": "17.50", "Cruzinhas": "18.01", "S. Roque do Faial": "18.10", "Ribeiro Frio": "18.30", "Poiso": "18.35", "Funchal": "19.20"}, "obs": "Via Ilha e St. António"}
+  ],
+  "sun_hol": [
+   {"route": "860", "times": {"Arco de S. Jorge": "07.20", "Cabanas": "07.30", "São Jorge": "07.45", "Santana": "08.10", "Faial": "08.30", "Cruzinhas": "08.40", "Ribeiro Frio": "08.50", "Poiso": "09.00", "Funchal": "09.35"}, "obs": "*Serviço a pedido: Ilha, A. Marques, Silveira, St. António e S. Roque do Faial"},
+   {"route": "801", "times": {"Santana": "15.30 a", "Faial": "15.46", "Cruzinhas": "15.55", "S. Roque do Faial": "16.03", "P. Cruz (Túnel)": "16.10", "Funchal": "16.50"}, "obs": ""},
+   {"route": "860", "times": {"Arco de S. Jorge": "16.30", "Cabanas": "16.38", "São Jorge": "16.48", "Santana": "17.28 a", "Faial": "17.50", "Cruzinhas": "18.01", "S. Roque do Faial": "18.10", "Ribeiro Frio": "18.30", "Poiso": "18.35", "Funchal": "19.20"}, "obs": "Via Ilha e St. António"}
+  ]
+ },
+ "lombo_galego_to_santana": {
+  "stops": ["Lombo Galego", "Santana"],
+  "mon_fri": [
+   {"route": "801", "times": {"Lombo Galego": "09.30", "Santana": "10.00"}, "obs": "*Serviço a pedido: F. Murta"},
+   {"route": "801", "times": {"Lombo Galego": "12.20", "Santana": "13.00"}, "obs": "Só no Período Escolar. *Serviço a pedido: F. Murta"},
+   {"route": "801", "times": {"Lombo Galego": "17.20", "Santana": "17.50"}, "obs": "Só no Período Escolar. *Serviço a pedido: F. Murta"}
+  ]
+ },
+ "santana_to_lombo_galego": {
+  "stops": ["Santana", "Faial", "Lombo Galego"],
+  "mon_fri": [
+   {"route": "801", "times": {"Santana": "12.00", "Faial": "12.10", "Lombo Galego": "12.20"}, "obs": "Só no Período Escolar. *Serviço a pedido: F. Murta"},
+   {"route": "801", "times": {"Santana": "12.30", "Faial": "12.40", "Lombo Galego": "12.50"}, "obs": "Só no Período Não Escolar. *Serviço a pedido: F. Murta"},
+   {"route": "801", "times": {"Santana": "17.00", "Faial": "17.10", "Lombo Galego": "17.20"}, "obs": "Só no Período Escolar. *Serviço a pedido: F. Murta"}
+  ]
+ },
+ "porto_da_cruz_to_santana": {
+  "stops": ["Porto da Cruz", "Faial", "Santana"],
+  "mon_fri": [
+   {"route": "802", "times": {"Porto da Cruz": "13.25", "Faial": "14.10", "Santana": "14.25"}, "obs": "Só no Período Escolar e sujeito ao horário da escola"}
+  ]
+ },
+ "santana_to_porto_da_cruz": {
+  "stops": ["Santana", "Faial", "Porto da Cruz"],
+  "mon_fri": [
+   {"route": "802", "times": {"Santana": "13.25", "Faial": "13.35", "Porto da Cruz": "13.50"}, "obs": "Só no Período Escolar e sujeito ao horário da escola"},
+   {"route": "802", "times": {"Santana": "17.00", "Faial": "17.20", "Porto da Cruz": "17.50"}, "obs": "Só no Período Escolar e sujeito ao horário da escola"}
+  ]
+ }
+}

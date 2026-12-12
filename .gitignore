@@ -38,8 +38,6 @@ backend/.venv/
 backend/logs/
 backend/tests/results/
 
-# Levadinho watch runtime data (changedetection datastore, seen items)
-watch/state/
 
 # IP→country database for the web chat (DB-IP Lite, CC BY 4.0; refreshed monthly, local only)
 bot/geoip/
@@ -52,3 +50,7 @@ WPA_Implementation_Plan.md
 
 # owner's original photos and videos (172 MB+; web copies go to img/)
 pictures_&_videos/
+
+# One-container back end (Dec 2026): runtime data, compose settings
+/data/
+/.env

@@ -1,0 +1,384 @@
+{
+ "source": "SIGA Rodoeste — 'Horário da carreira regular de transporte colectivo de passageiros', FUNCHAL - ARCO de SÃO JORGE, Carreira n.º 6; file 3f9f6f1a-rod_6.pdf (PDF created 2024-06-19); no validity date printed.",
+ "notes": [
+  "OBSERVAÇÕES: Não se realizam viagens a 25 de Dezembro (no trips on 25 December). The OBSERVAÇÕES box is otherwise empty.",
+  "Column headings as printed: 'Todos os Dias' (every day), '2ª a 6ª Feira' (Mon–Fri), '2ª a 6ª Feira P. Escolar' (Mon–Fri, school period only), '2ª a Sábado' (Mon–Sat), 'Sáb. Dom. e Feriados' (Sat, Sun and public holidays). No school-period dates are printed on this sheet.",
+  "'----' = no stop at that place; 'VIA RÁPIDA' = runs on the expressway, no time printed for the stops it spans (listed in each trip's obs).",
+  "Two stops are printed twice in a row (Rª Brava, São Vicente), with no arrival/departure label; here they are keyed '(1)' and '(2)' in printed order. The suffix is NOT printed.",
+  "Funchal → Arco São Jorge, 2ª a Sábado 13.30 trip: 'Aos Sábados termina na Fajã do Penedo' (on Saturdays it ends at Fajã do Penedo) is printed in place of the Falca/F. Penedo/Arco times; no times printed for Falca, F. Penedo or Arco São Jorge in that column.",
+  "SUSPECT: Funchal → Arco São Jorge, the two 2ª a 6ª Feira evening columns (Funchal 17.35 and Funchal 19.05): the onward times São Vicente 20.00, Fajã Areia 20.05, P. Delgada 20.10, Lombadas 20.20, Ach. Castanheiro 20.35, Boaventura 20.35, Falca 20.45, F. Penedo 20.55, Arco São Jorge 21.00 are printed once, straddling both columns. Most likely both buses feed one 20.00 departure from São Vicente (the 17.35 reaches São Vicente 19.50, the 19.05 at 20.00), but the sheet does not say which bus continues. Repeated in both trips below: do not publish as two separate 20.00 departures.",
+  "SUSPECT (minor, as printed): Ach. Castanheiro and Boaventura carry identical times in every column that serves both (e.g. 10.35/10.35, 07.10/07.10)."
+ ],
+ "funchal_to_arco_sao_jorge": {
+  "stops": [
+   "Funchal",
+   "Cª Lobos",
+   "Estreito C.Lobos",
+   "Qª Grande",
+   "Campanário",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Meia Légua",
+   "Serra Água",
+   "Encumeada",
+   "Túnel Encum.",
+   "Rosário",
+   "Lameiros",
+   "Ginjas",
+   "Terra Chã",
+   "São Vicente (1)",
+   "São Vicente (2)",
+   "Fajã Areia",
+   "P. Delgada",
+   "Lombadas",
+   "Ach. Castanheiro",
+   "Boaventura",
+   "Falca",
+   "F. Penedo",
+   "Arco São Jorge"
+  ],
+  "daily": [
+   {
+    "route": "6",
+    "times": {
+     "Funchal": "07.35",
+     "Cª Lobos": "07.55",
+     "Estreito C.Lobos": "08.05",
+     "Qª Grande": "08.15",
+     "Campanário": "08.30",
+     "Rª Brava (1)": "08.45",
+     "Rª Brava (2)": "09.05",
+     "Meia Légua": "09.10",
+     "Serra Água": "09.15",
+     "Encumeada": "09.25",
+     "Rosário": "09.35",
+     "São Vicente (1)": "09.45",
+     "São Vicente (2)": "10.00",
+     "Fajã Areia": "10.05",
+     "P. Delgada": "10.10",
+     "Lombadas": "10.20",
+     "Ach. Castanheiro": "10.35",
+     "Boaventura": "10.35",
+     "Arco São Jorge": "10.50"
+    },
+    "obs": ""
+   }
+  ],
+  "mon_fri": [
+   {
+    "route": "6",
+    "times": {
+     "São Vicente (2)": "10.50",
+     "Fajã Areia": "10.55",
+     "P. Delgada": "11.00",
+     "Boaventura": "11.10",
+     "Falca": "11.20",
+     "F. Penedo": "11.35",
+     "Arco São Jorge": "11.45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "6",
+    "times": {
+     "São Vicente (2)": "17.00",
+     "Fajã Areia": "17.05",
+     "P. Delgada": "17.10",
+     "Lombadas": "17.20",
+     "Ach. Castanheiro": "17.35",
+     "Boaventura": "17.35",
+     "Falca": "17.45",
+     "F. Penedo": "17.55",
+     "Arco São Jorge": "18.05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "6",
+    "times": {
+     "Funchal": "17.35",
+     "Qª Grande": "18.00",
+     "Campanário": "18.15",
+     "Rª Brava (1)": "18.30",
+     "Rª Brava (2)": "19.00",
+     "Meia Légua": "19.05",
+     "Serra Água": "19.15",
+     "Túnel Encum.": "19.20",
+     "Rosário": "19.25",
+     "Lameiros": "19.35",
+     "São Vicente (1)": "19.50",
+     "São Vicente (2)": "20.00",
+     "Fajã Areia": "20.05",
+     "P. Delgada": "20.10",
+     "Lombadas": "20.20",
+     "Ach. Castanheiro": "20.35",
+     "Boaventura": "20.35",
+     "Falca": "20.45",
+     "F. Penedo": "20.55",
+     "Arco São Jorge": "21.00"
+    },
+    "obs": "VIA RÁPIDA between Funchal and Qª Grande (Cª Lobos, Estreito C.Lobos). São Vicente (2) to Arco São Jorge times (20.00 … 21.00) are printed ONCE, centred on the line between the two 2ª a 6ª Feira columns (Funchal 17.35 and Funchal 19.05); the column divider stops at the first São Vicente row. They are repeated in both trips here; see SUSPECT note."
+   },
+   {
+    "route": "6",
+    "times": {
+     "Funchal": "19.05",
+     "Rª Brava (1)": "19.30",
+     "Rª Brava (2)": "19.35",
+     "Meia Légua": "19.40",
+     "Serra Água": "19.45",
+     "Túnel Encum.": "19.50",
+     "Rosário": "19.55",
+     "São Vicente (1)": "20.00",
+     "São Vicente (2)": "20.00",
+     "Fajã Areia": "20.05",
+     "P. Delgada": "20.10",
+     "Lombadas": "20.20",
+     "Ach. Castanheiro": "20.35",
+     "Boaventura": "20.35",
+     "Falca": "20.45",
+     "F. Penedo": "20.55",
+     "Arco São Jorge": "21.00"
+    },
+    "obs": "VIA RÁPIDA between Funchal and Rª Brava (Cª Lobos, Estreito C.Lobos, Qª Grande, Campanário). São Vicente (2) to Arco São Jorge times (20.00 … 21.00) are printed ONCE, centred on the line between the two 2ª a 6ª Feira columns (Funchal 17.35 and Funchal 19.05); the column divider stops at the first São Vicente row. They are repeated in both trips here; see SUSPECT note."
+   }
+  ],
+  "mon_fri_school_period": [
+   {
+    "route": "6",
+    "times": {
+     "São Vicente (2)": "13.30",
+     "Fajã Areia": "13.35",
+     "P. Delgada": "13.40",
+     "Lombadas": "13.50",
+     "Ach. Castanheiro": "14.05",
+     "Boaventura": "14.05",
+     "Falca": "14.15",
+     "F. Penedo": "14.30",
+     "Arco São Jorge": "14.35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "6",
+    "times": {
+     "São Vicente (2)": "18.30",
+     "Fajã Areia": "18.35",
+     "P. Delgada": "18.40",
+     "Lombadas": "18.50",
+     "Ach. Castanheiro": "19.05",
+     "Boaventura": "19.05",
+     "Falca": "19.15",
+     "F. Penedo": "19.30",
+     "Arco São Jorge": "19.35"
+    },
+    "obs": ""
+   }
+  ],
+  "mon_sat": [
+   {
+    "route": "6",
+    "times": {
+     "Funchal": "13.30",
+     "Cª Lobos": "13.50",
+     "Estreito C.Lobos": "14.05",
+     "Qª Grande": "14.20",
+     "Campanário": "14.30",
+     "Rª Brava (1)": "14.40",
+     "Rª Brava (2)": "15.00",
+     "Meia Légua": "15.05",
+     "Serra Água": "15.15",
+     "Túnel Encum.": "15.20",
+     "Rosário": "15.25",
+     "São Vicente (1)": "15.40",
+     "São Vicente (2)": "16.00",
+     "Fajã Areia": "16.05",
+     "P. Delgada": "16.10",
+     "Lombadas": "16.20",
+     "Ach. Castanheiro": "16.35",
+     "Boaventura": "16.35"
+    },
+    "obs": "Aos Sábados termina na Fajã do Penedo (on Saturdays ends at Fajã do Penedo); no Falca / F. Penedo / Arco São Jorge times printed."
+   }
+  ],
+  "sat_sun_hol": [
+   {
+    "route": "6",
+    "times": {
+     "Funchal": "17.35",
+     "Qª Grande": "18.00",
+     "Campanário": "18.15",
+     "Rª Brava (1)": "18.30",
+     "Rª Brava (2)": "19.00",
+     "Meia Légua": "19.05",
+     "Serra Água": "19.15",
+     "Túnel Encum.": "19.20",
+     "Rosário": "19.25",
+     "São Vicente (1)": "19.40",
+     "São Vicente (2)": "20.00",
+     "Fajã Areia": "20.05",
+     "P. Delgada": "20.10",
+     "Lombadas": "20.20",
+     "Ach. Castanheiro": "20.35",
+     "Boaventura": "20.35",
+     "Falca": "20.45",
+     "F. Penedo": "20.55",
+     "Arco São Jorge": "21.00"
+    },
+    "obs": "VIA RÁPIDA between Funchal and Qª Grande (Cª Lobos, Estreito C.Lobos)."
+   }
+  ]
+ },
+ "arco_sao_jorge_to_funchal": {
+  "stops": [
+   "Arco São Jorge",
+   "Fajã Penedo",
+   "Falca",
+   "Boaventura",
+   "Ach. Castanheiro",
+   "Lombadas",
+   "P. Delgada",
+   "Fajã Areia",
+   "São Vicente (1)",
+   "São Vicente (2)",
+   "Terra Chã",
+   "Ginjas",
+   "Lameiros",
+   "Rosário",
+   "Túnel Encum.",
+   "Encumeada",
+   "Serra Água",
+   "Meia Légua",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Campanário",
+   "Qª Grande",
+   "Estreito C. Lobos",
+   "Cª Lobos",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "6",
+    "times": {
+     "São Vicente (2)": "06.30",
+     "Terra Chã": "06.30",
+     "Ginjas": "06.35",
+     "Rosário": "06.40",
+     "Túnel Encum.": "06.45",
+     "Serra Água": "06.55",
+     "Meia Légua": "07.05",
+     "Rª Brava (1)": "07.20",
+     "Rª Brava (2)": "07.30",
+     "Campanário": "07.45",
+     "Qª Grande": "07.55",
+     "Funchal": "08.25"
+    },
+    "obs": "Starts at São Vicente. VIA RÁPIDA between Qª Grande and Funchal (Estreito C. Lobos, Cª Lobos)."
+   },
+   {
+    "route": "6",
+    "times": {
+     "Lameiros": "08.00",
+     "Rosário": "08.10"
+    },
+    "obs": "Only Lameiros 08.00 and Rosário 08.10 printed."
+   },
+   {
+    "route": "6",
+    "times": {
+     "Fajã Penedo": "08.30",
+     "Falca": "08.40",
+     "Boaventura": "08.50",
+     "Ach. Castanheiro": "08.50",
+     "Lombadas": "09.00",
+     "P. Delgada": "09.10",
+     "Fajã Areia": "09.15",
+     "São Vicente (1)": "09.30"
+    },
+    "obs": "Fajã Penedo to São Vicente only."
+   },
+   {
+    "route": "6",
+    "times": {
+     "Arco São Jorge": "11.50",
+     "Fajã Penedo": "11.55",
+     "Boaventura": "12.00",
+     "Ach. Castanheiro": "12.00",
+     "Lombadas": "12.10",
+     "P. Delgada": "12.30",
+     "Fajã Areia": "12.35",
+     "São Vicente (1)": "12.45",
+     "São Vicente (2)": "13.00",
+     "Rosário": "13.05",
+     "Túnel Encum.": "13.10",
+     "Serra Água": "13.15",
+     "Meia Légua": "13.20",
+     "Rª Brava (1)": "13.30",
+     "Rª Brava (2)": "13.30",
+     "Funchal": "14.05"
+    },
+    "obs": "VIA RÁPIDA between Rª Brava and Funchal (Campanário, Qª Grande, Estreito C. Lobos, Cª Lobos)."
+   }
+  ],
+  "daily": [
+   {
+    "route": "6",
+    "times": {
+     "Arco São Jorge": "06.40",
+     "Fajã Penedo": "06.45",
+     "Falca": "06.55",
+     "Boaventura": "07.10",
+     "Ach. Castanheiro": "07.10",
+     "Lombadas": "07.20",
+     "P. Delgada": "07.30",
+     "Fajã Areia": "07.35",
+     "São Vicente (1)": "07.40",
+     "São Vicente (2)": "07.45",
+     "Rosário": "08.10",
+     "Túnel Encum.": "08.15",
+     "Serra Água": "08.25",
+     "Meia Légua": "08.35",
+     "Rª Brava (1)": "08.40",
+     "Rª Brava (2)": "09.05",
+     "Funchal": "09.35"
+    },
+    "obs": "VIA RÁPIDA between Rª Brava and Funchal (Campanário, Qª Grande, Estreito C. Lobos, Cª Lobos)."
+   },
+   {
+    "route": "6",
+    "times": {
+     "Arco São Jorge": "14.30",
+     "Fajã Penedo": "14.35",
+     "Boaventura": "14.40",
+     "Ach. Castanheiro": "14.40",
+     "Lombadas": "14.50",
+     "P. Delgada": "15.05",
+     "Fajã Areia": "15.10",
+     "São Vicente (1)": "15.20",
+     "São Vicente (2)": "15.30",
+     "Rosário": "15.35",
+     "Encumeada": "16.00",
+     "Serra Água": "16.10",
+     "Meia Légua": "16.15",
+     "Rª Brava (1)": "16.20",
+     "Rª Brava (2)": "16.30",
+     "Funchal": "17.05"
+    },
+    "obs": "VIA RÁPIDA between Rª Brava and Funchal (Campanário, Qª Grande, Estreito C. Lobos, Cª Lobos)."
+   }
+  ],
+  "mon_fri_school_period": [
+   {
+    "route": "6",
+    "times": {
+     "Arco São Jorge": "16.00",
+     "Fajã Penedo": "16.05",
+     "Boaventura": "16.10",
+     "São Vicente (1)": "16.30"
+    },
+    "obs": "Arco São Jorge to São Vicente only."
+   }
+  ]
+ }
+}

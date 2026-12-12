@@ -1416,17 +1416,9 @@ def notices(subject: str | None = None, lang: str = "en") -> dict:
     return res
 
 
-WEBCAM_DIR = os.environ.get("WEBCAM_DIR", "/mnt/tank/levadinho_webcams")
+WEBCAM_DIR = os.environ.get("WEBCAM_DIR") or os.path.join(os.environ.get("LEVADINHO_DATA") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"), "webcams")
 CAM_BASE = os.environ.get("CAM_BASE", "https://microscopy-rig-system.tail53cc58.ts.net/levadinho/cam")
-WEBCAMS = {  # NetMadeira cameras we grab (seo_research/funchal/webcams/grab.py) and what each one shows (checked 2026-10-03)
-    "rabacal": {"folder": "nm_rabacal-madeira", "name": "Rabaçal car park (ER105, Paul da Serra)",
-                "shows": "the Rabaçal car park on the ER105 and the road: how full it is, and the cloud",
-                "trails": ["PR6", "PR6.1", "PR6.2"], "places": ["rabaçal", "rabacal", "25 fontes", "risco", "paul da serra"],
-                "live": "https://www.netmadeira.com/webcams/show/netmadeira/rabacal-madeira"},
-    "achada": {"folder": "nm_achada-do-teixeira", "name": "Achada do Teixeira car park",
-               "shows": "the Achada do Teixeira car park (start of PR1.2 to Pico Ruivo, where PR1 ends): how full it is, and the cloud",
-               "trails": ["PR1.2", "PR1"], "places": ["achada do teixeira", "pico ruivo"],  # PR1 second: it ends here
-               "live": "https://www.netmadeira.com/webcams/show/netmadeira/achada-do-teixeira"},
+WEBCAMS = {  # the NetMadeira camera we grab (webcam/grab.py) and what it shows (checked 2026-10-03); Areeiro only since the slim-down
     "areeiro": {"folder": "nm_pico-do-arieiro", "name": "Pico do Areeiro",
                 "shows": "the view from Pico do Areeiro over the valley and a corner of the car park: whether the summit is above or in the cloud",
                 "advice": "The camera shows only a corner of the car park: assume it is busy. Don't drive up for sunrise: arrange a "
@@ -1497,7 +1489,7 @@ CLOSED_LINE = {"en": "{name} ({code}) is CLOSED on IFCN's official trail-warning
 
 
 def webcam(trail: str | None = None, place: str | None = None, lang: str = "en") -> dict:
-    """The latest picture from the webcam at a trailhead or car park (Rabaçal, Achada do Teixeira, Pico do Areeiro):
+    """The latest picture from the Pico do Areeiro webcam (PR1 start):
     use it for 'is the car park full?', 'is there parking now?', 'is it cloudy up there now?'. Returns the picture's
     URL, when it was taken and what the camera shows; no camera for that place → says so."""
     want = []
@@ -1518,7 +1510,7 @@ def webcam(trail: str | None = None, place: str | None = None, lang: str = "en")
         if not want and not place:
             want = by_place(trail)
     if not want:
-        return {"webcams": [], "note": "We have no webcam for that place. Cameras: Rabaçal car park, Achada do Teixeira car park, Pico do Areeiro."}
+        return {"webcams": [], "note": "We have no webcam for that place. Our only camera: Pico do Areeiro (PR1)."}
     lang = _lang(lang)
     now = datetime.datetime.now(MADEIRA)
     out, closed = [], None

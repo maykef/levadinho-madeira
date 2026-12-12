@@ -359,7 +359,7 @@ def load_bus_sheets():
     from_stop/to_stop queries answer town-to-town questions (owner, 2026-10-21). Trips whose obs says
     SUSPECT (misprints) are left out, as are the sheets' SUSPECT notes. leg stays NULL (not a trail leg)."""
     rows = []
-    for p in sorted(glob.glob(os.path.join(ROOT, "seo_research", "facts", "bus", "*.json"))):
+    for p in sorted(glob.glob(os.path.join(ROOT, "facts", "bus", "*.json"))):
         name = os.path.basename(p)[:-5]
         op = SHEET_OPERATOR.get(name.split("_")[0])
         if not op:
@@ -643,7 +643,7 @@ def load_places(cur):
     return len(rows), "funchal.json places + lidos"
 
 
-CRUISE_CALLS = os.path.join(ROOT, "seo_research/funchal/mobility/data/cruise_calls.json")
+CRUISE_CALLS = os.path.join((os.environ.get("LEVADINHO_DATA") or os.path.join(ROOT, "data")), "cruise", "cruise_calls.json")
 NOT_CRUISE_NAMES = {"LOHANKA"}   # 12 Nov: a 40 m private yacht, listed by APRAM at the South Terminal 8-14 Nov
 # Owner, 12 Nov: the cameras only CONFIRM a call until the São Roque cam is validated (13-15 Nov calls); Pontinha alone
 # missed 54 of 168 big-ship grabs (far end of the South Terminal), so a "not seen" must not drop a call yet.
@@ -698,13 +698,13 @@ def load_notices(cur):
 
 def load_forecast(cur):
     rows = []
-    files = sorted(glob.glob(os.path.join(ROOT, "reports/camtest/forecasts/20*.json")))
+    files = sorted(glob.glob(os.path.join((os.environ.get("LEVADINHO_DATA") or os.path.join(ROOT, "data")), "forecasts", "20*.json")))
     # latest.json = the 06:07 / 12:07 run (owner, 2026-10-24: three a day); it stands in for its day's run when it is the
     # newer of the two (the dated file is the 20:07 run).
-    latest = os.path.join(ROOT, "reports/camtest/forecasts/latest.json")
+    latest = os.path.join((os.environ.get("LEVADINHO_DATA") or os.path.join(ROOT, "data")), "forecasts", "latest.json")
     if os.path.exists(latest):
         day = json.load(open(latest, encoding="utf-8")).get("saved_utc", "")[:10]
-        dated = os.path.join(ROOT, f"reports/camtest/forecasts/{day}.json")
+        dated = os.path.join((os.environ.get("LEVADINHO_DATA") or os.path.join(ROOT, "data")), "forecasts", f"{day}.json")
         if not os.path.exists(dated) or os.path.getmtime(latest) > os.path.getmtime(dated):
             files = [f for f in files if f != dated] + [latest]
     for f in files:
@@ -716,7 +716,7 @@ def load_forecast(cur):
                                 "timezone": s.get("timezone")}), "open_meteo"))
     cur.executemany("""INSERT INTO kb.forecast VALUES (%s,%s,%s,%s,%s,%s,%s)
                        ON CONFLICT (spot, run_date) DO UPDATE SET hourly=EXCLUDED.hourly""", rows)
-    return len(rows), "reports/camtest/forecasts/*.json"
+    return len(rows), "data/forecasts/*.json"
 
 
 def load_stations(cur):

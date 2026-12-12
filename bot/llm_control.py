@@ -8,6 +8,8 @@ The webhook (app.py) runs all the time; the ~85 GB model runs only while it's ne
     when the GPU frees for queued "busy" messages, and stops the model after LLM_IDLE_MIN minutes
     without an incoming message.
 It never stops, kills or touches anything except its own container.
+In the one-container setup (LV_SUPERVISOR=1, ops/supervisord.conf, since the slim-down of Dec 2026) the model is the
+supervisord program `llm` instead of a Docker container: same rules, `supervisorctl start|stop llm`.
 
 Config (env / bot/.env):
   LLM_ON_DEMAND=1     0 = old behaviour: the model is started by hand (start.sh) and never stopped here
@@ -44,6 +46,8 @@ DOCKER_RUN = ["docker", "run", "-d", "--name", CONTAINER, "--gpus", "all", "--ip
               "--served-model-name", "levadinho", "--max-model-len", "32768", "--gpu-memory-utilization", "0.85",
               "--kv-cache-dtype", "fp8", "--reasoning-parser", "qwen3",
               "--enable-auto-tool-choice", "--tool-call-parser", "qwen3_coder"]  # tool calling (model card: vLLM, qwen3_coder)
+SUPERVISOR = os.environ.get("LV_SUPERVISOR") == "1"
+SUPERVISORCTL = ["supervisorctl", "-c", "/etc/supervisor/supervisord.conf"]
 FLAG = "llm_started_by"  # store.py kv: "webhook" while a model this module started is running
 
 _lock = threading.Lock()
@@ -82,6 +86,13 @@ def mark_down():
 
 
 def container_running():
+    if SUPERVISOR:
+        try:
+            out = _run(SUPERVISORCTL + ["status", "llm"]).stdout
+            return any(w in out for w in ("RUNNING", "STARTING"))
+        except Exception:
+            log.exception("supervisorctl status failed")
+            return False
     try:
         out = _run(["docker", "ps", "--filter", f"name=^/{CONTAINER}$", "--format", "{{.Names}}"]).stdout
         return CONTAINER in out.split()
@@ -91,6 +102,8 @@ def container_running():
 
 
 def container_exists():
+    if SUPERVISOR:
+        return True
     out = _run(["docker", "ps", "-a", "--filter", f"name=^/{CONTAINER}$", "--format", "{{.Names}}"]).stdout
     return CONTAINER in out.split()
 
@@ -124,7 +137,10 @@ def state():
 
 def _start_container():
     try:
-        r = _run(["docker", "start", CONTAINER], 60) if container_exists() else _run(DOCKER_RUN, 300)
+        if SUPERVISOR:
+            r = _run(SUPERVISORCTL + ["start", "llm"], 120)
+        else:
+            r = _run(["docker", "start", CONTAINER], 60) if container_exists() else _run(DOCKER_RUN, 300)
         if r.returncode:
             log.error("starting %s failed: %s", CONTAINER, (r.stderr or r.stdout).strip()[-500:])
             store.set_flag(FLAG, None)
@@ -166,7 +182,7 @@ def stop_if_idle(minutes=IDLE_MIN, pending=False):
         if not (AUTO_STOP or store.get_flag(FLAG) == "webhook"):
             return False
         log.info("model idle for %.0f min: stopping %s", idle_s() / 60, CONTAINER)
-        r = _run(["docker", "stop", CONTAINER], 120)
+        r = _run(SUPERVISORCTL + ["stop", "llm"] if SUPERVISOR else ["docker", "stop", CONTAINER], 120)
         if r.returncode:
             log.error("docker stop %s failed: %s", CONTAINER, r.stderr.strip())
             return False

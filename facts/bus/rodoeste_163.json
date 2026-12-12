@@ -1,0 +1,54 @@
+{
+ "source": "SIGA Rodoeste — 'Horário da carreira regular de transporte colectivo de passageiros', CALHETA - PAUL DO MAR - CALHETA, Carreira n.º 163; file 620c41c7-rod_163.pdf (PDF created 2024-06-19); 'HORÁRIO realizado no PERÍODO ESCOLAR, consoante o período lectivo' (runs in the school period only, according to the school term); no validity date and no school-period dates printed; no new line number (e.g. 263) is printed on this sheet.",
+ "notes": [
+  "Heading: 'HORÁRIO realizado no PERÍODO ESCOLAR, consoante o período lectivo' — the whole timetable runs only in the school period, according to the school term.",
+  "Only departure times are printed. Mon–Fri columns: 'PARTIDA ESCOLA da CALHETA' (departs Calheta school) and 'PARTIDA PAÚL DO MAR'. The Saturday and Sunday/holiday columns are headed 'PARTIDA CALHETA' / 'PARTIDA PAÚL DO MAR'.",
+  "Horário de Sábado: 'Não se realizam viagens' (no trips on Saturdays).",
+  "Horário aos DOMINGOS e FERIADOS: 'Não se realizam viagens' (no trips on Sundays and public holidays).",
+  "OBSERVAÇÕES: Não se realizam viagens a 25 de Dezembro (no trips on 25 December).",
+  "Times are printed in 'HHhMM' form and kept so.",
+  "No intermediate stops (Jardim do Mar, Prazeres, etc.) are printed."
+ ],
+ "calheta_to_paul_do_mar": {
+  "stops": [
+   "Escola da Calheta"
+  ],
+  "mon_fri_school_period": [
+   {
+    "route": "163",
+    "times": {
+     "Escola da Calheta": "13h30"
+    },
+    "obs": "School period only (whole sheet)."
+   },
+   {
+    "route": "163",
+    "times": {
+     "Escola da Calheta": "16h50"
+    },
+    "obs": "School period only (whole sheet)."
+   }
+  ]
+ },
+ "paul_do_mar_to_calheta": {
+  "stops": [
+   "Paúl do Mar"
+  ],
+  "mon_fri_school_period": [
+   {
+    "route": "163",
+    "times": {
+     "Paúl do Mar": "07h00"
+    },
+    "obs": "School period only (whole sheet)."
+   },
+   {
+    "route": "163",
+    "times": {
+     "Paúl do Mar": "12h30"
+    },
+    "obs": "School period only (whole sheet)."
+   }
+  ]
+ }
+}

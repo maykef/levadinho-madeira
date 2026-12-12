@@ -2,7 +2,7 @@
 breaks an answer shows up the next morning instead of in a visitor's chat.
 
   1. the regression set (backend/tests/regression_questions.json, via regression.py tools)
-  2. the training question set (seo_research/finetune/questions/*.jsonl, local only): each question's expected tool
+  2. the training question set (backend/tests/questions/*.jsonl): each question's expected tool
      calls (or an accepted alternative), its must / must_not patterns
 
 Runs against the live model on a copy of the bot's chat store (no visitor's history is touched, nothing is recorded
@@ -23,8 +23,8 @@ import sys
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-OUT = os.path.join(ROOT, "reports", "data", "bot_tests")
-QUESTIONS = sorted(glob.glob(os.path.join(ROOT, "seo_research", "finetune", "questions", "*.jsonl")))
+OUT = os.path.join((os.environ.get("LEVADINHO_DATA") or os.path.join(ROOT, "data")), "reports", "bot_tests")
+QUESTIONS = sorted(glob.glob(os.path.join(ROOT, "backend", "tests", "questions", "*.jsonl")))
 # the page a question is asked on, as the bot sees it (the #web-… tag of the page's WhatsApp link / web chat)
 PAGE_SOURCE = {"/pr1-sunrise-transport/": "web-sunrise"}
 

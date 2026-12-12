@@ -1,0 +1,507 @@
+{
+ "_meta": {
+  "generated": "2026-09-30",
+  "accessed": "2026-09-30",
+  "author": "agent B",
+  "schema": "tunnels: true = sourced tunnel on the route (or optional branch, see note); null = none reported / unsourced (never false: absence of mention is not proof). torch: yes|no|recommended|null. exposure: low|moderate|high|null. official_warning = the EN text of the 'Atenção/Caution' box on IFCN's trailhead panel (null if no panel found). Rule: official vertigo/cliff warning + guides agree -> high; official warning but guides call it easy -> moderate (CONFLICT); no official warning but 2 guides say high -> high; official accessibility design or panel w/o warning + 2 guides easy -> low.",
+  "panel_base": "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/"
+ },
+ "PR1": {
+  "tunnels": true,
+  "tunnel_note": "Several tunnels cut in volcanic tuff on the west variant ('Vereda oeste (pelos túneis)', IFCN list). Count/lengths CONFLICT across guides (longest reported ~100–300 m; guidebook: ~200 m); 2024–26 works added a small new tunnel.",
+  "torch": "yes",
+  "exposure": "high",
+  "exposure_note": "Narrow ridge, steep slopes, carved rock staircase round Pico das Torres (Visit Madeira: 'steep slopes', 'steep staircase'); named vertigo-prone by hikingmadeira.com and madeirahiking.org. No 2026 IFCN panel image available for PR1.",
+  "official_warning": "IFCN 2005 PR1 leaflet: tunnels, carry a torch; weather changes, warm layer.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/en/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-1-vereda-do-areeiro/",
+   "https://ifcn.madeira.gov.pt/images/Doc_Artigos/Percursos_Pedestres/PR1.pdf",
+   "https://hikingmadeira.com/blog/hiking-madeira-with-fear-of-heights/",
+   "https://madeirahiking.org/fear-of-heights"
+  ],
+  "status": "tunnels VERIFIED; torch VERIFIED (official, 2005); exposure VERIFIED (2 guides + VM wording)"
+ },
+ "PR1.1": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "No vertigo warning on the IFCN panel; no reputable exposure rating found.",
+  "official_warning": "Weather changes, warm clothing; path may be slippery.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr1.1.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-11-vereda-da-ilha/"
+  ],
+  "status": "no data"
+ },
+ "PR1.2": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "No vertigo warning on the IFCN panel (only weather). madeirahiking.org rates it moderate (SINGLE, unreliable site).",
+  "official_warning": "Weather subject to frequent changes, take warm clothing.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr1.2.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-12-vereda-do-pico-ruivo/"
+  ],
+  "status": "no data"
+ },
+ "PR1.3": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "IFCN panel: mountain hike with many steep climbs and descents; no vertigo warning. Only Pico Ruivo–Boca das Torrinhas open (since 18 Jun 2026).",
+  "official_warning": "Mountain hike, steep climbs and descents, physical preparation; warm clothing; slippery; carry water.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr1.3.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-13-vereda-da-encumeada/"
+  ],
+  "status": "no data"
+ },
+ "PR2": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "No vertigo warning on the IFCN panel.",
+  "official_warning": "Weather changes, warm clothing; path may be slippery.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr2.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-2-vereda-do-urzal/"
+  ],
+  "status": "no data"
+ },
+ "PR3": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "Panel (Funchal council): 745 m cumulative descent, irregular surface, stream crossings in rain, fog at altitude; no vertigo warning.",
+  "official_warning": "7.2 km; 745 m descent; irregular surface; take care crossing streams in rain; fog.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr3a.jpg"
+  ],
+  "status": "no data"
+ },
+ "PR3.1": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "Panel: 640 m descent, crosses three roads with traffic, a 1,300 m narrow irregular section; cobbles slippery when wet. No vertigo warning.",
+  "official_warning": "4.2 km, 640 m descent; crosses 3 roads; narrow irregular 1.3 km section; slippery cobbles.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr3.1a.jpg"
+  ],
+  "status": "no data"
+ },
+ "PR4": {
+  "tunnels": null,
+  "tunnel_note": "Not checked (only the reopening map image is published).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "madeirahiking.org lists it low-exposure (SINGLE, unreliable).",
+  "official_warning": null,
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/Mapa_PR4_-_Versao_Reabertura_2025_N.jpg",
+   "https://madeirahiking.org/fear-of-heights"
+  ],
+  "status": "no data"
+ },
+ "PR5": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "No vertigo warning on the IFCN panel.",
+  "official_warning": "Weather changes, warm clothing; carry water.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr5.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-5-vereda-das-funduras/"
+  ],
+  "status": "no data"
+ },
+ "PR6": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel on the standard route (Rabaçal–25 Fontes, return via the Bypass). The ~800 m tunnel people mention is Túnel do Cavalo (Furado Novo) on PR6.6, an alternative access from Calheta – see PR6.6.",
+  "torch": null,
+  "exposure": "high",
+  "exposure_note": "IFCN panel: 'PR 6 can cause vertigo. Do not put weight on protection barriers.' Also hikingmadeira ('narrow ledges and exposed sections'), juliedawnfox ('hair raising drops'). One guide (guiailhadamadeira) says 'no exposure' – outweighed by the official warning.",
+  "official_warning": "PR 6 can cause vertigo; do not lean on barriers; section pk 3+300 to 4+100 one direction only.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr6.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-6-levada-das-25-fontes/",
+   "https://hikingmadeira.com/blog/hiking-madeira-with-fear-of-heights/",
+   "https://juliedawnfox.com/3-magical-walks-in-madeira/"
+  ],
+  "status": "VERIFIED (official)"
+ },
+ "PR6.1": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof). (shares the PR6 panel)",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "Visit Madeira: 'easy difficulty… ideal trail for the whole family'. The shared Rabaçal panel's vertigo warning names PR6 only. madeirahiking.org: low (SINGLE).",
+  "official_warning": null,
+  "sources": [
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-61-levada-do-risco/",
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr6.jpg"
+  ],
+  "status": "no data (VM calls it easy)"
+ },
+ "PR6.2": {
+  "tunnels": null,
+  "tunnel_note": "Visit Madeira mentions 'heather tunnels' – vegetation arches, not rock tunnels. No rock tunnel mentioned.",
+  "torch": null,
+  "exposure": "low",
+  "exposure_note": "Named low-exposure by hikingmadeira ('no serious exposure') and waldspaziergang.org ('Rosmarin-Levada' as an easy start). No IFCN panel found. madeiralovers calls it 'moderate' (difficulty).",
+  "official_warning": null,
+  "sources": [
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-62-levada-do-alecrim/",
+   "https://hikingmadeira.com/blog/hiking-madeira-with-fear-of-heights/",
+   "https://www.waldspaziergang.org/"
+  ],
+  "status": "VERIFIED (2 independent guides; no official rating)"
+ },
+ "PR6.3": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "Visit Madeira: 'an easy trail'. No exposure rating found.",
+  "official_warning": null,
+  "sources": [
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-63-vereda-da-lagoa-do-vento/"
+  ],
+  "status": "no data (VM calls it easy)"
+ },
+ "PR6.4": {
+  "tunnels": true,
+  "tunnel_note": "Optional: turning LEFT at the levada leads to the 'imposing' Túnel das Estrebarias (Furado Velho, 1855); the route itself turns right to Casa do Rabaçal (Visit Madeira). IFCN panel: 'Tunnels on the way, carry a flashlight'. Length not stated.",
+  "torch": "yes",
+  "exposure": null,
+  "exposure_note": "No vertigo warning on the panel. Visit Madeira blog (Ellie Green): 'some sections with drop-offs' (SINGLE).",
+  "official_warning": "Weather changes, warm clothing. Tunnels on the way, carry a flashlight.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/PR6_4.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-64-levada-velha-do-rabacal/"
+  ],
+  "status": "tunnels/torch VERIFIED (official)"
+ },
+ "PR6.5": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "Panel: frequent fog, risk of disorientation – stay on the trail; slippery. No vertigo warning.",
+  "official_warning": "Fog, disorientation risk, do not leave trail; warm clothing; slippery.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/PR6_5.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-65-vereda-do-pico-fernandes/"
+  ],
+  "status": "no data"
+ },
+ "PR6.6": {
+  "tunnels": true,
+  "tunnel_note": "Túnel do Cavalo (Furado Novo / Furado das 25 Fontes), built 1863–1877, ~800 m long (Visit Madeira). This is the 'Calheta tunnel variant' of 25 Fontes.",
+  "torch": "yes",
+  "exposure": null,
+  "exposure_note": "No vertigo warning on the panel.",
+  "official_warning": "Carry a flashlight, there are tunnels along the way.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/pr6.6.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-66-vereda-do-tunel-do-cavalo/"
+  ],
+  "status": "VERIFIED (official)"
+ },
+ "PR6.8": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": "low",
+  "exposure_note": "'Um caminho para todos' – prepared for accessibility including people with motor disabilities (Visit Madeira). ~1.2 km each way.",
+  "official_warning": "Weather changes, warm clothing.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/pr6.8.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-68-levada-do-paul-ii-um-caminho-para-todos/"
+  ],
+  "status": "VERIFIED (official accessibility design)"
+ },
+ "PR7": {
+  "tunnels": null,
+  "tunnel_note": "Official PR7 (Ribeira da Cruz–Lamaceiros/Tornadouro) description and panel mention no tunnel. The '800 m tunnel' claims (TheRoadReel) refer to the popular unofficial extension along Levada Nova, not PR7.",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "Panel: only 'some parts slippery'. TheRoadReel/madeirahiking.org note narrow sections near drops on the Moinho→Nova combination (not the PR route). Trail CLOSED per IFCN (14 Sep 2026).",
+  "official_warning": "Some parts slippery, wear non-slip footwear.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr7.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-7-levada-do-moinho/",
+   "https://theroadreel.com/best-hikes-in-madeira-portugal/"
+  ],
+  "status": "no data (conflict resolved: tunnel is off-PR)"
+ },
+ "PR8": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": "high",
+  "exposure_note": "IFCN panel: 'Do not get too close to the cliff-face as there are many places where the ground is not stable.' Guides: hikingmadeira ('many unprotected edges'), madeirahiking.org (high), juliedawnfox (exposed, strong gusts). Detours for works from 30 Sep 2026.",
+  "official_warning": "Do not get too close to the cliff-face; unstable ground; carry water.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr8.jpg",
+   "https://hikingmadeira.com/blog/hiking-madeira-with-fear-of-heights/",
+   "https://juliedawnfox.com/3-magical-walks-in-madeira/",
+   "https://madeirahiking.org/fear-of-heights"
+  ],
+  "status": "VERIFIED (official + guides)"
+ },
+ "PR9": {
+  "tunnels": true,
+  "tunnel_note": "Four tunnels carved in the rock (Visit Madeira: 'you will pass through four tunnels'). Resolves the 4 vs 5 conflict (madeiralovers' '5' likely counts the Caldeirão do Inferno extension). Lengths not officially stated.",
+  "torch": "yes",
+  "exposure": "high",
+  "exposure_note": "IFCN panel: 'Danger of vertigo'. Guides: madeirahiking.org 3/5 narrow ledges; madeira-expert.com 'à-pic vertigineux'.",
+  "official_warning": "Carry a torch, there are tunnels; path may be slippery; danger of vertigo.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr9.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-9-levada-do-caldeirao-verde/"
+  ],
+  "status": "VERIFIED (official)"
+ },
+ "PR9.1": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": "low",
+  "exposure_note": "'Um caminho para todos' for people with motor and visual disabilities; ~2 km, 45 min (Visit Madeira).",
+  "official_warning": null,
+  "sources": [
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-91-levada-do-caldeirao-verde-um-caminho-para-todos/"
+  ],
+  "status": "VERIFIED (official accessibility design)"
+ },
+ "PR10": {
+  "tunnels": true,
+  "tunnel_note": "IFCN panel: 'Carry a torch, there are tunnels along' (count/length not stated). Not mentioned by Visit Madeira or most guides – surprising but official.",
+  "torch": "yes",
+  "exposure": "moderate",
+  "exposure_note": "CONFLICT: IFCN panel says 'Danger of vertigo'; madeirahiking.org puts it in its low tier ('some narrow levada sections with drops'). Rated moderate pending field check.",
+  "official_warning": "Danger of vertigo. Carry a torch, there are tunnels. Path may be slippery.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr10.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-10-levada-do-furado/",
+   "https://madeirahiking.org/fear-of-heights"
+  ],
+  "status": "tunnels VERIFIED (official); exposure CONFLICT"
+ },
+ "PR11": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": "low",
+  "exposure_note": "No vertigo warning on the IFCN panel; Visit Madeira: 'this trail is easy'; juliedawnfox ('easiest levada… wide, level path'), hikingmadeira, TheRoadReel. Caveat: the Balcões viewpoint has big drops (fenced).",
+  "official_warning": "Weather changes, warm clothing; path may be slippery.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr11.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-11-vereda-dos-balcoes/",
+   "https://juliedawnfox.com/3-magical-walks-in-madeira/",
+   "https://hikingmadeira.com/blog/hiking-madeira-with-fear-of-heights/"
+  ],
+  "status": "VERIFIED"
+ },
+ "PR12": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "Panel only says carry water. Only Boca da Corrida–km 3.5 open.",
+  "official_warning": "Carry water.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr12.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-12-caminho-real-da-encumeada/"
+  ],
+  "status": "no data"
+ },
+ "PR13": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": "low",
+  "exposure_note": "No vertigo warning on panel (fog/disorientation instead). madeirahiking.org 1/5; madeiralovers FR easy walk; waldspaziergang easy start.",
+  "official_warning": "Frequent fog, disorientation risk, do not leave trail; warm clothing.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr13.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-13-vereda-do-fanal/"
+  ],
+  "status": "VERIFIED (panel + 2 guides)"
+ },
+ "PR13.1": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "No vertigo warning on panel.",
+  "official_warning": "Weather changes, warm clothing; slippery, non-slip footwear.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/PR13_1.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-131-vereda-da-palha-carga/"
+  ],
+  "status": "no data"
+ },
+ "PR14": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": "moderate",
+  "exposure_note": "CONFLICT: IFCN panel says 'Danger of vertigo'; madeirahiking.org rates it 1/5 'very low exposure', madeiralovers 'easy'. Visit Madeira mentions passing 'the steep slope of the right bank of the Ribeira da Janela'.",
+  "official_warning": "Danger of vertigo. Path may be slippery.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr14.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-14-levada-dos-cedros/",
+   "https://madeirahiking.org/fear-of-heights"
+  ],
+  "status": "CONFLICT (official vs guides)"
+ },
+ "PR15": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "The panel has no caution box. Mostly downhill old path (Visit Madeira).",
+  "official_warning": null,
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr15.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-15-vereda-da-ribeira-da-janela/"
+  ],
+  "status": "no data"
+ },
+ "PR16": {
+  "tunnels": true,
+  "tunnel_note": "Tunnels along the path (IFCN panel; Visit Madeira 'Tunnels are common'). Levada as a whole: 4 tunnels totalling 1,229 m, longest 1,000 m (caminheirosanonimos citing the 1952 'Levada do Norte' book – SINGLE). Guides: last tunnel ~1 km (TheRoadReel), 20–25 min to cross (sayyestomadeira), '600 m' (madeirahiking.org – outlier). Publish: 'the last tunnel is about 1 km (20–25 min)'.",
+  "torch": "yes",
+  "exposure": "high",
+  "exposure_note": "IFCN panel: 'Danger of vertigo'. madeirahiking.org 3/5 'narrow levada path with drops'.",
+  "official_warning": "Danger of vertigo. Carry a torch, there are tunnels along the path.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr16.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-16-levada-faja-do-rodrigues/",
+   "https://caminheirosanonimos.wixsite.com/caminheirosanonimos/levada-da-faja-do-rodrigues",
+   "https://sayyestomadeira.com/en/levada-faja-do-rodrigues/",
+   "https://theroadreel.com/best-hikes-in-madeira-portugal/"
+  ],
+  "status": "tunnels/torch/exposure VERIFIED (official); longest-tunnel length VERIFIED ~1 km (2 sources) vs 600 m outlier"
+ },
+ "PR17": {
+  "tunnels": true,
+  "tunnel_note": "IFCN panel: 'Carry a torch, there are tunnels along way'; Visit Madeira: 'tunnels and waterfalls that regularly appear' (Levada do Norte section). Count/length: madeirahiking.org says 2, longest 500 m (SINGLE).",
+  "torch": "yes",
+  "exposure": "high",
+  "exposure_note": "No vertigo line on the IFCN panel (long-distance, physical preparation). Guides: madeirahiking.org high ('not for vertigo sufferers'); Visit Madeira blog 'not for the faint-hearted'. Only Encumeada–Bica da Cana open.",
+  "official_warning": "Long-distance; physical preparation; weather changes; warm clothing and waterproof; tunnels, carry a torch; slippery in places.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/PR17.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-17-caminho-do-pinaculo-e-folhadal/",
+   "https://madeirahiking.org/fear-of-heights"
+  ],
+  "status": "tunnels VERIFIED (official); exposure from guides (2 sources)"
+ },
+ "PR18": {
+  "tunnels": true,
+  "tunnel_note": "Short tunnel(s): juliedawnfox 'very short tunnel (no need for torches)'; 22places 'halbgeöffneter Tunnel' at the waterfall. Visit Madeira's 'tunnels formed by vegetation' are plant arches. Not on the IFCN panel.",
+  "torch": "no",
+  "exposure": "moderate",
+  "exposure_note": "CONFLICT: IFCN panel says 'Danger of vertigo'; hikingmadeira ('no steep drop-offs… no narrow ledges'), madeirahiking.org 2/5 and juliedawnfox call it one of the easiest. Rated moderate: say 'mostly wide and gentle, but IFCN warns of vertigo risk'.",
+  "official_warning": "Danger of vertigo. Path may be slippery.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr18.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-18-levada-do-rei/",
+   "https://juliedawnfox.com/3-magical-walks-in-madeira/",
+   "https://hikingmadeira.com/blog/hiking-madeira-with-fear-of-heights/"
+  ],
+  "status": "tunnel VERIFIED (2 guides); torch 'no' SINGLE; exposure CONFLICT"
+ },
+ "PR19": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": "high",
+  "exposure_note": "IFCN panel: 'Danger of vertigo' (only warning). madeirahiking.org: high.",
+  "official_warning": "Danger of vertigo.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/PR19.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-19-caminho-real-do-paul-do-mar/",
+   "https://madeirahiking.org/fear-of-heights"
+  ],
+  "status": "VERIFIED (official + guide)"
+ },
+ "PR20": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "Panel: path may be slippery. CLOSED per IFCN.",
+  "official_warning": "Path may be slippery.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr20.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-20-vereda-do-jardim-do-mar/"
+  ],
+  "status": "no data"
+ },
+ "PR21": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "No vertigo warning on panel.",
+  "official_warning": "Weather changes, warm clothing; slippery; carry water.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr21.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-21-caminho-do-norte/"
+  ],
+  "status": "no data"
+ },
+ "PR22": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "No vertigo warning on panel. madeirahiking.org low (SINGLE).",
+  "official_warning": "Weather changes, warm clothing.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/Paineis_Net/pr22.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-22-vereda-do-chao-dos-louros/"
+  ],
+  "status": "no data"
+ },
+ "PR27": {
+  "tunnels": null,
+  "tunnel_note": "No tunnel mentioned on the IFCN panel or in the Visit Madeira description (absence of mention, not proof).",
+  "torch": null,
+  "exposure": null,
+  "exposure_note": "Panel: frequent fog, disorientation risk. CLOSED per IFCN.",
+  "official_warning": "Weather changes, warm clothing; fog, disorientation; do not leave the trail.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/PR27.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-27-glaciar-de-planalto/"
+  ],
+  "status": "no data"
+ },
+ "PR28": {
+  "tunnels": true,
+  "tunnel_note": "IFCN panel: 'Carry a flashlight, there are tunnels along way'; Visit Madeira: 'The existing waterfalls and tunnels'. The famous ~1.6–1.8 km tunnel is on the Calheta municipal access from Malhada (CM Calheta: 'cerca de 1,7 km'), NOT on official PR28, which starts at Fanal. CLOSED per IFCN.",
+  "torch": "yes",
+  "exposure": "moderate",
+  "exposure_note": "IFCN panel: 'technical and physical particularities, make sure it is suitable for your condition' (no explicit vertigo line). CM Calheta (municipal access route): 'zona de exposição… não existem muros de proteção… sujeita a eventuais vertigens'.",
+  "official_warning": "Technical and physical particularities; weather changes; warm and waterproof clothing; tunnels, carry a flashlight; slippery.",
+  "sources": [
+   "https://ifcn.madeira.gov.pt/images/FotosArtigos/ActivNatureza/PercPedRecom/paineis/pr28.jpg",
+   "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-28-levada-da-rocha-vermelha/",
+   "https://www.cmcalheta.pt/pt/visitar/percursos-pedestres/lista-de-percursos/levada-da-rocha-vermelha"
+  ],
+  "status": "tunnels/torch VERIFIED (official); exposure moderate (official 'technical' + municipal)"
+ }
+}

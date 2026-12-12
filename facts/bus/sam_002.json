@@ -1,0 +1,746 @@
+{
+ "source": "SIGA / CAM (Companhia de Autocarros da Madeira) — 'Carreira 2 - Assomada (Portinho) - Funchal' (new no. 551), https://siga.madeira.gov.pt/storage/horarios_pdf/C2.pdf (SIGA page /horarios/3000), downloaded 2026-10-26; departures only at each end, no arrival times printed; Assomada is in Caniço.",
+ "notes": [
+  "Only the two terminus departures are printed (Assomada (Portinho) and Funchal); no times at intermediate stops and no arrival times.",
+  "Left out: Sundays 07:40 a) from Assomada, which runs only 'Entre o Portinho e a Vargem' (between Portinho and Vargem), not to Funchal.",
+  "No trips on 25 December."
+ ],
+ "assomada_to_funchal": {
+  "stops": [
+   "Assomada (Caniço)",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "05:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "06:20"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "07:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "07:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "08:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "09:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "09:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "11:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "11:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "12:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "13:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "13:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "14:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "15:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "16:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "17:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "18:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "19:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "21:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "21:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "23:10"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "05:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "06:20"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "07:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "07:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "08:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "09:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "11:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "11:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "12:25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "13:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "14:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "15:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "16:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "17:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "18:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "19:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "21:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "23:10"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "05:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "06:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "08:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "09:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "11:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "12:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "13:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "14:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "15:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "17:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "17:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "19:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "21:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Assomada (Caniço)": "23:10"
+    },
+    "obs": ""
+   }
+  ]
+ },
+ "funchal_to_assomada": {
+  "stops": [
+   "Funchal",
+   "Assomada (Caniço)"
+  ],
+  "mon_fri": [
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "07:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "08:20"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "09:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "10:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "11:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "11:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "12:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "13:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "14:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "15:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "16:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "17:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "17:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "18:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "19:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "20:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "21:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "22:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "23:45"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "07:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "08:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "10:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "11:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "11:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "13:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "14:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "15:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "16:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "17:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "17:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "18:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "19:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "20:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "21:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "22:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "23:45"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "07:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "08:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "10:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "11:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "12:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "13:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "15:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "16:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "18:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "19:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "20:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "22:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "2",
+    "times": {
+     "Funchal": "23:45"
+    },
+    "obs": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+# Everything the bot, the knowledge store, the scheduler and the jobs need (the container's /opt/app venv).
+# Versions = what the live bot ran on 12 Dec 2026.
+fastapi==0.136.3
+starlette==1.1.0
+uvicorn==0.48.0
+python-multipart==0.0.29
+twilio==9.11.2
+psycopg[binary]==3.3.4
+phonenumbers==9.0.40
+requests==2.32.5
+PyYAML==6.0.3
+croniter==6.2.4
+maxminddb==3.2.0
+pillow==12.1.1
+qrcode==8.2
+cryptography==48.0.0

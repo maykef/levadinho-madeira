@@ -1,0 +1,316 @@
+{
+ "source": "SIGA / CAM (Companhia de Autocarros da Madeira) — 'Nº 53 FAIAL - Via Ribeira de Machico e Portela' (columns Funchal – Machico – R.Machico – FAIAL and back), file d17b4bd8-sam_53.pdf (PDF created 2024-06-14); no 'em vigor' date printed; school-period dates printed for 2024 only (PAST YEAR, see notes).",
+ "notes": [
+  "IMPORTANT: although the title says 'Via Ribeira de Machico e Portela', the sheet has NO Portela column: not a single time at Portela is printed. Columns are Funchal | Machico | R.Machico (Ribeira de Machico) | FAIAL | FAIAL | R.Machico | Machico | Funchal. Do not derive Portela times from this sheet.",
+  "The line name printed is 'FAIAL', not 'Porto da Cruz'; however four weekday outbound trips are printed 'Até Moinhos' / 'Até P.Cruz' (they end at Moinhos / Porto da Cruz, with no time printed there) in the FAIAL column.",
+  "Layout: one table per day type; FAIAL spans two columns: left = arrival of the Funchal → Faial trip on that row, right = departure of the Faial → Funchal trip. Left and right halves of a row are separate trips and are split here. '-' = not served; empty cells or '-' are omitted from 'times'.",
+  "Day types as printed: 'Dias úteis - Weekdays', 'Sábados - Saturdays', 'Domingos e Feriados - Sundays and holidays'.",
+  "Footnote marks after a time are kept as printed (e.g. 'TE a' = T + E + a).",
+  "Time separators are kept as printed: mostly ':' but some cells use '.' (09.25, 14.45, 19.05).",
+  "OBSERVAÇÕES: a - Via Aeroporto (via the airport)",
+  "OBSERVAÇÕES: A - A partir / Até Achada (from / to Achada)",
+  "OBSERVAÇÕES: B - De/Até Boqueirão (from/to Boqueirão)",
+  "OBSERVAÇÕES: b - Via Bemposta (via Bemposta)",
+  "OBSERVAÇÕES: c - Via Centro Saúde (via the health centre)",
+  "OBSERVAÇÕES: D - Só Domingos (Sundays only)",
+  "OBSERVAÇÕES: d - Expresso Directo (direct express)",
+  "OBSERVAÇÕES: E - Expresso (express)",
+  "OBSERVAÇÕES: e - Via Escondidinho (via Escondidinho)",
+  "OBSERVAÇÕES: es - de / até Escola (from / to the school)",
+  "OBSERVAÇÕES: f - Via Fazenda (via Fazenda)",
+  "OBSERVAÇÕES: F - Só Feriados (public holidays only)",
+  "OBSERVAÇÕES: FR - Via Fajã dosRolos (via Fajã dos Rolos)",
+  "OBSERVAÇÕES: FS - Via Fonte St. Serra (via Fonte St. Serra)",
+  "OBSERVAÇÕES: g - Via Gaula (via Gaula)",
+  "OBSERVAÇÕES: La - Até Larano (to Larano)",
+  "OBSERVAÇÕES: LF - via Lombo Faias (via Lombo Faias)",
+  "OBSERVAÇÕES: M - Via Maroços (via Maroços)",
+  "OBSERVAÇÕES: MS - Via M. Serra (via M. Serra)",
+  "OBSERVAÇÕES: m - Partida Maiata (departs Maiata)",
+  "OBSERVAÇÕES: P - Via Penha D'Aguia (via Penha d'Águia)",
+  "OBSERVAÇÕES: PE - Periodo Escolar (school period)",
+  "OBSERVAÇÕES: PNE - Periodo NÃO Escolar (non-school period)",
+  "OBSERVAÇÕES: Q - Só Quartas (Wednesdays only)",
+  "OBSERVAÇÕES: Qi - Só Quintas (Thursdays only)",
+  "OBSERVAÇÕES: RS - Via Ribeira Seca (via Ribeira Seca)",
+  "OBSERVAÇÕES: sc - De / Até S.Cruz (from / to Santa Cruz)",
+  "OBSERVAÇÕES: T - Transbordo/Change Bus (change bus (transbordo))",
+  "OBSERVAÇÕES: t - torre machico (Torre (Machico))",
+  "OBSERVAÇÕES: ve - Via Expresso (via expressway)",
+  "Boxed note: 'Viagens Via Penha D'Aguia, no Periodo Não Escolar só serão efectuadas, quando solicitadas pelo passageiro, via telefone 291 201 151, até às 17h00 do dia útil anterior' (trips via Penha d'Águia (mark P) during school holidays only run if requested by phone on 291 201 151 by 17:00 on the previous working day).",
+  "Informações: PE - Periodo Escolar/School Period 01 Janeiro a 24 Março 2024; 08 Abril a 23 Junho 2024; 12 Setembro a 20 Dezembro 2024.",
+  "Informações: PNE - Periodo Não Escolar/School Holidays 25 Março a 07 Abril 2024; 24 Junho a 11 Setembro 2024; 21 Dezembro a 31 Dezembro 2024.",
+  "Informações: No dia 25 de Dezembro não efectuamos viagens / 25th December buses don't run.",
+  "The PDF's hidden text layer (shifted font encoding) also contains fragments of other timetables (line 78, Caniçal/Baía d'Abra, Maroços, Ribeira Seca, Larano, Achada, Moinhos…) that are NOT visible on the rendered page; only the visible page was transcribed.",
+  "SUSPECT (staleness): the only dates printed are the 2024 school / non-school periods (PDF created June 2024); this sheet may be the 2024 edition. Confirm it is still current before publishing.",
+  "SUSPECT (weekday Faial → Funchal row alignment): read row by row, the gaps Faial → R.Machico are 35 min (06:45→07:20), 1h40 (06:45 PE→08:25), 3h05 (07:40 P→10:45), 3h25 (10:10→13:35), 3h00 (13:10→16:10), 2h05 (15:40→17:45), 1h30 (17:15→18:45), while every Saturday/Sunday return takes 30–35 min. The weekday FAIAL departure column (8 values) appears offset against the R.Machico/Machico/Funchal columns (7 values + '-'); e.g. 10:10→10:45, 13:10→13:35, 15:40→16:10, 17:15→17:45, 18:20→18:45 would fit. Transcribed exactly as printed row by row; do NOT publish weekday Faial departures paired with these downstream times without confirming with SIGA/CAM.",
+  "SUSPECT: weekday last row: Faial 18:20, R.Machico '-', Machico '19:00' (printed slightly low in the cell, below '19.05 T a'), Funchal '-'.",
+  "SUSPECT: weekday 'Machico 08:45 T b → Funchal 09.25' (40 min) is shorter than other Machico → Funchal times on the sheet (45–70 min)."
+ ],
+ "funchal_to_faial": {
+  "stops": [
+   "Funchal",
+   "Machico",
+   "R.Machico",
+   "Faial"
+  ],
+  "mon_fri": [
+   {
+    "route": "53",
+    "times": {
+     "Machico": "09:00",
+     "R.Machico": "09:15",
+     "Faial": "09:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "53",
+    "times": {
+     "Funchal": "10:00 g a",
+     "Machico": "11:00",
+     "R.Machico": "11:05",
+     "Faial": "11:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "53",
+    "times": {
+     "Funchal": "13:15 g b",
+     "Machico": "14:15",
+     "R.Machico": "14:25",
+     "Faial": "14:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "53",
+    "times": {
+     "Machico": "15:30",
+     "R.Machico": "15:45"
+    },
+    "obs": "FAIAL column: 'Até Moinhos' (ends at Moinhos, no time printed)"
+   },
+   {
+    "route": "53",
+    "times": {
+     "Funchal": "17:30 E PE",
+     "Machico": "18:15",
+     "R.Machico": "18:30"
+    },
+    "obs": "FAIAL column: 'Até P.Cruz' (ends at Porto da Cruz, no time printed)"
+   },
+   {
+    "route": "53",
+    "times": {
+     "Machico": "18:15 PNE",
+     "R.Machico": "18:30"
+    },
+    "obs": "FAIAL column: 'Até P.Cruz' (ends at Porto da Cruz, no time printed)"
+   },
+   {
+    "route": "53",
+    "times": {
+     "Funchal": "18:30 E PE",
+     "Machico": "19:15",
+     "R.Machico": "19:30"
+    },
+    "obs": "FAIAL column: 'Até P.Cruz' (ends at Porto da Cruz, no time printed)"
+   },
+   {
+    "route": "53",
+    "times": {
+     "Machico": "19:15 PNE",
+     "R.Machico": "19:30"
+    },
+    "obs": "FAIAL column: 'Até P.Cruz' (ends at Porto da Cruz, no time printed); Funchal cell empty"
+   }
+  ],
+  "sat": [
+   {
+    "route": "53",
+    "times": {
+     "Funchal": "10:00 g a",
+     "Machico": "11:00",
+     "R.Machico": "11:05",
+     "Faial": "11:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "53",
+    "times": {
+     "Funchal": "13:15 g a",
+     "Machico": "14:15",
+     "R.Machico": "14:25",
+     "Faial": "14:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "53",
+    "times": {
+     "Machico": "16:30",
+     "R.Machico": "16:45",
+     "Faial": "17:15"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "53",
+    "times": {
+     "Funchal": "18:15 g a",
+     "Machico": "19:15",
+     "R.Machico": "19:20",
+     "Faial": "19:55"
+    },
+    "obs": ""
+   }
+  ]
+ },
+ "faial_to_funchal": {
+  "stops": [
+   "Faial",
+   "R.Machico",
+   "Machico",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "53",
+    "times": {
+     "Faial": "06:45",
+     "R.Machico": "07:20 FR",
+     "Machico": "08:00 E a",
+     "Funchal": "08:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "53",
+    "times": {
+     "Faial": "06:45 PE",
+     "R.Machico": "08:25 FR",
+     "Machico": "08:45 T b",
+     "Funchal": "09.25"
+    },
+    "obs": "SUSPECT: row alignment, see notes"
+   },
+   {
+    "route": "53",
+    "times": {
+     "Faial": "07:40 P",
+     "R.Machico": "10:45",
+     "Machico": "11:00 T a",
+     "Funchal": "12:00"
+    },
+    "obs": "SUSPECT: row alignment, see notes"
+   },
+   {
+    "route": "53",
+    "times": {
+     "Faial": "10:10",
+     "R.Machico": "13:35",
+     "Machico": "14:00 TE a",
+     "Funchal": "14.45"
+    },
+    "obs": "SUSPECT: row alignment, see notes"
+   },
+   {
+    "route": "53",
+    "times": {
+     "Faial": "13:10",
+     "R.Machico": "16:10",
+     "Machico": "16:30 a",
+     "Funchal": "17:25"
+    },
+    "obs": "SUSPECT: row alignment, see notes"
+   },
+   {
+    "route": "53",
+    "times": {
+     "Faial": "15:40",
+     "R.Machico": "17:45",
+     "Machico": "18:00 a",
+     "Funchal": "19:00"
+    },
+    "obs": "SUSPECT: row alignment, see notes"
+   },
+   {
+    "route": "53",
+    "times": {
+     "Faial": "17:15",
+     "R.Machico": "18:45",
+     "Machico": "19.05 T a",
+     "Funchal": "20:15"
+    },
+    "obs": "SUSPECT: row alignment, see notes"
+   },
+   {
+    "route": "53",
+    "times": {
+     "Faial": "18:20",
+     "Machico": "19:00"
+    },
+    "obs": "R.Machico '-', Funchal '-'; SUSPECT, see notes"
+   }
+  ],
+  "sat": [
+   {
+    "route": "53",
+    "times": {
+     "Faial": "06:45 m",
+     "R.Machico": "07:20",
+     "Machico": "07:45 E",
+     "Funchal": "08:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "53",
+    "times": {
+     "Faial": "12:00",
+     "R.Machico": "12:35",
+     "Machico": "13:00 b g",
+     "Funchal": "14:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "53",
+    "times": {
+     "Faial": "15:40",
+     "R.Machico": "16:10",
+     "Machico": "16:30 T a",
+     "Funchal": "17:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "53",
+    "times": {
+     "Faial": "17:45",
+     "R.Machico": "18:15",
+     "Machico": "18:45 T b",
+     "Funchal": "19:45"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "53",
+    "times": {
+     "Faial": "10:15",
+     "R.Machico": "10:45",
+     "Machico": "11:00 b",
+     "Funchal": "12:00"
+    },
+    "obs": ""
+   }
+  ]
+ }
+}

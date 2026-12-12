@@ -1,0 +1,75 @@
+{
+ "source": "SIGA Rodoeste — 'Horário da carreira regular de transporte colectivo de passageiros', FUNCHAL - MADALENA do MAR, Carreira n.º 8; downloaded from siga.madeira.gov.pt/horarios on 2026-12-02 (rod_8.pdf, PDF created 2024-06-19); no validity date printed.",
+ "notes": [
+  "New numbering (SIGA page): 328 Funchal - Madalena do Mar, 329 Madalena do Mar - Funchal.",
+  "Mon–Fri only.",
+  "OBSERVAÇÕES: Não se realizam viagens a 25 de Dezembro (no trips on 25 December).",
+  "'Rª Brava' is printed twice in a row with no label; keyed '(1)' and '(2)' in printed order. 'VIA RÁPIDA' = expressway, no times for the stops it spans."
+ ],
+ "funchal_to_madalena_do_mar": {
+  "stops": [
+   "Funchal",
+   "Cª Lobos",
+   "Estreito C.Lobos",
+   "Qª Grande",
+   "Campanário",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Tabúa",
+   "Lombada",
+   "Ponta Sol",
+   "Madalena Mar"
+  ],
+  "mon_fri": [
+   {
+    "route": "8",
+    "times": {
+     "Funchal": "10h05",
+     "Cª Lobos": "10h30",
+     "Estreito C.Lobos": "10h45",
+     "Qª Grande": "11h00",
+     "Campanário": "11h10",
+     "Rª Brava (1)": "11h25",
+     "Rª Brava (2)": "11h30",
+     "Tabúa": "11h35",
+     "Lombada": "11h40",
+     "Ponta Sol": "11h45",
+     "Madalena Mar": "12h00"
+    }
+   }
+  ]
+ },
+ "madalena_do_mar_to_funchal": {
+  "stops": [
+   "Madalena Mar",
+   "Ponta Sol",
+   "Lombada",
+   "Tabúa",
+   "Rª Brava (2)",
+   "Rª Brava (1)",
+   "Campanário",
+   "Qª Grande",
+   "Estreito C.Lobos",
+   "Cª Lobos",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "8",
+    "times": {
+     "Madalena Mar": "12h45",
+     "Ponta Sol": "12h50",
+     "Lombada": "12h55",
+     "Tabúa": "13h00",
+     "Rª Brava (2)": "13h15",
+     "Rª Brava (1)": "13h30",
+     "Campanário": "13h45",
+     "Qª Grande": "13h55",
+     "Estreito C.Lobos": "14h10",
+     "Cª Lobos": "14h25",
+     "Funchal": "14h55"
+    }
+   }
+  ]
+ }
+}

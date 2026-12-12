@@ -1,0 +1,152 @@
+{
+ "source": "SIGA Rodoeste — 'Horário da carreira regular de transporte colectivo de passageiros', FUNCHAL - PAÚL DO MAR, Carreira n.º 115; file bbc51a9d-rod_115.pdf (PDF created 2024-06-19); no validity date printed.",
+ "notes": [
+  "Column headings: outbound '2ª a 6ª Feira' and '2ª a 6ª Feira a)' (Mon–Fri); return '2ª a 6ª Feira'. No Saturday, Sunday or holiday service is printed.",
+  "OBSERVAÇÕES: a) Carreira nº 146 até à Ribeira Brava. (Runs as line 146 as far as Ribeira Brava.)",
+  "OBSERVAÇÕES: Não se realizam viagens a 25 de Dezembro (no trips on 25 December).",
+  "'Rª Brava' is printed twice in a row in each direction with no arrival/departure label; keyed '(1)' and '(2)' here in printed order (the suffix is NOT printed). 'VIA RÁPIDA' = expressway, no times for the stops it spans.",
+  "Stop names spelled as printed: outbound 'Paúl Mar', return 'Pául Mar' (header 'PÁUL DO MAR - FUNCHAL').",
+  "Funchal → Paúl do Mar: two Funchal departures (16h05 by the old road, Rª Brava 17h20; 16h30 a) via rápida as line 146, Rª Brava 17h05) both feed ONE Rª Brava 17h30 departure, which is printed once spanning both columns. The shared times are repeated in both trips below: do not publish them as two separate buses from Ribeira Brava.",
+  "Paúl do Mar → Funchal: ONE trip from Pául Mar 06h00 to Rª Brava 06h50, printed once spanning both columns; at Rª Brava it splits into 07h00 (VIA RÁPIDA, Funchal 07h30) and 07h15 (old road, Funchal 08h40). The shared times are repeated in both trips below; the sheet does not say which of the two continues the same bus.",
+  "No Prazeres stop on this line."
+ ],
+ "funchal_to_paul_do_mar": {
+  "stops": [
+   "Funchal",
+   "Cª Lobos",
+   "Estreito C.Lobos",
+   "Qª Grande",
+   "Campanário",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Tabúa",
+   "Lugar Baixo",
+   "Ponta Sol",
+   "Canhas",
+   "Moledos",
+   "Arco Calheta",
+   "Atouguia",
+   "C.S. Calheta",
+   "Vila Calheta",
+   "Estrela Calheta",
+   "Estreito Calheta",
+   "Jardim Mar",
+   "Paúl Mar"
+  ],
+  "mon_fri": [
+   {
+    "route": "115",
+    "times": {
+     "Funchal": "16h05",
+     "Cª Lobos": "16h30",
+     "Estreito C.Lobos": "16h40",
+     "Qª Grande": "16h55",
+     "Campanário": "17h05",
+     "Rª Brava (1)": "17h20",
+     "Rª Brava (2)": "17h30",
+     "Tabúa": "17h35",
+     "Lugar Baixo": "17h40",
+     "Ponta Sol": "17h45",
+     "Canhas": "18h00",
+     "Moledos": "18h05",
+     "Arco Calheta": "18h10",
+     "Atouguia": "18h15",
+     "C.S. Calheta": "18h20",
+     "Vila Calheta": "18h30",
+     "Estrela Calheta": "18h35",
+     "Estreito Calheta": "18h40",
+     "Jardim Mar": "18h45",
+     "Paúl Mar": "19h00"
+    },
+    "obs": "Old coast road Funchal → Ribeira Brava. Rª Brava (2) onwards shared with the 16h30 a) bus (see notes)."
+   },
+   {
+    "route": "146 → 115 (a)",
+    "times": {
+     "Funchal": "16h30",
+     "Rª Brava (1)": "17h05",
+     "Rª Brava (2)": "17h30",
+     "Tabúa": "17h35",
+     "Lugar Baixo": "17h40",
+     "Ponta Sol": "17h45",
+     "Canhas": "18h00",
+     "Moledos": "18h05",
+     "Arco Calheta": "18h10",
+     "Atouguia": "18h15",
+     "C.S. Calheta": "18h20",
+     "Vila Calheta": "18h30",
+     "Estrela Calheta": "18h35",
+     "Estreito Calheta": "18h40",
+     "Jardim Mar": "18h45",
+     "Paúl Mar": "19h00"
+    },
+    "obs": "a) line 146 as far as Ribeira Brava; VIA RÁPIDA (no times for Cª Lobos, Estreito C.Lobos, Qª Grande, Campanário). Rª Brava (2) onwards shared with the 16h05 bus (see notes)."
+   }
+  ]
+ },
+ "paul_do_mar_to_funchal": {
+  "stops": [
+   "Pául Mar",
+   "Jardim Mar",
+   "Estreito Calheta",
+   "Estrela Calheta",
+   "Atouguia",
+   "Arco Calheta",
+   "Rot. Ledo",
+   "Madalena Mar",
+   "Ponta Sol",
+   "Lugar Baixo",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Campanário",
+   "Qª Grande",
+   "Estreito C.Lobos",
+   "Cª Lobos",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "115",
+    "times": {
+     "Pául Mar": "06h00",
+     "Jardim Mar": "06h05",
+     "Estreito Calheta": "06h10",
+     "Estrela Calheta": "06h15",
+     "Atouguia": "06h20",
+     "Arco Calheta": "06h25",
+     "Rot. Ledo": "06h30",
+     "Madalena Mar": "06h35",
+     "Ponta Sol": "06h40",
+     "Lugar Baixo": "06h45",
+     "Rª Brava (1)": "06h50",
+     "Rª Brava (2)": "07h00",
+     "Funchal": "07h30"
+    },
+    "obs": "From Rª Brava (2) 07h00 VIA RÁPIDA (no times for Campanário, Qª Grande, Estreito C.Lobos, Cª Lobos). Pául Mar → Rª Brava (1) shared with the 07h15 column (see notes)."
+   },
+   {
+    "route": "115",
+    "times": {
+     "Pául Mar": "06h00",
+     "Jardim Mar": "06h05",
+     "Estreito Calheta": "06h10",
+     "Estrela Calheta": "06h15",
+     "Atouguia": "06h20",
+     "Arco Calheta": "06h25",
+     "Rot. Ledo": "06h30",
+     "Madalena Mar": "06h35",
+     "Ponta Sol": "06h40",
+     "Lugar Baixo": "06h45",
+     "Rª Brava (1)": "06h50",
+     "Rª Brava (2)": "07h15",
+     "Campanário": "07h25",
+     "Qª Grande": "07h40",
+     "Estreito C.Lobos": "08h00",
+     "Cª Lobos": "08h10",
+     "Funchal": "08h40"
+    },
+    "obs": "From Rª Brava (2) 07h15 by the old coast road. Pául Mar → Rª Brava (1) shared with the 07h00 column (see notes)."
+   }
+  ]
+ }
+}

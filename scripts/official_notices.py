@@ -7,7 +7,7 @@ get scraped daily").
   - IPMA: every weather warning for Madeira (north coast, south coast, mountains, Porto Santo), yellow and up.
 
 Each new item (not in the archive yet) is appended to /mnt/tank/levadinho/notices/{ifcn,ipma}.jsonl and listed in
-reports/data/official_alert.md (read at the start of every Claude session) plus a fleet.event for the dashboard. This
+reports/data/official_alert.md (read at the start of every Claude session). This
 job only records and tells; storm_watch (every 10 min) decides when the site update runs, and the update itself
 re-reads IFCN and IPMA. Fails loud (exit 1) when a source can't be read, so the dashboard shows a red dot.
 """
@@ -22,8 +22,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import storm  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.environ.get("NOTICES_DIR", "/mnt/tank/levadinho/notices")
-ALERT_MD = os.path.join(ROOT, "reports", "data", "official_alert.md")
+DATA = (os.environ.get("LEVADINHO_DATA") or os.path.join(ROOT, "data"))
+OUT = os.environ.get("NOTICES_DIR") or os.path.join(DATA, "notices")
+ALERT_MD = os.path.join(DATA, "reports", "official_alert.md")
 IPMA_AREAS = {"MCN": "north coast", "MCS": "south coast", "MRM": "mountains", "MPS": "Porto Santo"}
 
 
@@ -44,15 +45,6 @@ def tell(lines):
             f.write("# Official notices (official_notices.py / official_alert.py)\n\n"
                     "Check IFCN / IPMA against the site status, then delete this file.\n\n")
         f.writelines(l + "\n" for l in lines)
-    try:
-        import psycopg
-        sys.path.insert(0, os.path.join(ROOT, "seo_research", "funchal", "socialwatch", "db"))
-        from swdb import db_url
-        with psycopg.connect(db_url()) as c:
-            for l in lines:
-                c.execute("insert into fleet.event (at, name, what) values (now(), 'official-notice', %s)", (l[:200],))
-    except Exception as e:  # noqa: BLE001
-        print("fleet.event not written:", e, file=sys.stderr)
 
 
 def main():

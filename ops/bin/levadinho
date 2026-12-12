@@ -1,0 +1,56 @@
+#!/usr/bin/env bash
+# Levadinho's one command, inside the container (from the host: `docker exec levadinho levadinho <command>`,
+# or the host wrapper `./lv <command>`).
+#   levadinho status            processes + every scheduled job (last run, age, failures)
+#   levadinho bot up            check the GPU, start the model, wait until it answers
+#   levadinho bot down          stop the model (frees the GPU; the webhook stays up and queues questions)
+#   levadinho bot restart       FULL restart: model + webhook, GPU shown in between
+#   levadinho webhook restart   webhook only (wording changes, .env changes)
+#   levadinho jobs              list the jobs in ops/jobs.yaml
+#   levadinho run <job>         run one job now (shows up in status like a scheduled run)
+#   levadinho backup            database dump + restore bundle → /backup (tank) now
+#   levadinho logs <program>    tail a process log (llm, webhook, scheduler, postgres)
+#   levadinho psql              the database as the bot's user
+set -uo pipefail
+# `docker exec` runs as root: run as the app user, like the scheduler and the webhook (same files, same HOME)
+if [ "$(id -u)" = 0 ]; then exec setpriv --reuid=app --regid=app --init-groups env HOME=/home/app "$0" "$@"; fi
+cd /app
+. /usr/local/bin/lv-env
+SV=(supervisorctl -c /etc/supervisor/supervisord.conf)
+LLM_PORT=${LV_LLM_PORT:-8001}
+gpu() { nvidia-smi --query-gpu=memory.used,memory.total --format=csv,noheader 2>/dev/null || echo "nvidia-smi unavailable"; }
+model_up() {
+  echo "GPU: $(gpu)"
+  free=$(nvidia-smi --query-gpu=memory.free --format=csv,noheader,nounits | head -1)
+  if ! curl -sf "localhost:$LLM_PORT/v1/models" >/dev/null && [ "${free:-0}" -lt 88000 ]; then
+    echo "GPU busy (${free} MiB free, the model needs ~88 GiB): not starting the model."
+    nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv,noheader 2>/dev/null
+    exit 2
+  fi
+  "${SV[@]}" start llm
+  echo -n "Loading model"
+  for _ in $(seq 1 120); do curl -sf "localhost:$LLM_PORT/v1/models" >/dev/null && break; echo -n .; sleep 5; done
+  curl -sf "localhost:$LLM_PORT/v1/models" >/dev/null && echo " ok" || { echo " FAILED, see: levadinho logs llm"; exit 1; }
+  echo "GPU: $(gpu)"
+}
+case "${1:-status}" in
+  status)
+    "${SV[@]}" status
+    curl -s -m 5 "localhost:${LV_WEBHOOK_PORT:-5020}/health"; echo
+    python ops/run.py status ;;
+  bot)
+    case "${2:-}" in
+      up) model_up ;;
+      down) "${SV[@]}" stop llm; sleep 3; echo "GPU: $(gpu)" ;;
+      restart) "${SV[@]}" stop llm webhook; sleep 5; echo "GPU after stop: $(gpu)"
+               "${SV[@]}" start webhook; model_up ;;
+      *) sed -n 2,14p "$0"; exit 1 ;;
+    esac ;;
+  webhook) "${SV[@]}" restart webhook ;;
+  jobs) python ops/run.py list ;;
+  run) shift; python ops/run.py once "$@" ;;
+  backup) /usr/local/bin/lv-backup ;;
+  logs) tail -n "${3:-80}" -f "/app/data/logs/${2:-webhook}.log" ;;
+  psql) url=$(grep '^DB_URL=' bot/.env | cut -d= -f2-); exec psql "$url" ;;
+  *) sed -n 2,14p "$0"; exit 1 ;;
+esac

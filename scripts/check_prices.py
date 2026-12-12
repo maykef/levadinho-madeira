@@ -30,9 +30,10 @@ import time
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STATE = os.path.join(ROOT, "reports", "data", "prices.json")
-LOG = os.path.join(ROOT, "reports", "data", "price_watch.log")
-ALERT = os.path.join(ROOT, "reports", "data", "price_alert.md")
+DATA = (os.environ.get("LEVADINHO_DATA") or os.path.join(ROOT, "data"))
+STATE = os.path.join(DATA, "reports", "prices.json")
+LOG = os.path.join(DATA, "reports", "price_watch.log")
+ALERT = os.path.join(DATA, "reports", "price_alert.md")
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) levadinho-price-watch (hello@levadinho-madeira.com)"}
 
 

@@ -1,0 +1,827 @@
+{
+ "source": "SIGA / CAM (Companhia de Autocarros da Madeira) — 'Nº113 CANIÇAL - BAÍA D'ABRA' (columns Funchal – Machico – Caniçal – Baía d'Abra and back; the bus for PR8 Vereda da Ponta de São Lourenço), file 532f0aeb-0FkyxY-sam_113.pdf (PDF created 2024-06-16); no 'em vigor' date printed; school-period dates printed for 2024 only (see notes).",
+ "notes": [
+  "The heading printed on the sheet is 'Nº113 CANIÇAL - BAÍA D'ABRA'; the table columns run Funchal | Machico | CANIÇAL | BAÍA D'ABRA | BAÍA D'ABRA | CANIÇAL | Machico | Funchal, i.e. Funchal – Machico – Caniçal – Baía d'Abra.",
+  "Layout: one table per day type. BAÍA D'ABRA spans two columns: the left one is the arrival of the Funchal → Baía d'Abra trip on the same row, the right one is the departure of the Baía d'Abra → Funchal trip. Left and right halves of a row are separate trips and are split here accordingly. '-' = not served; rows/halves with no time at all are omitted.",
+  "Many outbound trips stop at Caniçal ('-' under Baía d'Abra) and many return trips start at Caniçal ('-' under the right Baía d'Abra column). Only trips with a printed Baía d'Abra time reach/leave Baía d'Abra.",
+  "Day types as printed: 'Dias úteis - Weekdays', 'Sábados - Saturdays', 'Domingos Feriados - Sundays and holidays'.",
+  "Footnote letters after a time are kept as printed (space-separated, e.g. 'T E a' = T + E + a). Note 'T' = Transbordo / change bus: many weekday Funchal-bound trips carry 'T' at Machico (change of bus at Machico).",
+  "OBSERVAÇÕES: a - Via Aeroporto (via the airport)",
+  "OBSERVAÇÕES: A - A partir / Até Achada (from / to Achada)",
+  "OBSERVAÇÕES: B - De/Até Boqueirão (from/to Boqueirão)",
+  "OBSERVAÇÕES: b - Via Bemposta (via Bemposta)",
+  "OBSERVAÇÕES: c - Via Centro Saúde (via the health centre)",
+  "OBSERVAÇÕES: D - Só Domingos (Sundays only)",
+  "OBSERVAÇÕES: d - Expresso Directo (direct express)",
+  "OBSERVAÇÕES: E - Expresso (express)",
+  "OBSERVAÇÕES: e - Via Escondidinho (via Escondidinho)",
+  "OBSERVAÇÕES: es - de / até Escola (from / to the school)",
+  "OBSERVAÇÕES: f - Via Fazenda (via Fazenda)",
+  "OBSERVAÇÕES: F - Só Feriados (public holidays only)",
+  "OBSERVAÇÕES: FR - Via Fajã dosRolos (via Fajã dos Rolos)",
+  "OBSERVAÇÕES: FS - Via Fonte St. Serra (via Fonte St. Serra)",
+  "OBSERVAÇÕES: g - Via Gaula (via Gaula)",
+  "OBSERVAÇÕES: La - Até Larano (to Larano)",
+  "OBSERVAÇÕES: LF - via Lombo Faias (via Lombo Faias)",
+  "OBSERVAÇÕES: M - Via Maroços (via Maroços)",
+  "OBSERVAÇÕES: MS - Via M. Serra (via M. Serra)",
+  "OBSERVAÇÕES: m - Partida Maiata (departs Maiata)",
+  "OBSERVAÇÕES: P - Via Penha D'Aguia (via Penha d'Águia)",
+  "OBSERVAÇÕES: PE - Periodo Escolar (school period)",
+  "OBSERVAÇÕES: PNE - Periodo NÃO Escolar (non-school period)",
+  "OBSERVAÇÕES: Q - Só Quartas (Wednesdays only)",
+  "OBSERVAÇÕES: Qi - Só Quintas (Thursdays only)",
+  "OBSERVAÇÕES: RS - Via Ribeira Seca (via Ribeira Seca)",
+  "OBSERVAÇÕES: sc - De / Até S.Cruz (from / to Santa Cruz)",
+  "OBSERVAÇÕES: T - Transbordo/Change Bus (change bus (transbordo))",
+  "OBSERVAÇÕES: t - torre machico (Torre (Machico))",
+  "OBSERVAÇÕES: ve - Via Expresso (via expressway)",
+  "Informações: PE - Periodo Escolar/School Period 01 Janeiro a 24 Março 2024; 08 Abril a 23 Junho 2024; 12 Setembro a 20 Dezembro 2024.",
+  "Informações: PNE - Periodo Não Escolar/School Holidays 25 Março a 07 Abril 2024; 24 Junho a 11 Setembro 2024; 21 Dezembro a 31 Dezembro 2024.",
+  "Informações: No dia 25 de Dezembro não efectuamos viagens / 25th December buses don't run.",
+  "The PDF's hidden text layer (shifted font encoding) also contains fragments of other timetables (Machico columns with MS / e marks etc.) that are NOT visible on the rendered page; only the visible page was transcribed. Where it overlaps the visible table, the decoded text layer agrees with the image.",
+  "Time separators are kept as printed: mostly ':' but some cells use '.' (05.45, 12.55, 13.45, 15.10).",
+  "SUSPECT (staleness): the only dates printed are the 2024 school / non-school periods; this sheet may be the 2024 edition. Confirm it is still current before publishing.",
+  "SUSPECT: weekdays Funchal → Baía d'Abra, Machico '13:40 PE RS' row: the mark is clipped at the cell border on the page (reads 'PE R'); the text layer gives 'PE RS'.",
+  "SUSPECT: Saturday Funchal 20:00 g a row: Machico 21:00 and Caniçal 21:00 are identical (Machico–Caniçal takes 5–20 min on every other trip).",
+  "SUSPECT: Sunday Funchal 07:30 g a row: Machico 08:30 and Caniçal 08:30 are identical (same reason)."
+ ],
+ "funchal_to_baia_dabra": {
+  "stops": [
+   "Funchal",
+   "Machico",
+   "Caniçal",
+   "Baía d'Abra"
+  ],
+  "mon_fri": [
+   {
+    "route": "113",
+    "times": {
+     "Machico": "07:15",
+     "Caniçal": "07:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "07:00 E a",
+     "Machico": "07:45",
+     "Caniçal": "07:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Machico": "08:00",
+     "Caniçal": "08:20"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "07:30 g a",
+     "Machico": "08:30",
+     "Caniçal": "08:40",
+     "Baía d'Abra": "08:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "08:00 E",
+     "Machico": "08:45",
+     "Caniçal": "08:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "08:30 g a",
+     "Machico": "09:30",
+     "Caniçal": "09:40",
+     "Baía d'Abra": "09:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "09:00 g a",
+     "Machico": "10:00",
+     "Caniçal": "10:10",
+     "Baía d'Abra": "10:20"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Machico": "11:00",
+     "Caniçal": "11:10",
+     "Baía d'Abra": "11:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "11:00 E a",
+     "Machico": "12:00 T",
+     "Caniçal": "12:10",
+     "Baía d'Abra": "12:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "11:30 g",
+     "Machico": "12:30",
+     "Caniçal": "12:40",
+     "Baía d'Abra": "12:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "12:15 g b",
+     "Machico": "13:15",
+     "Caniçal": "13:35",
+     "Baía d'Abra": "13:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Machico": "13:40 PNE",
+     "Caniçal": "14:00",
+     "Baía d'Abra": "14:10"
+    },
+    "obs": "PNE = non-school period only"
+   },
+   {
+    "route": "113",
+    "times": {
+     "Machico": "13:40 PE RS",
+     "Caniçal": "14:10",
+     "Baía d'Abra": "14:20"
+    },
+    "obs": "PE = school period only; mark printed clipped as 'PE R' at the cell edge, the text layer reads 'PE RS' (RS = Via Ribeira Seca)"
+   },
+   {
+    "route": "113",
+    "times": {
+     "Machico": "14:20",
+     "Caniçal": "14:40",
+     "Baía d'Abra": "14:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "14:30 g b",
+     "Machico": "15:30",
+     "Caniçal": "15:45",
+     "Baía d'Abra": "15:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "15:00 g a",
+     "Machico": "16:00",
+     "Caniçal": "16:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "15:30 g b",
+     "Machico": "16:30",
+     "Caniçal": "16:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "16:30 E",
+     "Machico": "17:15",
+     "Caniçal": "17:35",
+     "Baía d'Abra": "17:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "17:15 g a",
+     "Machico": "18:15",
+     "Caniçal": "18:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "18:15 g a",
+     "Machico": "19:15",
+     "Caniçal": "19:30",
+     "Baía d'Abra": "19:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "19:30 g b",
+     "Machico": "20:30",
+     "Caniçal": "20:40"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "113",
+    "times": {
+     "Machico": "07:15",
+     "Caniçal": "07:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "07:30 g a",
+     "Machico": "08:30",
+     "Caniçal": "08:35",
+     "Baía d'Abra": "08:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "08:30 g a",
+     "Machico": "09:30",
+     "Caniçal": "09:35",
+     "Baía d'Abra": "09:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "09:00 g a",
+     "Machico": "10:00",
+     "Caniçal": "10:05",
+     "Baía d'Abra": "10:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "10:30 g a",
+     "Machico": "11:30",
+     "Caniçal": "11:45",
+     "Baía d'Abra": "11:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "11:30 g a",
+     "Machico": "12:30",
+     "Caniçal": "12:35",
+     "Baía d'Abra": "12:40"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "12:15 g b",
+     "Machico": "13:15",
+     "Caniçal": "13:25",
+     "Baía d'Abra": "13:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "14:30 g a",
+     "Machico": "15:30",
+     "Caniçal": "15:35",
+     "Baía d'Abra": "15:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "15:30 g a",
+     "Machico": "16:30",
+     "Caniçal": "16:35",
+     "Baía d'Abra": "16:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "17:15 g a",
+     "Machico": "18:15",
+     "Caniçal": "18:20"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "18:15 g a",
+     "Machico": "19:15",
+     "Caniçal": "19:20",
+     "Baía d'Abra": "19:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "20:00 g a",
+     "Machico": "21:00",
+     "Caniçal": "21:00"
+    },
+    "obs": "SUSPECT: Machico and Caniçal both printed 21:00"
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "07:30 g a",
+     "Machico": "08:30",
+     "Caniçal": "08:30",
+     "Baía d'Abra": "08:40"
+    },
+    "obs": "SUSPECT: Machico and Caniçal both printed 08:30"
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "09:00 g a",
+     "Machico": "10:00",
+     "Caniçal": "10:05",
+     "Baía d'Abra": "10:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "10:30 g a RS",
+     "Machico": "11:30",
+     "Caniçal": "11:50",
+     "Baía d'Abra": "12:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "11:30 g a",
+     "Machico": "12:30",
+     "Caniçal": "12:45",
+     "Baía d'Abra": "12:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "15:00 g a",
+     "Machico": "16:00 T",
+     "Caniçal": "16:05",
+     "Baía d'Abra": "16:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "16:30 g a",
+     "Machico": "17:30 T",
+     "Caniçal": "17:45",
+     "Baía d'Abra": "17:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Funchal": "19:00 g b",
+     "Machico": "20:00",
+     "Caniçal": "20:05"
+    },
+    "obs": ""
+   }
+  ]
+ },
+ "baia_dabra_to_funchal": {
+  "stops": [
+   "Baía d'Abra",
+   "Caniçal",
+   "Machico",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "05:45",
+     "Machico": "06:00 a",
+     "Funchal": "07:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "06:40",
+     "Machico": "07:05 b g",
+     "Funchal": "08:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "07:30",
+     "Machico": "07:50 E d",
+     "Funchal": "08:35"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "08:00",
+     "Machico": "08:35 T E",
+     "Funchal": "09:20"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "08:30",
+     "Machico": "09:00 T E a",
+     "Funchal": "09:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "09:20",
+     "Caniçal": "09:30",
+     "Machico": "10:00 T E a",
+     "Funchal": "10:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "10:30",
+     "Caniçal": "10:40",
+     "Machico": "11:00 a g",
+     "Funchal": "12:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "11:30",
+     "Caniçal": "11:40",
+     "Machico": "12:00 a g",
+     "Funchal": "13:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "12:00 PNE",
+     "Caniçal": "12:10",
+     "Machico": "12:30 T E",
+     "Funchal": "13:15"
+    },
+    "obs": "PNE = non-school period only"
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "12:00 PE RS",
+     "Caniçal": "12:10",
+     "Machico": "12:50 T a",
+     "Funchal": "13.45"
+    },
+    "obs": "PE = school period only; RS = Via Ribeira Seca"
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "12.55",
+     "Caniçal": "13:05",
+     "Machico": "13:30 T E a",
+     "Funchal": "14:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "13:55",
+     "Caniçal": "14:05",
+     "Machico": "14:30 T E a",
+     "Funchal": "15:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "15:00",
+     "Caniçal": "15.10",
+     "Machico": "15:30 T E a",
+     "Funchal": "16:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "16:00",
+     "Caniçal": "16:10",
+     "Machico": "16:30 T E a",
+     "Funchal": "17:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "17:00",
+     "Caniçal": "17:10",
+     "Machico": "17:30 E a",
+     "Funchal": "18:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "18:15",
+     "Caniçal": "18:25",
+     "Machico": "18:45 a g",
+     "Funchal": "19:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "19:35",
+     "Caniçal": "19:45",
+     "Machico": "20:05 a g",
+     "Funchal": "21:05"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "05.45",
+     "Machico": "06:00 a",
+     "Funchal": "07:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "06:45",
+     "Machico": "07:05 a",
+     "Funchal": "08:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "07:30",
+     "Machico": "08:00 T a",
+     "Funchal": "09:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "09:20",
+     "Caniçal": "09:25",
+     "Machico": "09:50 a",
+     "Funchal": "10:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "10:30",
+     "Caniçal": "10:35",
+     "Machico": "11:00 b g",
+     "Funchal": "12:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "11:30",
+     "Caniçal": "11:35",
+     "Machico": "12:00 a",
+     "Funchal": "13:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "13:00",
+     "Caniçal": "13:05",
+     "Machico": "13:30 a",
+     "Funchal": "14:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "14:00",
+     "Caniçal": "14:05",
+     "Machico": "14:30 a",
+     "Funchal": "15:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "16:00",
+     "Caniçal": "16:05",
+     "Machico": "16:30 T a",
+     "Funchal": "17:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "17:00",
+     "Caniçal": "17:05",
+     "Machico": "17:30 a",
+     "Funchal": "18:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "18:15",
+     "Caniçal": "18:20",
+     "Machico": "18:45 a sc",
+     "Funchal": "19:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "19:35",
+     "Caniçal": "19:40",
+     "Machico": "20:05 a",
+     "Funchal": "21:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "21:00",
+     "Machico": "21:15 b g",
+     "Funchal": "22:15"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "06:45",
+     "Machico": "07:05 a",
+     "Funchal": "08:05"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "09:20",
+     "Caniçal": "09:25",
+     "Machico": "09:50 a",
+     "Funchal": "10:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "11:55",
+     "Caniçal": "12:00",
+     "Machico": "12:15 a",
+     "Funchal": "13:15"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "14:00",
+     "Caniçal": "14:05",
+     "Machico": "14:30 a",
+     "Funchal": "15:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "15:30",
+     "Caniçal": "15:35",
+     "Machico": "16:00 a",
+     "Funchal": "17:00"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "17:00",
+     "Caniçal": "17:05",
+     "Machico": "17:30 a",
+     "Funchal": "18:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Baía d'Abra": "18:15",
+     "Caniçal": "18:20",
+     "Machico": "18:45 a",
+     "Funchal": "19:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "113",
+    "times": {
+     "Caniçal": "21:00",
+     "Machico": "21:15 b",
+     "Funchal": "22:15"
+    },
+    "obs": ""
+   }
+  ]
+ }
+}

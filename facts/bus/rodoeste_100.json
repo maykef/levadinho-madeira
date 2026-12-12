@@ -1,0 +1,93 @@
+{
+ "source": "SIGA Rodoeste — 'Horário da carreira regular de transporte colectivo de passageiros', RIBEIRA BRAVA - SERRA DE ÁGUA, Carreira n.º 100; files 87893073-QGJUob-rod_100.pdf and 431744fa-rod_100.pdf (identical content; PDF created 2024-06-19); no validity date printed; no school-period dates printed.",
+ "notes": [
+  "The two supplied copies differ only in PDF metadata bytes near the end of the file (modification stamp / ID); their text layers are identical and their 200-dpi renders are pixel-identical. Transcribed once.",
+  "Only departure times are printed: column headings 'PARTIDA RIBEIRA BRAVA' and 'PARTIDA SERRA ÁGUA' under 'Horário de Segunda a Sexta' (Mon–Fri), 'Horário de Sábado' (Saturday) and 'Horário Domingos e Feriados' (Sundays and public holidays). No intermediate stops or arrival times.",
+  "OBSERVAÇÕES: a) tem inicio/terminus no Lombo do Moleiro (starts/ends at Lombo do Moleiro).",
+  "OBSERVAÇÕES: P.E. - Só se realiza no Período Escolar (school period only).",
+  "OBSERVAÇÕES: Não se realizam viagens a 25 e 26 de Dezembro e 1 de Janeiro (no trips on 25 and 26 December and 1 January).",
+  "Times are printed in 'HHhMM' form and kept so.",
+  "SUSPECT (ambiguity): every trip carries a) 'tem inicio/terminus no Lombo do Moleiro'. The sheet does not say whether the bus runs on from Serra de Água to Lombo do Moleiro or whether the 'Partida Serra Água' 12h30 is actually the time at Lombo do Moleiro. Confirm before publishing a Serra de Água time.",
+  "Note: Mon–Fri has three Ribeira Brava departures (12h00, and 13h30 / 18h25 school period only) but only one Serra Água departure (12h30); no return is printed for the two P.E. trips."
+ ],
+ "ribeira_brava_to_serra_de_agua": {
+  "stops": [
+   "Ribeira Brava"
+  ],
+  "mon_fri": [
+   {
+    "route": "100",
+    "times": {
+     "Ribeira Brava": "12h00 a)"
+    },
+    "obs": ""
+   }
+  ],
+  "mon_fri_school_period": [
+   {
+    "route": "100",
+    "times": {
+     "Ribeira Brava": "13h30 a) P.E."
+    },
+    "obs": "P.E. = school period only"
+   },
+   {
+    "route": "100",
+    "times": {
+     "Ribeira Brava": "18h25 a) P.E."
+    },
+    "obs": "P.E. = school period only"
+   }
+  ],
+  "sat": [
+   {
+    "route": "100",
+    "times": {
+     "Ribeira Brava": "12h00 a)"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "100",
+    "times": {
+     "Ribeira Brava": "12h00 a)"
+    },
+    "obs": ""
+   }
+  ]
+ },
+ "serra_de_agua_to_ribeira_brava": {
+  "stops": [
+   "Serra de Água"
+  ],
+  "mon_fri": [
+   {
+    "route": "100",
+    "times": {
+     "Serra de Água": "12h30 a)"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "100",
+    "times": {
+     "Serra de Água": "12h30 a)"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "100",
+    "times": {
+     "Serra de Água": "12h30 a)"
+    },
+    "obs": ""
+   }
+  ]
+ }
+}

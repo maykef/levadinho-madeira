@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# The bot's webhook, with bot/.env loaded (as start.sh did). --no-access-log: it would record visitors' IPs.
+cd /app/bot || exit 1
+set -a; . ./.env; set +a
+. /usr/local/bin/lv-env
+exec uvicorn app:app --host 127.0.0.1 --port "${LV_WEBHOOK_PORT:-5020}" --no-access-log

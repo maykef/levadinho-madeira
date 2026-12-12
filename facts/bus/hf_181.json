@@ -1,0 +1,740 @@
+{
+ "source": "SIGA / Horários do Funchal, 'SERVIÇO INTERURBANO | INTERURBAN SERVICE — 181 Curral das Freiras'. File 942eb527-EA5F137E-7D09-4706-B6F9-A925A0FEECC3.pdf (2 pages). Page 1 (main timetable) dated 'DE/HF - 02.03.2026'; page 2 ('181 Transbordo de/para Terra Chã de Cima e Seara Velha de Baixo (h)') dated 'DE/HF - 04.09.2023'. No explicit 'em vigor' wording.",
+ "notes": [
+  "Page 1 prints only departure times from the two terminuses ('Partidas de: / Departures from:' Funchal and Lombo Chão). No intermediate times and no journey time printed.",
+  "a) Via Fajã Escura - Fajã dos Cardos.",
+  "b) Via Fajã dos Cardos - Eira do Serrado.",
+  "c) Via Eira do Serrado.",
+  "d) Via Fajã dos Cardos.",
+  "e) Via Fajã Escura - Fajã dos Cardos - Eira do Serrado.",
+  "f) Só em dias letivos/ Only during School Period.",
+  "g) Em dias não letivos, só via Fajã dos Cardos/ During School Holidays only through Fajã dos Cardos.",
+  "h) Transbordo de/para Terra Chã de Cima e Seara Velha de Baixo/ Transfer to/from [Terra Chã de Cima and Seara Velha de Baixo] (detailed on page 2).",
+  "* Serviço à Chamada, para Eira do Serrado/ Passing through Eira do Serrado by request: Os Srs. Passageiros com origem em Eira do Serrado deverão efetuar a marcação do serviço através do telefone 291 705 563 ou 965 059 005, até às 24h00 do dia anterior. Os Srs. Passageiros com destino à Eira do Serrado deverão informar o motorista à entrada no autocarro./ Inform the driver when boarding. [Passengers boarding at Eira do Serrado must book by phone 291 705 563 or 965 059 005 by midnight the day before; passengers going to Eira do Serrado must tell the driver when boarding.] (Only the weekday 09:00 b)* from Funchal carries '*'.)",
+  "Tarifário/ Fares: Municipal: Funchal ou/or Curral das Freiras. Intermunicipal: Funchal - Curral das Freiras.",
+  "Dia 25 de Dezembro: Não se efetuam viagens. Dias 24 e 31 de Dezembro, 3ª feira de Carnaval e 5ª feira Santa: Serviço de Sábado (exceto se Domingo ou feriado). [No service on 25 December. On 24 and 31 December, Carnival Tuesday and Maundy Thursday: Saturday timetable (unless Sunday or holiday).] Printed on both pages.",
+  "Map legend: bus icon = Início carreira/Starting point; red dot = Término/Terminus; circle = Paragem/Bus stop; (A) = Código de Paragem/Bus stop code.",
+  "route_stops are given in travel order. The left stop column runs top to bottom from Lombo Chão, T-81 (CF59) (start icon) to Teleférico-Término (4A) (terminus), so it is the Lombo Chão → Funchal route. The right column starts at Teleférico-Término (4A) (start icon, bottom) and ends at Lombo Chão, T-81 (CF59) (terminus, top). It is printed top to bottom and has been reversed here into travel order (Funchal → Lombo Chão). Note the right column has two consecutive entries both printed 'CAM Seara Velha, 1A' (CF27 and CF25), as printed.",
+  "Page 2, Transbordo h) (Dias úteis / Working days only). Footnotes: a) Transbordo junto à entrada para a Estrada da Terra Chã [transfer at the entrance to the Terra Chã road]; b) Transbordo junto à entrada para a Seara Velha de Baixo [transfer at the entrance to Seara Velha de Baixo]. 'O horário indica, nos pontos intermédios dos percursos, as horas aproximadas de passagem.' [Times at intermediate points are approximate.]",
+  "Page 2 transfer trips match the h) marks on page 1: from Funchal 10:00, 12:30, 17:00, 18:35; from Lombo Chão 07:15 and 08:45.",
+  "Page 2 is dated 04.09.2023, older than page 1 (02.03.2026). The departure times on both pages agree, but the transfer-leg times on page 2 may be older.",
+  "Day types: 'Dias úteis / Working days' = mon_fri; 'Sábados / Saturdays' = sat; 'Domingos e Feriados / Sundays and Holidays' = sun_hol.",
+  "No SUSPECT values found."
+ ],
+ "departures_from_funchal": {
+  "stops": [
+   "Funchal"
+  ],
+  "route_stops": [
+   "Teleférico-Término (4A)",
+   "Palácio S Lourenço (CF29A)",
+   "R J Dias Leite (33)",
+   "Hotel Casino Park, S (35)",
+   "Hotel Savoy, S (37)",
+   "Centro, Freitas e Neto (73)",
+   "Hospital DR Nélio M, S2A (77)",
+   "Rua Nova Levada Cavalo (733)",
+   "Rua Nova Lev Cavalo (735)",
+   "Rua Levada do Cavalo (1115)",
+   "Levada Cavalo, S (685)",
+   "APS 4 Madalenas (687)",
+   "APS Novos Frente RTP, S (1201)",
+   "Madalenas, CTT, S (689)",
+   "EDF Praças Madalenas, S (1291)",
+   "APS Basilios, S (691)",
+   "CAM STO António, BC ESCL, S (693)",
+   "Quinta do Leme, S (695)",
+   "TV Igreja STO António, S (697)",
+   "Igreja STO António, S1A (699)",
+   "Centro Cívico STO António (699A)",
+   "Romeiras, Posto Médico (701)",
+   "ESTR das Courelas, S1A (703)",
+   "ESTR das Courelas, S2A (705)",
+   "ESTR das Courelas, S3A (705A)",
+   "CZ das Courelas, S (707)",
+   "Entrada Três Paus (709)",
+   "Entrada Boliqueime (711)",
+   "Depois ENT Boliqueime (713)",
+   "Antes Vereda, S (715)",
+   "Vereda, CAM E Serrado, S (717)",
+   "Depois da Vereda, S (905)",
+   "Ponte Vasco Gil-Zona 40 (907)",
+   "Depois Vasco Gil, T-10 (909)",
+   "ENT Três Paus Viana, S (911)",
+   "Antes das Casas (913)",
+   "Casas, S (915)",
+   "Chamorra Casas (917)",
+   "Depois Casas (917A)",
+   "Casas, antes Estrela (917B)",
+   "Estrela-Zona 21 (CF1)",
+   "Furna-Ribeira da Lapa (CF3)",
+   "Ribeira da Lapa-Zona 13 (CF5)",
+   "Saída do Túnel-C Freiras (CF11)",
+   "Bar Serafim-C Freiras (CF13)",
+   "ESCL Curral das Freiras (CF15)",
+   "Bica-Curral das Freiras (CF17)",
+   "Entrada para Colmeal (CF19A)",
+   "Igreja Curral das Freiras (CF21)",
+   "CAM Seara Velha, 1A (CF25)",
+   "CAM Seara Velha, 1A (CF27)",
+   "Antes Levada do Curral (CF29)",
+   "Levada Curral das Freiras (CF31)",
+   "Depois Levada do Curral (CF33)",
+   "Bar Ressaca Velha (CF35)",
+   "Antes da Capela (CF35A)",
+   "Capela-Curral das Freiras (CF37)",
+   "Escola Seara Velha (CF37A)",
+   "Terra Chã-Ponte (CF39)",
+   "Depois Ponte da Terra Chã (CF41)",
+   "CAM Seara Velha, 2A (CF43)",
+   "CAM Seara Velha, 3A (CF45)",
+   "CAM Seara Velha, 4A (CF47)",
+   "Antes ESCL Seara Velha (CF49)",
+   "ESCL da Seara Velha (CF51)",
+   "Depois ESCL Seara Velha (CF53)",
+   "CAM Lombo Chão, 1A (CF55)",
+   "CAM Lombo Chão, 2A (CF57)",
+   "Lombo Chão, T-81 (CF59)"
+  ],
+  "mon_fri": [
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "06:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "07:35 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "08:25"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "09:00 b)*"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "10:00 b) h)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "11:00 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "12:30 h)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "13:15 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "15:00 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "16:30 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "17:00 d) h)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "17:30 a) g)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "18:10 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "18:35 a) h)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "19:30 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "20:30 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "21:45 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "23:45 d)"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "07:40 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "08:45 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "10:00 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "11:30 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "13:15 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "16:30 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "19:30 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "23:45 d)"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "06:40 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "09:05 e)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "11:40 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "13:15 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "16:30 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "19:30 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "23:45 d)"
+    },
+    "obs": ""
+   }
+  ]
+ },
+ "departures_from_lombo_chao": {
+  "stops": [
+   "Lombo Chão"
+  ],
+  "route_stops": [
+   "Lombo Chão, T-81 (CF59)",
+   "CAM Lombo Chão, 1A (CF50)",
+   "CAM Lombo Chão, 2A (CF52)",
+   "Antes ESCL Seara Velha (CF54)",
+   "ESCL da Seara Velha (CF56)",
+   "Depois ESCL Seara Velha (CF2)",
+   "CAM Seara Velha, 1A (CF4)",
+   "CAM Seara Velha, 2A (CF6)",
+   "CAM Seara Velha, 3A (CF8)",
+   "CAM Seara Velha, 4A (CF10)",
+   "Terra Chã-Ponte (CF12)",
+   "Escola Seara Velha (CF12A)",
+   "Capela-Curral das Freiras (CF14)",
+   "Depois da Capela (CF14A)",
+   "Bar Ressaca Velha (CF16)",
+   "Antes Levada do Curral (CF18)",
+   "Levada Curral das Freiras (CF20)",
+   "Depois Levada do Curral (CF22)",
+   "CAM Seara Velha, 5A (CF24)",
+   "CAM Seara Velha, 6A (CF26)",
+   "R ENG Ornelas Camacho, 1A (CF30)",
+   "R ENG Ornelas Camacho, 2A (CF30A)",
+   "R ENG Ornelas Camacho, 3A (CF30B)",
+   "Bar Serafim-C Freiras (CF36)",
+   "Entrada Túnel C Freiras (CF38)",
+   "Ribeira da Lapa-Zona 21 (CF44)",
+   "Furna-Ribeira da Lapa (CF46)",
+   "Estrela-Zona 40 (CF48)",
+   "Depois da Estrela (874B)",
+   "Antes Casas (874A)",
+   "Chamorra Casas (918)",
+   "Casas, D (874)",
+   "Depois das Casas (876)",
+   "ENT Três Paus Viana, D (878)",
+   "Ponte Vasco Gil-Zona 23 (882)",
+   "Antes da Vereda, D (884)",
+   "Vereda, CAM E Serrado, D (656)",
+   "Depois Vereda, D (658)",
+   "Antes do Boliqueime (660)",
+   "Courelas, Boliqueime (662)",
+   "Saída CAM Três Paus (662A)",
+   "Antes CZ das Courelas (664)",
+   "CZ das Courelas, D (666)",
+   "ESTR das Courelas, D1A (666A)",
+   "ESTR das Courelas, D2A (668)",
+   "Antes Posto Médico (670)",
+   "Depois Posto Médico (672)",
+   "Igreja STO António, D (674)",
+   "TV Igreja STO António, D (676)",
+   "Quinta do Leme, D (678)",
+   "CAM STO António, BC ESCL (680)",
+   "APS Basilios, D (682)",
+   "Madalenas, CTT, D (682A)",
+   "Madalenas, Depois CTT, D (684)",
+   "RTP (686)",
+   "Levada Cavalo, D (688)",
+   "LEV Cavalo, Ferreiras, D (690)",
+   "BC Joaquim Carlos, D (692)",
+   "TV Levada São João, D (694)",
+   "Viaduto São João, D (650)",
+   "Edifício 2000 (652)",
+   "Marina (700)",
+   "Praça Povo (2)",
+   "Teleférico-Término (4A)"
+  ],
+  "mon_fri": [
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "06:10"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "06:30 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "07:00 f)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "07:15 h)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "07:25 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "07:55"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "08:45 a) h)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "09:30"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "10:15 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "11:15 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "12:25 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "13:40 c)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "14:30 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "16:15 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "17:55 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "19:45"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "20:50"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "22:45"
+    },
+    "obs": ""
+   }
+  ],
+  "sat": [
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "06:30 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "07:30 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "08:45 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "10:00 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "12:00 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "13:15 e)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "14:30 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "17:45 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "20:45"
+    },
+    "obs": ""
+   }
+  ],
+  "sun_hol": [
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "06:30 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "07:45 a)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "10:30 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "13:00 b)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "14:30 e)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "17:35 d)"
+    },
+    "obs": ""
+   },
+   {
+    "route": "181",
+    "times": {
+     "Lombo Chão": "20:35"
+    },
+    "obs": ""
+   }
+  ]
+ },
+ "transfer_h_from_funchal": {
+  "note": "Page 2 upper table, 'Dias úteis / Working days'. Columns: Partidas/From: Funchal | ESTR Lombo Chão a) | Terra Chã Cima | Seara Velha Baixo | Lombo Chão | Seara Velha Baixo | Terra Chã Cima.",
+  "stops": [
+   "Funchal",
+   "ESTR Lombo Chão a)",
+   "Terra Chã Cima",
+   "Seara Velha Baixo",
+   "Lombo Chão",
+   "Seara Velha Baixo (2nd column)",
+   "Terra Chã Cima (2nd column)"
+  ],
+  "mon_fri": [
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "10:00",
+     "ESTR Lombo Chão a)": "11:20",
+     "Terra Chã Cima": "11:35",
+     "Seara Velha Baixo": "11:50"
+    },
+    "obs": "h)"
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "12:30",
+     "ESTR Lombo Chão a)": "13:30",
+     "Terra Chã Cima": "13:45",
+     "Seara Velha Baixo": "14:00"
+    },
+    "obs": "h)"
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "17:00",
+     "Lombo Chão": "18:20",
+     "Seara Velha Baixo (2nd column)": "18:30",
+     "Terra Chã Cima (2nd column)": "18:50"
+    },
+    "obs": "h)"
+   },
+   {
+    "route": "181",
+    "times": {
+     "Funchal": "18:35",
+     "ESTR Lombo Chão a)": "19:40",
+     "Terra Chã Cima": "19:55",
+     "Seara Velha Baixo": "20:10"
+    },
+    "obs": "h)"
+   }
+  ]
+ },
+ "transfer_h_to_lombo_chao_departures": {
+  "note": "Page 2 lower table, 'Dias úteis / Working days'. Columns: Seara Velha Baixo | Terra Chã Cima | ESTR Lombo Chão a) | Terra Chã Cima | Seara Velha Baixo | ESTR Lombo Chão b) | Partidas/From: LMB Chão. Feeder legs that connect into the Lombo Chão departures to Funchal.",
+  "stops": [
+   "Seara Velha Baixo",
+   "Terra Chã Cima",
+   "ESTR Lombo Chão a)",
+   "Terra Chã Cima (2nd column)",
+   "Seara Velha Baixo (2nd column)",
+   "ESTR Lombo Chão b)",
+   "LMB Chão"
+  ],
+  "mon_fri": [
+   {
+    "route": "181",
+    "times": {
+     "Seara Velha Baixo": "06:45",
+     "Terra Chã Cima": "07:02",
+     "ESTR Lombo Chão a)": "07:10",
+     "LMB Chão": "07:15"
+    },
+    "obs": "h)"
+   },
+   {
+    "route": "181",
+    "times": {
+     "Terra Chã Cima (2nd column)": "08:25",
+     "Seara Velha Baixo (2nd column)": "08:40",
+     "ESTR Lombo Chão b)": "08:45",
+     "LMB Chão": "08:45"
+    },
+    "obs": "h)"
+   }
+  ]
+ }
+}

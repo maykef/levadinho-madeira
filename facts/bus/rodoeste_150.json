@@ -1,0 +1,121 @@
+{
+ "source": "SIGA Rodoeste — 'Horário da carreira regular de transporte colectivo de passageiros', Carreira n.º 150, SÃO VICENTE - PORTO MONIZ (tables 'SÃO VICENTE - SANTA' and 'SANTA - SÃO VICENTE'); file 78d48fde-rod_150.pdf (PDF created 2024-06-19); no validity date printed.",
+ "notes": [
+  "OBSERVAÇÕES: Não se realizam viagens a 25 e 26 de Dezembro e 1 de Janeiro. / No service on December 25th and 26th and January 1st.",
+  "Column headings as printed (PT / EN): 'Todos os Dias' / 'Everyday'; '2ª a Sábado' / 'Monday to Saturday'; 'Sábados' / 'Saturdays'; '2ª a 6ª Feira' / 'Monday to Friday'; 'Sábados e Domingos' / 'Weekends and Holidays'.",
+  "SUSPECT: the Santa → São Vicente 07.00 column is headed 'Sábados e Domingos' in Portuguese (Saturdays and Sundays) but 'Weekends and Holidays' in English; whether it runs on weekday public holidays is ambiguous.",
+  "São Vicente → Santa, 2ª a Sábado 16.10 trip: 'De 2ª a 6ª Feira termina nas Achadas da Cruz' (Mon–Fri it ends at Achadas da Cruz) is printed in the Achadas Cruz cell; no Achadas Cruz time is printed.",
+  "'----' / '---' = no stop at that place."
+ ],
+ "sao_vicente_to_santa": {
+  "stops": [
+   "São Vicente",
+   "Seixal",
+   "Ribeira Janela",
+   "Eira Achada",
+   "Porto Moniz",
+   "Lamaceiros",
+   "Santa",
+   "Achadas Cruz"
+  ],
+  "daily": [
+   {
+    "route": "150",
+    "times": {
+     "São Vicente": "10.15",
+     "Seixal": "10.25",
+     "Ribeira Janela": "10.35",
+     "Porto Moniz": "10.45",
+     "Lamaceiros": "10.50",
+     "Santa": "10.55"
+    },
+    "obs": ""
+   }
+  ],
+  "mon_sat": [
+   {
+    "route": "150",
+    "times": {
+     "São Vicente": "16.10",
+     "Seixal": "16.20",
+     "Ribeira Janela": "16.30",
+     "Eira Achada": "16.40",
+     "Porto Moniz": "16.55",
+     "Lamaceiros": "17.00",
+     "Santa": "17.05"
+    },
+    "obs": "De 2ª a 6ª Feira termina nas Achadas da Cruz (Mon–Fri ends at Achadas da Cruz; no time printed there)."
+   }
+  ],
+  "sat": [
+   {
+    "route": "150",
+    "times": {
+     "São Vicente": "20.00",
+     "Seixal": "20.10",
+     "Ribeira Janela": "20.20",
+     "Porto Moniz": "20.35",
+     "Lamaceiros": "20.40",
+     "Santa": "20.45"
+    },
+    "obs": ""
+   }
+  ]
+ },
+ "santa_to_sao_vicente": {
+  "stops": [
+   "Achadas Cruz",
+   "Santa",
+   "Lamaceiros",
+   "Porto Moniz",
+   "Ribeira Janela",
+   "Eira Achada",
+   "Seixal",
+   "São Vicente"
+  ],
+  "mon_fri": [
+   {
+    "route": "150",
+    "times": {
+     "Achadas Cruz": "06.20",
+     "Santa": "06.30",
+     "Lamaceiros": "06.35",
+     "Porto Moniz": "06.40",
+     "Ribeira Janela": "06.45",
+     "Eira Achada": "06.50",
+     "Seixal": "07.05",
+     "São Vicente": "07.20"
+    },
+    "obs": ""
+   }
+  ],
+  "sat_sun_hol": [
+   {
+    "route": "150",
+    "times": {
+     "Santa": "07.00",
+     "Lamaceiros": "07.05",
+     "Porto Moniz": "07.10",
+     "Ribeira Janela": "07.15",
+     "Seixal": "07.25",
+     "São Vicente": "07.40"
+    },
+    "obs": "Headed 'Sábados e Domingos' (PT) / 'Weekends and Holidays' (EN); see SUSPECT note."
+   }
+  ],
+  "mon_sat": [
+   {
+    "route": "150",
+    "times": {
+     "Santa": "14.00",
+     "Lamaceiros": "14.05",
+     "Porto Moniz": "14.10",
+     "Ribeira Janela": "14.15",
+     "Seixal": "14.25",
+     "São Vicente": "14.45"
+    },
+    "obs": ""
+   }
+  ]
+ }
+}

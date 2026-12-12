@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Watchdog (job `watchdog`, every 5 min): webhook /health, the public Funnel URL, and the model when it runs.
+# One line per run in data/logs/watchdog.log. After 3 failing runs in a row: a FULL restart (model + webhook,
+# GPU shown), at most once an hour; if something else holds the GPU after the stop, the webhook only.
+# supervisord already restarts a process that dies; this catches the ones that hang or the route that breaks.
+set -uo pipefail
+cd /app
+LOG=data/logs/watchdog.log; STATE=data/logs/watchdog.state
+set -a; . bot/.env; set +a
+URL=${PUBLIC_URL:-https://microscopy-rig-system.tail53cc58.ts.net/levadinho}
+SV=(supervisorctl -c /etc/supervisor/supervisord.conf)
+now() { date '+%F %T'; }
+code() { curl -s -o /dev/null -m 10 -w '%{http_code}' "$@"; }
+webhook=$(code "http://127.0.0.1:${LV_WEBHOOK_PORT:-5020}/health")
+funnel=$(code "$URL/health")
+if "${SV[@]}" status llm | grep -q RUNNING; then model=$(code "http://127.0.0.1:${LV_LLM_PORT:-8001}/v1/models"); else model=off; fi
+fails=0; last=0; [ -f "$STATE" ] && read -r fails last < "$STATE"
+bad=()
+[ "$webhook" = 200 ] || bad+=("webhook=$webhook")
+[ "$funnel" = 200 ] || bad+=("funnel=$funnel")
+[ "$model" = 200 ] || [ "$model" = off ] || bad+=("model=$model")
+if [ ${#bad[@]} -eq 0 ]; then
+  echo "$(now) ok   webhook=200 funnel=200 model=$model" >> "$LOG"; echo "0 $last" > "$STATE"; echo "ok"; exit 0
+fi
+fails=$((fails + 1)); echo "$(now) FAIL ($fails in a row) ${bad[*]}" >> "$LOG"; echo "$fails $last" > "$STATE"
+echo "FAIL ($fails in a row) ${bad[*]}"
+[ "$fails" -ge 3 ] || exit 0
+[ $(( $(date +%s) - last )) -ge 3600 ] || { echo "$(now)      restart skipped: one in the last hour" >> "$LOG"; exit 1; }
+{
+  echo "$(now) FULL RESTART after $fails failing checks (${bad[*]})"
+  was_on=$([ "$model" = off ] && echo no || echo yes)
+  "${SV[@]}" stop llm webhook; sleep 5
+  echo "  GPU after stop: $(nvidia-smi --query-gpu=memory.used,memory.total --format=csv,noheader)"
+  "${SV[@]}" start webhook
+  [ "$was_on" = yes ] && levadinho bot up 2>&1 | sed 's/^/  /'
+} >> "$LOG"
+echo "0 $(date +%s)" > "$STATE"
+exit 1

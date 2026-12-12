@@ -24,7 +24,7 @@ import kbtools  # noqa: E402
 
 TZ = zoneinfo.ZoneInfo("Atlantic/Madeira")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CRUISE_CALLS = os.path.join(ROOT, "seo_research/funchal/mobility/data/cruise_calls.json")
+CRUISE_CALLS = os.path.join((os.environ.get("LEVADINHO_DATA") or os.path.join(ROOT, "data")), "cruise", "cruise_calls.json")
 SITE = "https://levadinho-madeira.com"
 LP = {"en": "", "pt": "/pt", "fr": "/fr", "de": "/de", "pl": "/pl"}
 

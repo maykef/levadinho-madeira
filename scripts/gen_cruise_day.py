@@ -22,7 +22,7 @@ import sys
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "seo_research", "funchal", "mobility", "data")
+DATA = os.path.join((os.environ.get("LEVADINHO_DATA") or os.path.join(ROOT, "data")), "cruise")
 LOCAL = os.path.join(DATA, "cruise_day.json")
 REPO, PATH = "maykef/levadinho-madeira", "cruise.json"
 MIN_CAPACITY = 1500
@@ -31,8 +31,8 @@ TZ = ZoneInfo("Atlantic/Madeira")
 
 
 def capacities():
-    cap = {s["ship"].upper(): s.get("capacity") for s in json.load(open(os.path.join(DATA, "ship_capacity.json")))["ships"]}
-    manual = json.load(open(os.path.join(DATA, "ship_capacity_manual.json")))
+    cap = {s["ship"].upper(): s.get("capacity") for s in json.load(open(os.path.join(ROOT, "cruise", "ship_capacity.json")))["ships"]}
+    manual = json.load(open(os.path.join(ROOT, "cruise", "ship_capacity_manual.json")))
     cap.update({k.upper(): v.get("capacity") for k, v in manual.items() if isinstance(v, dict)})
     return cap
 

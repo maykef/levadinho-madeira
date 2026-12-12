@@ -1,0 +1,97 @@
+{
+ "source": "SIGA Rodoeste — 'Horário da carreira regular de transporte colectivo de passageiros', FUNCHAL - RAPOSEIRA / FUNCHAL - FAJÃ OVELHA, Carreira n.º 107; downloaded from siga.madeira.gov.pt/horarios on 2026-12-02 (rod_107.pdf, PDF created 2024-06-19); no validity date printed.",
+ "notes": [
+  "New numbering (SIGA page): 372 Funchal - Paul do Mar e Fajã da Ovelha via Madalena Mar, 373 Fajã da Ovelha - Funchal via Canhas, 379 Fajã da Ovelha e Paul do Mar - Funchal via Madalena.",
+  "OBSERVAÇÕES: a) até à Ribeira Brava pela Carreira nº 139 e entre a Rª Brava e a Arco da Calheta pela Carreira nº 142. (To Ribeira Brava as line 139, Ribeira Brava to Arco da Calheta as line 142.)",
+  "OBSERVAÇÕES: Não se realizam viagens a 25 de Dezembro (no trips on 25 December).",
+  "'Rª Brava' is printed twice in a row with no label; keyed '(1)' and '(2)' in printed order. 'VIA RÁPIDA' = expressway, no times for the stops it spans.",
+  "Outbound 'VIA RÁPIDA 18h35' and return 'VIA RÁPIDA 08h50' are printed against the expressway row, not a stop: left out.",
+  "'Estrela Calheta' printed twice outbound (19h45, 20h00), keyed (1)/(2)."
+ ],
+ "funchal_to_faja_da_ovelha": {
+  "stops": [
+   "Funchal",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Tabúa",
+   "Lugar Baixo",
+   "Ponta Sol",
+   "Canhas",
+   "Moledos",
+   "Arco Calheta",
+   "Atouguia",
+   "Estrela Calheta (1)",
+   "Estrela Calheta (2)",
+   "Estreito Calheta",
+   "Jardim Mar",
+   "Paul Mar",
+   "Fajã Ovelha"
+  ],
+  "mon_fri": [
+   {
+    "route": "107",
+    "times": {
+     "Funchal": "18h20 a)",
+     "Rª Brava (1)": "18h55",
+     "Rª Brava (2)": "19h00",
+     "Tabúa": "19h05",
+     "Lugar Baixo": "19h05",
+     "Ponta Sol": "19h10",
+     "Canhas": "19h20",
+     "Moledos": "19h30",
+     "Arco Calheta": "19h35",
+     "Atouguia": "19h40",
+     "Estrela Calheta (1)": "19h45",
+     "Estrela Calheta (2)": "20h00",
+     "Estreito Calheta": "20h05",
+     "Jardim Mar": "20h10",
+     "Paul Mar": "20h15",
+     "Fajã Ovelha": "20h30"
+    },
+    "obs": "Column '2ª a 6ª Feira a)': line 139 to Rª Brava, line 142 to Arco da Calheta, then line 107."
+   }
+  ]
+ },
+ "faja_da_ovelha_to_funchal": {
+  "stops": [
+   "Fajã Ovelha",
+   "Raposeira",
+   "Prazeres",
+   "Estreito Calheta",
+   "Estrela Calheta",
+   "Atouguia",
+   "Arco Calheta",
+   "Moledos",
+   "Canhas",
+   "Ponta Sol",
+   "Lugar Baixo",
+   "Tabúa",
+   "Rª Brava (1)",
+   "Rª Brava (2)",
+   "Funchal"
+  ],
+  "mon_fri": [
+   {
+    "route": "107",
+    "times": {
+     "Fajã Ovelha": "06h50",
+     "Raposeira": "07h00",
+     "Prazeres": "07h05",
+     "Estreito Calheta": "07h15",
+     "Estrela Calheta": "07h30",
+     "Atouguia": "07h35",
+     "Arco Calheta": "07h40",
+     "Moledos": "07h45",
+     "Canhas": "07h55",
+     "Ponta Sol": "08h15",
+     "Lugar Baixo": "08h20",
+     "Tabúa": "08h25",
+     "Rª Brava (1)": "08h35",
+     "Rª Brava (2)": "08h35",
+     "Funchal": "09h10"
+    },
+    "obs": "Rª Brava → Funchal VIA RÁPIDA."
+   }
+  ]
+ }
+}

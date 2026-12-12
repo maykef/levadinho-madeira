@@ -1,0 +1,34 @@
+# Levadinho back end: ONE container (model + database + webhook + scheduler). The website is GitHub Pages.
+#   docker compose up -d --build      (install.sh does this the first time)
+#   docker exec levadinho levadinho status
+# Settings come from ./.env (git-ignored; .env.example lists them). Host networking: everything listens on 127.0.0.1;
+# Tailscale Funnel on the host publishes the webhook (/levadinho -> 127.0.0.1:5020).
+services:
+  levadinho:
+    build:
+      context: .
+      args:
+        UID: ${LV_UID:-1000}
+        GID: ${LV_GID:-1000}
+    image: levadinho:1
+    container_name: ${LV_CONTAINER:-levadinho}
+    network_mode: host
+    ipc: host
+    restart: unless-stopped
+    gpus: all
+    environment:
+      LV_MODEL_AUTOSTART: ${LV_MODEL_AUTOSTART:-false}
+      LV_SCHEDULER_AUTOSTART: ${LV_SCHEDULER_AUTOSTART:-true}
+      LV_WEBHOOK_PORT: ${LV_WEBHOOK_PORT:-5020}
+      LV_LLM_PORT: ${LV_LLM_PORT:-8001}
+      LV_GIT_NAME: ${LV_GIT_NAME:-}
+      LV_GIT_EMAIL: ${LV_GIT_EMAIL:-}
+      PUBLIC_URL: ${PUBLIC_URL:-}
+    volumes:
+      - .:/app
+      - ${LV_HF_CACHE:-/mnt/nvme8tb/huggingface_cache}:/home/app/.cache/huggingface
+      - ${LV_SECRETS:-${HOME}/.config/levadinho}:/home/app/.config/levadinho:ro
+      - ${LV_BACKUP_DIR:-/mnt/tank/levadinho_restore}:/backup
+      - ${LV_PG_VOLUME:-levadinho-pg}:/var/lib/postgresql
+volumes:
+  levadinho-pg:

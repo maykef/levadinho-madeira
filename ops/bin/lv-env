@@ -1,0 +1,4 @@
+# Sourced by the app's programs: the GitHub token for gh / git (storm_watch, update_watch, season_switch, cruise_day).
+f=/home/app/.config/levadinho/gh-token
+[ -r "$f" ] && export GH_TOKEN="$(cat "$f")"
+export LV_SUPERVISOR=1

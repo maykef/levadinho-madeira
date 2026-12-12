@@ -35,7 +35,7 @@ P = {  # page families: path for each language
                 **{l: f"{l}/pr1-sunrise-transport/index.html" for l in ("pt", "fr", "de", "pl")}},
 }
 GEN_PEDRA, GEN_PARK = "scripts/gen_pedrarija_page.py", "scripts/gen_parking_page.py"
-FACTS_BOT, FACTS_LOCAL = "bot/pr1_facts.md", "seo_research/facts/pr1_transport.md"
+FACTS_BOT, FACTS_LOCAL = "bot/pr1_facts.md", "facts/pr1_transport.md"
 
 # date -> [(file, old, new)]; every old string must be found (else the run fails loud, nothing is committed)
 # The 25 Oct 2026 winter entries were retired on 30 Nov 2026: Horários do Funchal replaced the service from 1 Dec 2026

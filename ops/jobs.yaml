@@ -1,0 +1,159 @@
+# Levadinho's scheduled jobs (ops/run.py; `levadinho status` shows them). Times are Madeira time (the container's TZ).
+# Quiet hours (owner, 2026-11-16): no job starts 22:00-09:00 unless quiet_ok; a catch_up job whose time fell in them
+# runs at 09:00. cwd is relative to the repo root. A job may print "ROWS <n>" (min_rows makes too few a failure).
+# alert: <label> = a failed or missing run texts the owner on WhatsApp (bot/reopen_notify.tell_ops).
+jobs:
+  # ---- storm & closures: IFCN + IPMA only (owner, 12 Dec 2026: no socials)
+  - name: storm_watch
+    note: IFCN AVISOS + IPMA warnings vs the live status.json; starts update.yml (gh) when they differ or an alert is active.
+    schedule: "*/10 * * * *"
+    cmd: python scripts/storm_watch.py
+    cwd: .
+    timeout_s: 540
+    enabled: true
+  - name: update_watch
+    note: The last update.yml run failed -> red (and the owner is told).
+    schedule: "5,35 * * * *"
+    cmd: python scripts/update_watch.py
+    cwd: .
+    timeout_s: 120
+    retries: 1
+    enabled: true
+  - name: official_notices
+    note: Archive of every IFCN notice and IPMA warning (data/notices/); new ones -> data/reports/official_alert.md.
+    schedule: "0 7 * * *"
+    cmd: python scripts/official_notices.py
+    cwd: .
+    timeout_s: 300
+    retries: 2
+    catch_up: true
+    enabled: true
+
+  # ---- the bot's knowledge, weather and the PR1 webcam
+  - name: kb_daily
+    note: Knowledge store (schema kb) - status from the live site, history, 21 IPMA stations, forecast, bus, facts.
+    schedule: "20 * * * *"
+    cmd: python backend/load.py daily
+    cwd: .
+    timeout_s: 600
+    retries: 1
+    catch_up: true
+    enabled: true
+  - name: summit_forecast
+    note: Open-Meteo summit cloud forecast (5 models) the bot quotes - dated file at 20:07.
+    schedule: "7 20 * * *"
+    cmd: python weather/forecast.py
+    cwd: .
+    timeout_s: 2700
+    retries: 2
+    enabled: true
+  - name: summit_forecast_fallback
+    note: Retry at 21:37 when the 20:07 file is missing (Open-Meteo 503s).
+    schedule: "37 21 * * *"
+    cmd: python weather/forecast.py --if-missing
+    cwd: .
+    timeout_s: 2700
+    enabled: true
+  - name: summit_forecast_latest
+    note: Latest summit forecast at 09:07 and 12:07 -> data/forecasts/latest.json.
+    schedule: "7 9,12 * * *"
+    cmd: python weather/forecast.py --latest
+    cwd: .
+    timeout_s: 1800
+    retries: 1
+    enabled: true
+  - name: areeiro_cam
+    note: Pico do Areeiro (PR1) NetMadeira frames, the bot's webcam picture; backfills 24 h, keeps 14 days.
+    schedule: "13,43 * * * *"
+    cmd: python webcam/grab.py
+    cwd: .
+    timeout_s: 300
+    enabled: true
+
+  # ---- pages and facts that change by date
+  - name: price_watch
+    note: Every ticket/tariff the site states vs the operator's page -> data/reports/price_alert.md on a change.
+    schedule: "25 8 * * *"
+    cmd: python scripts/check_prices.py
+    cwd: .
+    timeout_s: 300
+    retries: 1
+    catch_up: true
+    enabled: true
+  - name: season_switch
+    note: Areeiro bus / summit shuttle summer-winter timetable on the switch dates (commits and pushes the pages).
+    schedule: "1 0 * * *"
+    cmd: python scripts/season_switch.py
+    cwd: .
+    timeout_s: 900
+    retries: 1
+    catch_up: true
+    enabled: true
+  - name: cruise_calls
+    note: APRAM cruise calls (port schedule) -> data/cruise/cruise_calls.json, for the bot's ship answer and cruise_day.
+    schedule: "40 6 * * *"
+    cmd: python cruise/grab.py ships
+    cwd: .
+    timeout_s: 600
+    retries: 2
+    catch_up: true
+    enabled: true
+  - name: cruise_day
+    note: Large cruise ships per day + estimated people (no names) -> /cruise.json on GitHub (contents API).
+    schedule: "50 6 * * *"
+    cmd: python scripts/gen_cruise_day.py
+    cwd: .
+    timeout_s: 120
+    retries: 2
+    catch_up: true
+    enabled: true
+
+  # ---- bot upkeep
+  - name: geoip_refresh
+    note: DB-IP country database for the web chat's visitor country (monthly).
+    schedule: "30 4 3 * *"
+    cmd: >-
+      mkdir -p bot/geoip && f=bot/geoip/dbip-country-lite.mmdb &&
+      curl -sfL "https://download.db-ip.com/free/dbip-country-lite-$(date +%Y-%m).mmdb.gz" -o $f.gz.new &&
+      gunzip -c $f.gz.new > $f.new && mv $f.new $f && rm -f $f.gz.new
+    cwd: .
+    timeout_s: 300
+    retries: 1
+    catch_up: true
+    enabled: true
+  - name: bot_morning_test
+    note: The live model through the regression set + the question set (backend/tests/questions).
+    schedule: "5 9 * * *"
+    cmd: python backend/tests/morning.py
+    cwd: .
+    timeout_s: 3600
+    min_rows: 50
+    enabled: true
+  - name: watchdog
+    note: Webhook, public Funnel URL and model; full restart after 3 failing runs (max once an hour).
+    schedule: "*/5 * * * *"
+    cmd: lv-watchdog
+    cwd: .
+    timeout_s: 900
+    quiet_ok: true
+    enabled: true
+  - name: backup
+    note: Database dump + restore bundle -> /mnt/tank/levadinho_restore (latest/ + 30 daily dumps).
+    schedule: "30 13 * * *"
+    cmd: lv-backup
+    cwd: .
+    timeout_s: 1800
+    retries: 1
+    catch_up: true
+    enabled: true
+
+  # ---- stats (for "give me the stats"; stats/stats.py reads these)
+  - name: twilio_pull
+    note: WhatsApp traffic as Twilio saw it (no message text) -> data/stats/twilio/.
+    schedule: "25 * * * *"
+    cmd: python stats/twilio_pull.py
+    cwd: .
+    timeout_s: 300
+    retries: 1
+    catch_up: true
+    enabled: true
