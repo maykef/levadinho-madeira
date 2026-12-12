@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-11T15:58+00:00",
+ "stamp": "2026-12-12T15:14+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-11",
-   "type": "weekday",
-   "holiday": null,
-   "bus": "weekday",
-   "sunrise": "07:59",
-   "sunset": "18:02",
-   "weather": {
-    "tmin": 17,
-    "tmax": 21,
-    "rain": 35,
-    "wtype": 3,
-    "uv": 2.0
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-12",
    "type": "saturday",
@@ -27,10 +11,10 @@
    "sunset": "18:02",
    "weather": {
     "tmin": 16,
-    "tmax": 20,
-    "rain": 61,
-    "wtype": 10,
-    "uv": 2.0
+    "tmax": 21,
+    "rain": 40,
+    "wtype": 7,
+    "uv": 2.3
    },
    "fair": null
   },
@@ -45,8 +29,8 @@
     "tmin": 14,
     "tmax": 21,
     "rain": 2,
-    "wtype": 3,
-    "uv": 2.1
+    "wtype": 2,
+    "uv": 2.0
    },
    "fair": null
   },
@@ -60,9 +44,9 @@
    "weather": {
     "tmin": 16,
     "tmax": 20,
-    "rain": 27,
+    "rain": 55,
     "wtype": 3,
-    "uv": 2.6
+    "uv": 1.3
    },
    "fair": null
   },
@@ -74,11 +58,11 @@
    "sunrise": "08:02",
    "sunset": "18:03",
    "weather": {
-    "tmin": 16,
+    "tmin": 17,
     "tmax": 22,
-    "rain": 43,
-    "wtype": 2,
-    "uv": 2.9
+    "rain": 80,
+    "wtype": 7,
+    "uv": 2.3
    },
    "fair": null
   },
@@ -89,7 +73,13 @@
    "bus": "weekday",
    "sunrise": "08:02",
    "sunset": "18:03",
-   "weather": null,
+   "weather": {
+    "tmin": 17,
+    "tmax": 23,
+    "rain": 78,
+    "wtype": 7,
+    "uv": 2.8
+   },
    "fair": null
   },
   {
@@ -179,6 +169,16 @@
    "sunset": "18:06",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-25",
+   "type": "holiday",
+   "holiday": "Natal",
+   "bus": "sunday",
+   "sunrise": "08:07",
+   "sunset": "18:07",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
@@ -265,11 +265,11 @@
   }
  ],
  "sea": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "sst": 21,
   "wave": [
    0.7,
-   1.1
+   0.8
   ],
   "warnings": []
  },
