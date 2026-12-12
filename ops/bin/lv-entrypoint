@@ -66,9 +66,10 @@ S
       2>&1 | grep -v "spatial_ref_sys" | tail -20 || true
   fi
 fi
+# the schemas are idempotent; applied as the superuser (roles, extensions), access granted to the bot's role below
 for f in /app/bot/db/schema.sql /app/backend/schema.sql /app/ops/schema.sql; do
-  su postgres -s /bin/bash -c "psql -X -q -p $DBPORT -h /run/postgresql -d $DBNAME -c 'SET ROLE \"$DBUSER\"' -f $f" >/dev/null 2>/app/data/logs/schema.err \
-    || su postgres -s /bin/bash -c "psql -X -q -v ON_ERROR_STOP=1 -p $DBPORT -h /run/postgresql -d $DBNAME -f $f" >/dev/null
+  su postgres -s /bin/bash -c "psql -X -q -v ON_ERROR_STOP=1 -p $DBPORT -h /run/postgresql -d $DBNAME -f $f" >/dev/null 2>>/app/data/logs/schema.log \
+    || { echo "schema $f failed: see data/logs/schema.log"; tail -5 /app/data/logs/schema.log; exit 1; }
 done
 P "-d $DBNAME" <<S
 GRANT ALL ON SCHEMA public TO "$DBUSER";
@@ -79,6 +80,14 @@ DO \$\$ DECLARE s text; BEGIN
     EXECUTE format('GRANT USAGE, CREATE ON SCHEMA %I TO %I', s, '$DBUSER');
   END LOOP; END \$\$;
 S
+# the read-only role the bot's tools use (backend/kbtools.py): its password comes from secrets/kb-reader-url
+KBURL=/home/app/.config/levadinho/kb-reader-url
+if [ -r "$KBURL" ]; then
+  KBPASS=$(python3 -c "import sys,urllib.parse as u; print(u.unquote(u.urlparse(open(sys.argv[1]).read().strip()).password or ''))" "$KBURL")
+  [ -n "$KBPASS" ] && P "-d $DBNAME" <<S
+ALTER ROLE kb_reader WITH LOGIN PASSWORD '$KBPASS';
+S
+fi
 pg "$PGBIN/pg_ctl -D $PGDATA -w stop" >/dev/null
 echo "database ready (port $DBPORT)"
 exec /usr/bin/supervisord -c /etc/supervisor/supervisord.conf

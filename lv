@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 # Host shortcut: ./lv status | ./lv bot up | ./lv bot down | ./lv run <job> | ...  (= levadinho inside the container)
-exec docker exec -it levadinho levadinho "$@"
+if [ -t 0 ]; then exec docker exec -it levadinho levadinho "$@"; else exec docker exec levadinho levadinho "$@"; fi
