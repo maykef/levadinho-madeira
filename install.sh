@@ -14,6 +14,8 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 REPO=$(pwd)
+[ -f .env ] && { set -a; . ./.env; set +a; }     # an existing .env's settings win (ports, paths, container name)
+CT=${LV_CONTAINER:-levadinho}; PORT=${LV_WEBHOOK_PORT:-5020}
 RESTORE=${LV_RESTORE:-/mnt/tank/levadinho_restore/latest}
 MIRROR_HF=${LV_HF_MIRROR:-/mnt/tank/nvme8tb-backup/huggingface_cache}
 HF_CACHE=${LV_HF_CACHE:-/mnt/nvme8tb/huggingface_cache}
@@ -50,8 +52,8 @@ if [ -f "$RESTORE/MANIFEST" ]; then
   done
   chmod 700 "$SECRETS"
   for d in notices storm reports stats; do [ -d "$RESTORE/$d" ] && [ ! -e "data/$d" ] && cp -a "$RESTORE/$d" data/ && ok "data/$d restored"; done
-  if docker volume inspect levadinho-pg >/dev/null 2>&1; then ok "database volume exists (dump not needed)"
-  else cp "$RESTORE/levadinho.dump" data/restore/levadinho.dump; ok "database dump ready for the first start"; fi
+  cp "$RESTORE/levadinho.dump" data/restore/levadinho.dump
+  ok "database dump ready (used only if the container has no database yet)"
 else
   [ -f bot/.env ] || die "no bundle at $RESTORE and no bot/.env: restore the bundle or write bot/.env (bot/README.md)"
   warn "no bundle at $RESTORE: starting with what is here (a fresh database if none exists)"
@@ -82,17 +84,18 @@ if [ ! -f .env ]; then
 fi
 mkdir -p "${LV_BACKUP_DIR:-/mnt/tank/levadinho_restore}" 2>/dev/null || warn "can't create the backup folder on tank"
 docker compose up -d --build
-for _ in $(seq 1 30); do curl -sf localhost:5020/health >/dev/null && break; sleep 2; done
-curl -sf localhost:5020/health >/dev/null && ok "webhook $(curl -s localhost:5020/health)" || die "webhook not answering: docker logs levadinho"
+for _ in $(seq 1 60); do curl -sf "localhost:$PORT/health" >/dev/null && break; sleep 2; done
+curl -sf "localhost:$PORT/health" >/dev/null && ok "webhook $(curl -s "localhost:$PORT/health")" || die "webhook not answering: docker logs $CT"
 
 echo "5. Public URL + checks"
-if command -v tailscale >/dev/null; then
+if [ -z "${LV_SKIP_FUNNEL:-}" ] && command -v tailscale >/dev/null; then
   tailscale funnel status 2>/dev/null | grep -q '/levadinho proxy http://127.0.0.1:5020' \
     || tailscale funnel --bg --yes --set-path /levadinho http://127.0.0.1:5020 >/dev/null || warn "Funnel not set (sudo tailscale set --operator=$USER, then re-run)"
   url=$(grep '^PUBLIC_URL=' .env | cut -d= -f2-)
   curl -sf "$url/health" >/dev/null && ok "public $url" || warn "public URL not answering yet: $url (Twilio's webhook points at $url/twilio)"
 fi
-docker exec levadinho python scripts/storm_watch.py --dry-run >/dev/null && ok "storm watch (dry run)" || warn "storm watch dry run failed"
-docker exec levadinho levadinho status | head -30
+docker exec "$CT" bash -c 'cd /app && setpriv --reuid=app --regid=app --init-groups env HOME=/home/app python scripts/storm_watch.py --dry-run' >/dev/null \
+  && ok "storm watch (dry run)" || warn "storm watch dry run failed"
+docker exec "$CT" levadinho status | head -30
 echo
-echo "Done. The model is off: check the GPU, then  docker exec levadinho levadinho bot up"
+echo "Done. The model is off: check the GPU, then  ./lv bot up"
