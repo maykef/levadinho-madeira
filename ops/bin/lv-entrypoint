@@ -62,8 +62,18 @@ CREATE EXTENSION IF NOT EXISTS unaccent; CREATE EXTENSION IF NOT EXISTS fuzzystr
 S
   if [ -s /app/data/restore/levadinho.dump ]; then
     echo "restoring the database from data/restore/levadinho.dump"
-    su postgres -s /bin/bash -c "pg_restore -p $DBPORT -h /run/postgresql -d $DBNAME --no-owner --no-acl --role=$DBUSER /app/data/restore/levadinho.dump" \
+    install -o postgres -m 600 /app/data/restore/levadinho.dump /tmp/levadinho.dump   # the bundle is owner-only (600)
+    su postgres -s /bin/bash -c "pg_restore -p $DBPORT -h /run/postgresql -d $DBNAME --no-owner --no-acl --role=$DBUSER /tmp/levadinho.dump" \
       2>&1 | grep -v "spatial_ref_sys" | tail -20 || true
+    rm -f /tmp/levadinho.dump
+    n=$(P "-d $DBNAME -tAc \"SELECT count(*) FROM pg_tables WHERE schemaname IN ('public','kb') AND tablename <> 'spatial_ref_sys'\"")
+    if [ "${n:-0}" -lt 20 ]; then      # a failed restore must not start an empty bot: drop it, so the next start retries
+      echo "RESTORE FAILED: only ${n:-0} tables; database dropped, fix and restart the container"
+      P "-d postgres -c 'DROP DATABASE \"$DBNAME\"'"
+      pg "$PGBIN/pg_ctl -D $PGDATA -w stop" >/dev/null
+      exit 1
+    fi
+    echo "restored: $n tables"
   fi
 fi
 # the schemas are idempotent; applied as the superuser (roles, extensions), access granted to the bot's role below
