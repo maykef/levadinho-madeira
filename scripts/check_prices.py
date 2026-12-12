@@ -5,20 +5,23 @@ fare with the driver; our taxi figures are marked indicative on the pages).
 
 What it does:
   - fetches each registered source and extracts the prices/times with a strict pattern;
-  - compares them with the canonical snapshot (reports/data/prices.json, git-ignored; --init writes it);
-  - all good -> one OK line in reports/data/price_watch.log;
-  - a value CHANGED -> writes reports/data/price_alert.md naming the source, the old and the new value and the
+  - compares them with the canonical snapshot (data/reports/prices.json, git-ignored; --init writes it);
+  - all good -> one OK line in data/reports/price_watch.log;
+  - a value CHANGED -> writes data/reports/price_alert.md naming the source, the old and the new value and the
     pages that state it, logs PRICE CHANGE, and exits 2. The alert file is read at the start of the next Claude
     session and the pages are corrected immediately (the generators' literals, then re-run; owner's rule).
   - a pattern STOPPED MATCHING (site redesign, fetch error) -> alert too (exit 2): a price we can't verify is as
-    bad as a wrong one. The snapshot is never updated automatically; it is updated when the pages are fixed
-    (run with --init again).
+    bad as a wrong one. The snapshot is never updated automatically (except a newly registered source's first reading);
+    it is updated when the pages are fixed (run with --init again).
 
-Legal rates (Portaria 801/2025 trail fees, Portaria 48/2026 parking/Botanical entry, Portaria 591/2025 Cabo
+IFCN trail fees (owner, 2026-12-12; an increase is announced for 1 Apr 2027): IFCN's fees FAQ (section 2.1, every
+amount + year + cited Portarias) and IFCN's list of fee Portarias (a new number = new fees published).
+
+Other legal rates (Portaria 48/2026 parking/Botanical entry, Portaria 591/2025 Cabo
 Girão) are not scraped: they change by new Portaria, and the 2027-2029 steps are already printed in the law.
 The year rollover is caught by the 'year' check below.
 
-    python3 scripts/check_prices.py          # daily run (collect job price_watch)
+    python3 scripts/check_prices.py          # daily run (job price_watch; by hand: ./lv run price_watch)
     python3 scripts/check_prices.py --init   # (re)write the snapshot from what the sites say now
 """
 import html
@@ -92,6 +95,36 @@ def hfbus(t):
             "summit_dep": ",".join(down.groups()), "shuttle_hours": "-".join(sh.groups())}
 
 
+def ifcn_fees(t):
+    # IFCN's own fees FAQ, section 2.1 "What fees apply in <year>?" (owner, 12 Dec 2026: new trail fees expected
+    # from 1 Apr 2027). Every figure the pages state, plus the year and the Portarias it cites; any change -> alert.
+    i = t.find("2.1. What fees apply in")
+    if i < 0:
+        return None
+    s = t[i:i + 1600]
+    def eur(label):
+        m = re.search(label + r"[^€]{0,260}?€\s*(\d+[.,]\d\d)", s)
+        return m and m.group(1)
+    year = re.search(r"What fees apply in (\d{4})", s)
+    out = {"year": year and year.group(1),
+           "single": eur(r"Individual trail \(except PR1\)"),
+           "pr1_pedra_rija": eur(r"Pedra Rija Viewpoint:?"),
+           "pr1_full": eur(r"full trail after reopening"),
+           "day_1": eur(r"1-Day fee"), "day_3": eur(r"3-day fee"), "day_7": eur(r"7-day fee")}
+    law = re.search(r"set out in (Portaria.{0,160}?)\.\s", s)
+    out["portarias"] = law and re.sub(r"\s+", " ", law.group(1))
+    return out if all(out.values()) else None
+
+
+def ifcn_portarias(t):
+    # IFCN's "Taxas e Preços" list of fee Portarias: a new number here = new fees published (the April 2027 one).
+    i = t.find("Detalhes Categoria: Portarias")
+    if i < 0:
+        return None
+    nums = sorted(set(re.findall(r"Portaria (?:n\.?\s*º\s*)?(\d+/\d{4})", t[i:i + 6000])))
+    return {"numbers": ",".join(nums)} if "801/2025" in nums else None
+
+
 CHECKS = [
     # key, url, parser, pages that state these values
     ("carreiros_toboggan", "https://www.carreirosdomonte.com/v3/en/prices.php", carreiros,
@@ -104,6 +137,11 @@ CHECKS = [
      ["/monte/", "/two-days-in-madeira/"]),
     ("hf_areeiro_bus", "https://www.horariosdofunchal.pt/index.php/viajar/pico-do-areeiro", hfbus,
      ["/areeiro-pedra-rija/", "/pr1-sunrise-transport/", "/pico-do-areeiro-parking/"]),
+    ("ifcn_trail_fees", "https://ifcn.madeira.gov.pt/en/atividades-de-natureza/percursos-pedestres-recomendados/"
+     "faq-s-taxas-percursos-pedestres-classificados/frequently-asked-questions-fees-classified-walking-routes.html",
+     ifcn_fees, ["/hiking-fees.html", "/pr1/", "/simplifica-booking/", "/do-i-need-a-permit/", "/areeiro-pedra-rija/", "/free-walks/", "/", "bot: kb fees"]),
+    ("ifcn_fee_portarias", "https://ifcn.madeira.gov.pt/pt/ifcn/legislacao/portarias/taxas-e-precos.html",
+     ifcn_portarias, ["/hiking-fees.html", "/pr1/", "/simplifica-booking/", "/do-i-need-a-permit/", "/areeiro-pedra-rija/", "/free-walks/", "/", "bot: kb fees"]),
 ]
 
 
@@ -128,6 +166,9 @@ def run(init):
                 problems.append((key, url, pages, "pattern stopped matching (page changed?)", old.get(key)))
             continue
         now[key] = got
+        if not init and key not in old:  # a newly registered source: its first reading becomes its snapshot
+            old[key] = got
+            json.dump(old, open(STATE, "w"), indent=1, ensure_ascii=False)
         if not init and key in old and old[key] != got:
             problems.append((key, url, pages, f"PRICE CHANGE: {old[key]} -> {got}", old[key]))
     yc = year_check()
@@ -159,4 +200,7 @@ def run(init):
 
 
 if __name__ == "__main__":
-    sys.exit(run("--init" in sys.argv[1:]))
+    args = sys.argv[1:]
+    if any(a != "--init" for a in args):
+        sys.exit(__doc__)
+    sys.exit(run("--init" in args))
