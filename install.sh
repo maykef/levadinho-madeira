@@ -3,7 +3,10 @@
 #   git clone https://github.com/maykef/levadinho-madeira.git && cd levadinho-madeira && ./install.sh
 #
 # What it does, in order (each step says what it found; nothing is deleted):
-#   1. checks the host: Docker, NVIDIA driver + container toolkit, GitHub CLI login, Tailscale
+#   0. host tools (ops/host_setup.sh): installs or upgrades Docker + compose, the NVIDIA Container Toolkit, gh,
+#      Tailscale (login as microscopy-rig-system) and the ZFS tools, and imports tank. Needs sudo. The NVIDIA
+#      driver comes with Ubuntu and is only checked. Skip with LV_SKIP_HOST_SETUP=1.
+#   1. checks the host: Docker usable, GPU, nvidia runtime
 #   2. restores the backup bundle from /mnt/tank/levadinho_restore/latest (tank survives an OS reinstall):
 #      bot/.env, bot/.visitor_key, bot/levadinho.db, secrets → ~/.config/levadinho, notices/storm/stats data, the database dump
 #   3. makes sure the model is in the Hugging Face cache: copied from tank's nightly disk mirror, downloaded only
@@ -23,16 +26,22 @@ MODEL_DIR=models--Qwen--Qwen3.6-35B-A3B-FP8
 SECRETS=${LV_SECRETS:-$HOME/.config/levadinho}
 ok() { echo "  ok    $*"; }; warn() { echo "  WARN  $*"; }; die() { echo "  STOP  $*"; exit 1; }
 
+if [ -z "${LV_SKIP_HOST_SETUP:-}" ] && [ -z "${LV_HOST_SETUP_DONE:-}" ]; then
+  ops/host_setup.sh
+  export LV_HOST_SETUP_DONE=1
+  # just added to the docker group: this login doesn't have it yet, so carry on inside a shell that does
+  if ! docker info >/dev/null 2>&1 && getent group docker | grep -qw "$(id -un)"; then
+    exec sg docker -c "LV_HOST_SETUP_DONE=1 $(printf '%q' "$REPO/install.sh")"
+  fi
+fi
+
 echo "1. Host"
-command -v docker >/dev/null || die "Docker missing: https://docs.docker.com/engine/install/ubuntu/ (then: sudo usermod -aG docker $USER, log in again)"
-docker info >/dev/null 2>&1 || die "Docker not usable by $USER (sudo usermod -aG docker $USER, then log in again)"
-ok "docker $(docker version -f '{{.Server.Version}}')"
-command -v nvidia-smi >/dev/null && nvidia-smi >/dev/null || die "NVIDIA driver missing (sudo ubuntu-drivers install, reboot)"
+docker info >/dev/null 2>&1 || die "Docker not usable by $USER (run ops/host_setup.sh, then log out and in again)"
+ok "docker $(docker version -f '{{.Server.Version}}'), compose $(docker compose version --short)"
+command -v nvidia-smi >/dev/null && nvidia-smi >/dev/null || die "NVIDIA driver not working (Ubuntu installs it: sudo ubuntu-drivers install, reboot)"
 ok "GPU $(nvidia-smi --query-gpu=name,memory.total --format=csv,noheader | head -1)"
-docker info 2>/dev/null | grep -qi nvidia || die "NVIDIA Container Toolkit missing: https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html (then sudo nvidia-ctk runtime configure --runtime=docker && sudo systemctl restart docker)"
+docker info 2>/dev/null | grep -qi nvidia || die "docker's nvidia runtime missing (run ops/host_setup.sh)"
 ok "nvidia container runtime"
-if command -v gh >/dev/null && gh auth status >/dev/null 2>&1; then ok "gh logged in"; else warn "gh not logged in: run  gh auth login  (needed for storm watch to start the site update)"; fi
-command -v tailscale >/dev/null && ok "tailscale $(tailscale version | head -1)" || warn "Tailscale missing: curl -fsSL https://tailscale.com/install.sh | sh && sudo tailscale up --hostname microscopy-rig-system"
 
 echo "2. Restore bundle ($RESTORE)"
 mkdir -p data/restore "$SECRETS"

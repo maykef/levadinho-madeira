@@ -17,13 +17,15 @@ prices, cruise days, backups) runs in **one Docker container**:
 
 ```
 git clone https://github.com/maykef/levadinho-madeira.git && cd levadinho-madeira
-./install.sh          # restores /mnt/tank/levadinho_restore/latest, model from tank's mirror, builds + starts
+./install.sh          # host tools first (Docker + NVIDIA toolkit, gh, Tailscale, ZFS/tank; sudo), then restores
+                      # /mnt/tank/levadinho_restore/latest, model from tank's mirror, builds + starts
 ./lv status           # processes and every scheduled job
 ./lv bot up           # load the model (check the GPU first)
 ```
 
 | Part | Where |
 |---|---|
+| Host tools | `ops/host_setup.sh` (run by `install.sh`; `--check` only reports versions): installs/upgrades Docker, the NVIDIA Container Toolkit, gh, Tailscale, ZFS tools; imports tank. The NVIDIA driver comes with Ubuntu |
 | Container | `Dockerfile` (pinned vLLM base + PostgreSQL/PostGIS + Chrome), `compose.yml`, `ops/supervisord.conf` |
 | Jobs | `ops/jobs.yaml`, run by `ops/run.py` once a minute; quiet hours 22:00–09:00 |
 | Data | `data/` (git-ignored): logs, notices, storm state, forecasts, PR1 frames, cruise, stats |
