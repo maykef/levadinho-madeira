@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-12T15:14+00:00",
+ "stamp": "2026-12-13T14:01+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-12",
-   "type": "saturday",
-   "holiday": null,
-   "bus": "saturday",
-   "sunrise": "08:00",
-   "sunset": "18:02",
-   "weather": {
-    "tmin": 16,
-    "tmax": 21,
-    "rain": 40,
-    "wtype": 7,
-    "uv": 2.3
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-13",
    "type": "sunday",
@@ -26,10 +10,10 @@
    "sunrise": "08:00",
    "sunset": "18:02",
    "weather": {
-    "tmin": 14,
-    "tmax": 21,
-    "rain": 2,
-    "wtype": 2,
+    "tmin": 15,
+    "tmax": 20,
+    "rain": 8,
+    "wtype": 3,
     "uv": 2.0
    },
    "fair": null
@@ -44,9 +28,9 @@
    "weather": {
     "tmin": 16,
     "tmax": 20,
-    "rain": 55,
-    "wtype": 3,
-    "uv": 1.3
+    "rain": 51,
+    "wtype": 7,
+    "uv": 2.3
    },
    "fair": null
   },
@@ -60,9 +44,9 @@
    "weather": {
     "tmin": 17,
     "tmax": 22,
-    "rain": 80,
+    "rain": 76,
     "wtype": 7,
-    "uv": 2.3
+    "uv": 2.9
    },
    "fair": null
   },
@@ -74,11 +58,11 @@
    "sunrise": "08:02",
    "sunset": "18:03",
    "weather": {
-    "tmin": 17,
-    "tmax": 23,
-    "rain": 78,
-    "wtype": 7,
-    "uv": 2.8
+    "tmin": 16,
+    "tmax": 22,
+    "rain": 94,
+    "wtype": 6,
+    "uv": 2.1
    },
    "fair": null
   },
@@ -89,7 +73,13 @@
    "bus": "weekday",
    "sunrise": "08:03",
    "sunset": "18:03",
-   "weather": null,
+   "weather": {
+    "tmin": 15,
+    "tmax": 20,
+    "rain": 45,
+    "wtype": 3,
+    "uv": 2.2
+   },
    "fair": {
     "theme": "other",
     "pt": "Espírito Natalício – Gastronomia, Moda, Bijuteria e Decoração",
@@ -179,6 +169,16 @@
    "sunset": "18:07",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-26",
+   "type": "holiday",
+   "holiday": "Primeira Oitava",
+   "bus": "sunday",
+   "sunrise": "08:07",
+   "sunset": "18:07",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
@@ -189,15 +189,6 @@
    "end": "2026-12-23",
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/christmas-traditional-nights/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "MINUIT – Circus Arts Shows",
-   "venue": "",
-   "start": "2026-12-10",
-   "end": "2026-12-12",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/minuit-circus-arts-shows/",
    "src": "eventsmadeira.com"
   },
   {
@@ -265,11 +256,11 @@
   }
  ],
  "sea": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "sst": 21,
   "wave": [
-   0.7,
-   0.8
+   0.6,
+   0.7
   ],
   "warnings": []
  },
