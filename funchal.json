@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-13T14:01+00:00",
+ "stamp": "2026-12-14T09:00+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-13",
-   "type": "sunday",
-   "holiday": null,
-   "bus": "sunday",
-   "sunrise": "08:00",
-   "sunset": "18:02",
-   "weather": {
-    "tmin": 15,
-    "tmax": 20,
-    "rain": 8,
-    "wtype": 3,
-    "uv": 2.0
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-14",
    "type": "weekday",
@@ -26,10 +10,10 @@
    "sunrise": "08:01",
    "sunset": "18:03",
    "weather": {
-    "tmin": 16,
-    "tmax": 20,
-    "rain": 51,
-    "wtype": 7,
+    "tmin": 17,
+    "tmax": 21,
+    "rain": 35,
+    "wtype": 2,
     "uv": 2.3
    },
    "fair": null
@@ -42,9 +26,9 @@
    "sunrise": "08:02",
    "sunset": "18:03",
    "weather": {
-    "tmin": 17,
+    "tmin": 16,
     "tmax": 22,
-    "rain": 76,
+    "rain": 69,
     "wtype": 7,
     "uv": 2.9
    },
@@ -58,10 +42,10 @@
    "sunrise": "08:02",
    "sunset": "18:03",
    "weather": {
-    "tmin": 16,
+    "tmin": 18,
     "tmax": 22,
-    "rain": 94,
-    "wtype": 6,
+    "rain": 100,
+    "wtype": 7,
     "uv": 2.1
    },
    "fair": null
@@ -74,9 +58,9 @@
    "sunrise": "08:03",
    "sunset": "18:03",
    "weather": {
-    "tmin": 15,
+    "tmin": 16,
     "tmax": 20,
-    "rain": 45,
+    "rain": 31,
     "wtype": 3,
     "uv": 2.2
    },
@@ -97,7 +81,13 @@
    "bus": "weekday",
    "sunrise": "08:03",
    "sunset": "18:04",
-   "weather": null,
+   "weather": {
+    "tmin": 17,
+    "tmax": 22,
+    "rain": 63,
+    "wtype": 7,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -179,6 +169,16 @@
    "sunset": "18:07",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-27",
+   "type": "sunday",
+   "holiday": null,
+   "bus": "sunday",
+   "sunrise": "08:07",
+   "sunset": "18:08",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
@@ -189,15 +189,6 @@
    "end": "2026-12-23",
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/christmas-traditional-nights/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Christmas Concert OCM | DN",
-   "venue": "",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/christmas-concert-ocmdn/",
    "src": "eventsmadeira.com"
   },
   {
@@ -253,16 +244,50 @@
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/reids-palace-christmas-brunch-at-pool-terrace-restaurant/",
    "src": "eventsmadeira.com"
+  },
+  {
+   "title": "End of Year Concert | OCM",
+   "venue": "",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/end-of-year-concert-ocm/",
+   "src": "eventsmadeira.com"
+  },
+  {
+   "title": "67th Funchal city Race",
+   "venue": "",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/67th-funchal-city-race/",
+   "src": "eventsmadeira.com"
+  },
+  {
+   "title": "Concerto Fim de Ano | Orquestra Clássica da Madeira",
+   "venue": "Teatro Municipal Baltazar Dias",
+   "start": "2026-12-28T00:00",
+   "end": "2026-12-28T23:59",
+   "all_day": true,
+   "url": "https://cultura.funchal.pt/event/concerto-fim-de-ano-orquestra-classica-da-madeira/",
+   "src": "cultura.funchal.pt"
   }
  ],
  "sea": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "sst": 21,
   "wave": [
-   0.6,
-   0.7
+   0.5,
+   0.6
   ],
-  "warnings": []
+  "warnings": [
+   {
+    "type": "Precipitação",
+    "level": "yellow",
+    "start": "2026-12-14T21:00:00",
+    "end": "2026-12-15T12:00:00"
+   }
+  ]
  },
  "lidos": [
   {
