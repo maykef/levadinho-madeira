@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-14T12:10+00:00",
+ "stamp": "2026-12-14T13:10+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
   {
@@ -46,7 +46,7 @@
     "tmax": 22,
     "rain": 100,
     "wtype": 7,
-    "uv": 2.1
+    "uv": 2.5
    },
    "fair": null
   },
@@ -86,7 +86,7 @@
     "tmax": 22,
     "rain": 63,
     "wtype": 7,
-    "uv": null
+    "uv": 2.0
    },
    "fair": null
   },
