@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-14T15:30+00:00",
+ "stamp": "2026-12-14T16:30+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
   {
@@ -183,87 +183,6 @@
  ],
  "events": [
   {
-   "title": "Christmas Traditional Nights",
-   "venue": "",
-   "start": "2026-12-09",
-   "end": "2026-12-23",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/christmas-traditional-nights/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Childbirth Masses (Missas do Parto)",
-   "venue": "",
-   "start": "2026-12-15",
-   "end": "2026-12-23",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/childbirth-masses-missas-do-parto/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Madeira Camerata Concert | OCM",
-   "venue": "",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/madeira-camerata-concert-ocm/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Atlântico String Quartet Concert | OCM",
-   "venue": "",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/atlantico-string-quartet-concert-ocm/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Winter Quartet | OCM",
-   "venue": "",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/winter-quartet-ocm/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Reid’s Palace – Festive Christmas Dinner at The Dining Room",
-   "venue": "",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/reids-palace-festive-christmas-dinner-at-the-dining-room/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Reid’s Palace – Christmas Brunch at Pool Terrace Restaurant",
-   "venue": "",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/reids-palace-christmas-brunch-at-pool-terrace-restaurant/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "End of Year Concert | OCM",
-   "venue": "",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/end-of-year-concert-ocm/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "67th Funchal city Race",
-   "venue": "",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/67th-funchal-city-race/",
-   "src": "eventsmadeira.com"
-  },
-  {
    "title": "Concerto Fim de Ano | Orquestra Clássica da Madeira",
    "venue": "Teatro Municipal Baltazar Dias",
    "start": "2026-12-28T00:00",
@@ -294,43 +213,25 @@
    "id": "lido",
    "name": "Complexo Balnear do Lido",
    "url": "https://frentemarfunchal.pt/complexos/lido-2/",
-   "hours": [
-    "09:00",
-    "18:00"
-   ],
-   "window": [
-    "2026-10-25",
-    "2027-03-31"
-   ],
-   "days": "daily"
+   "hours": null,
+   "window": null,
+   "days": null
   },
   {
    "id": "ponta-gorda",
    "name": "Complexo Balnear da Ponta Gorda",
    "url": "https://frentemarfunchal.pt/complexos/ponta-gorda/",
-   "hours": [
-    "09:30",
-    "17:30"
-   ],
-   "window": [
-    "2026-10-25",
-    "2027-03-31"
-   ],
-   "days": "daily"
+   "hours": null,
+   "window": null,
+   "days": null
   },
   {
    "id": "barreirinha",
    "name": "Complexo Balnear da Barreirinha",
    "url": "https://frentemarfunchal.pt/complexos/barreirinha/",
-   "hours": [
-    "09:30",
-    "17:30"
-   ],
-   "window": [
-    "2026-10-25",
-    "2027-03-31"
-   ],
-   "days": "daily"
+   "hours": null,
+   "window": null,
+   "days": null
   },
   {
    "id": "doca-do-cavacas",
