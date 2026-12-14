@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-14T17:40+00:00",
+ "stamp": "2026-12-14T21:10+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
   {
@@ -28,7 +28,7 @@
    "weather": {
     "tmin": 16,
     "tmax": 22,
-    "rain": 69,
+    "rain": 92,
     "wtype": 7,
     "uv": 2.9
    },
@@ -42,10 +42,10 @@
    "sunrise": "08:02",
    "sunset": "18:03",
    "weather": {
-    "tmin": 18,
+    "tmin": 16,
     "tmax": 22,
-    "rain": 100,
-    "wtype": 7,
+    "rain": 98,
+    "wtype": 6,
     "uv": 2.5
    },
    "fair": null
@@ -58,10 +58,10 @@
    "sunrise": "08:03",
    "sunset": "18:03",
    "weather": {
-    "tmin": 16,
+    "tmin": 15,
     "tmax": 20,
-    "rain": 31,
-    "wtype": 3,
+    "rain": 55,
+    "wtype": 7,
     "uv": 2.2
    },
    "fair": {
@@ -84,7 +84,7 @@
    "weather": {
     "tmin": 17,
     "tmax": 22,
-    "rain": 63,
+    "rain": 88,
     "wtype": 7,
     "uv": 2.0
    },
