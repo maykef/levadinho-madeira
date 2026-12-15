@@ -11,13 +11,13 @@
   "manual_note": "",
   "weather": {
     "ok": true,
-    "temp_c": 5.6,
+    "temp_c": 6.2,
     "humidity": 100,
     "in_cloud": true,
-    "wind_kmh": 31,
+    "wind_kmh": 28,
     "wind_strong": false
   },
-  "stamp": "2026-12-15 09:30",
+  "stamp": "2026-12-15 10:40",
   "date": "2026-12-15",
   "source": {
     "name": "IFCN",
@@ -34,14 +34,14 @@
       "key": "summit",
       "place": "Pico do Areeiro",
       "temp": 6,
-      "wind": 31,
-      "rain": 0.4,
+      "wind": 28,
+      "rain": 0.1,
       "in_cloud": true
     },
     {
       "key": "north",
       "place": "Santana",
-      "temp": 11,
+      "temp": 14,
       "wind": null,
       "rain": 0.0,
       "in_cloud": false
@@ -49,16 +49,16 @@
     {
       "key": "west",
       "place": "Rabaçal",
-      "temp": 14,
-      "wind": 6,
+      "temp": 15,
+      "wind": 5,
       "rain": 0.0,
-      "in_cloud": true
+      "in_cloud": false
     },
     {
       "key": "east",
       "place": "São Lourenço",
-      "temp": 17,
-      "wind": 26,
+      "temp": 18,
+      "wind": 29,
       "rain": 0.0,
       "in_cloud": false
     },
@@ -66,8 +66,8 @@
       "key": "south",
       "place": "Funchal",
       "temp": 18,
-      "wind": 1,
-      "rain": 0.0,
+      "wind": 5,
+      "rain": 0.8,
       "in_cloud": false
     }
   ],
@@ -89,7 +89,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 14,
+      "temp": 15,
       "page": "/25-fontes/"
     },
     {
@@ -109,7 +109,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": true,
-      "temp": 11,
+      "temp": 14,
       "page": "/caldeirao-verde/"
     },
     {
@@ -119,7 +119,7 @@
       "fee": "4.50",
       "region": "east",
       "popular": true,
-      "temp": 17,
+      "temp": 18,
       "page": "/sao-lourenco/"
     },
     {
@@ -139,7 +139,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 14,
+      "temp": 15,
       "page": "/fanal/"
     },
     {
@@ -159,7 +159,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": true,
-      "temp": 11,
+      "temp": 14,
       "page": "/levada-do-rei/"
     },
     {
@@ -169,7 +169,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-dos-cedros/"
     },
     {
@@ -179,7 +179,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 11,
+      "temp": 14,
       "page": "/vereda-da-ilha/"
     },
     {
@@ -239,7 +239,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 11,
+      "temp": 14,
       "page": "/vereda-das-funduras/"
     },
     {
@@ -249,7 +249,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-do-risco/"
     },
     {
@@ -259,7 +259,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-do-alecrim/"
     },
     {
@@ -269,7 +269,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-da-lagoa-do-vento/"
     },
     {
@@ -279,7 +279,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-do-moinho/"
     },
     {
@@ -299,7 +299,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-da-ribeira-da-janela/"
     },
     {
@@ -309,7 +309,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-faja-do-rodrigues/"
     },
     {
@@ -319,7 +319,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/caminho-do-pinaculo-e-folhadal/"
     },
     {
@@ -329,7 +329,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/caminho-real-do-paul-do-mar/"
     },
     {
@@ -339,7 +339,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-do-jardim-do-mar/"
     },
     {
@@ -349,7 +349,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/caminho-do-norte/"
     },
     {
@@ -359,7 +359,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-do-chao-dos-louros/"
     },
     {
@@ -369,7 +369,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/glaciar-de-planalto/"
     },
     {
@@ -379,7 +379,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-do-tunel-do-cavalo/"
     },
     {
@@ -389,7 +389,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-da-rocha-vermelha/"
     },
     {
@@ -399,7 +399,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-do-paul-ii-um-caminho-para-todos/"
     },
     {
@@ -409,7 +409,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-velha-do-rabacal/"
     },
     {
@@ -419,7 +419,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-do-pico-fernandes/"
     },
     {
@@ -429,7 +429,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-da-palha-carga/"
     },
     {
@@ -439,7 +439,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 11,
+      "temp": 14,
       "page": "/levada-do-caldeirao-verde-um-caminho-para-todos/",
       "note": {
         "pt": "Um Caminho para todos.",

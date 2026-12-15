@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-15T09:30+00:00",
+ "stamp": "2026-12-15T10:40+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
   {
@@ -213,15 +213,9 @@
    "id": "lido",
    "name": "Complexo Balnear do Lido",
    "url": "https://frentemarfunchal.pt/complexos/lido-2/",
-   "hours": [
-    "09:00",
-    "18:00"
-   ],
-   "window": [
-    "2026-10-25",
-    "2027-03-31"
-   ],
-   "days": "daily"
+   "hours": null,
+   "window": null,
+   "days": null
   },
   {
    "id": "ponta-gorda",
