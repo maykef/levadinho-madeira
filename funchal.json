@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-14T21:10+00:00",
+ "stamp": "2026-12-15T09:30+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-14",
-   "type": "weekday",
-   "holiday": null,
-   "bus": "weekday",
-   "sunrise": "08:01",
-   "sunset": "18:03",
-   "weather": {
-    "tmin": 17,
-    "tmax": 21,
-    "rain": 35,
-    "wtype": 2,
-    "uv": 2.3
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-15",
    "type": "weekday",
@@ -26,9 +10,9 @@
    "sunrise": "08:02",
    "sunset": "18:03",
    "weather": {
-    "tmin": 16,
+    "tmin": 17,
     "tmax": 22,
-    "rain": 92,
+    "rain": 98,
     "wtype": 7,
     "uv": 2.9
    },
@@ -42,9 +26,9 @@
    "sunrise": "08:02",
    "sunset": "18:03",
    "weather": {
-    "tmin": 16,
+    "tmin": 17,
     "tmax": 22,
-    "rain": 98,
+    "rain": 100,
     "wtype": 6,
     "uv": 2.5
    },
@@ -58,9 +42,9 @@
    "sunrise": "08:03",
    "sunset": "18:03",
    "weather": {
-    "tmin": 15,
+    "tmin": 16,
     "tmax": 20,
-    "rain": 55,
+    "rain": 71,
     "wtype": 7,
     "uv": 2.2
    },
@@ -84,7 +68,7 @@
    "weather": {
     "tmin": 17,
     "tmax": 22,
-    "rain": 88,
+    "rain": 86,
     "wtype": 7,
     "uv": 2.0
    },
@@ -97,7 +81,13 @@
    "bus": "saturday",
    "sunrise": "08:04",
    "sunset": "18:04",
-   "weather": null,
+   "weather": {
+    "tmin": 18,
+    "tmax": 22,
+    "rain": 43,
+    "wtype": 7,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -179,90 +169,19 @@
    "sunset": "18:08",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-28",
+   "type": "weekday",
+   "holiday": null,
+   "bus": null,
+   "sunrise": "08:08",
+   "sunset": "18:09",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
-  {
-   "title": "Christmas Traditional Nights",
-   "venue": "",
-   "start": "2026-12-09",
-   "end": "2026-12-23",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/christmas-traditional-nights/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Childbirth Masses (Missas do Parto)",
-   "venue": "",
-   "start": "2026-12-15",
-   "end": "2026-12-23",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/childbirth-masses-missas-do-parto/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Madeira Camerata Concert | OCM",
-   "venue": "",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/madeira-camerata-concert-ocm/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Atlântico String Quartet Concert | OCM",
-   "venue": "",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/atlantico-string-quartet-concert-ocm/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Winter Quartet | OCM",
-   "venue": "",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/winter-quartet-ocm/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Reid’s Palace – Festive Christmas Dinner at The Dining Room",
-   "venue": "",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/reids-palace-festive-christmas-dinner-at-the-dining-room/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Reid’s Palace – Christmas Brunch at Pool Terrace Restaurant",
-   "venue": "",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/reids-palace-christmas-brunch-at-pool-terrace-restaurant/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "End of Year Concert | OCM",
-   "venue": "",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/end-of-year-concert-ocm/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "67th Funchal city Race",
-   "venue": "",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/67th-funchal-city-race/",
-   "src": "eventsmadeira.com"
-  },
   {
    "title": "Concerto Fim de Ano | Orquestra Clássica da Madeira",
    "venue": "Teatro Municipal Baltazar Dias",
@@ -274,17 +193,17 @@
   }
  ],
  "sea": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "sst": 21,
   "wave": [
-   0.5,
-   0.6
+   0.6,
+   0.9
   ],
   "warnings": [
    {
     "type": "Precipitação",
     "level": "yellow",
-    "start": "2026-12-14T21:00:00",
+    "start": "2026-12-15T07:24:00",
     "end": "2026-12-15T12:00:00"
    }
   ]
@@ -308,43 +227,25 @@
    "id": "ponta-gorda",
    "name": "Complexo Balnear da Ponta Gorda",
    "url": "https://frentemarfunchal.pt/complexos/ponta-gorda/",
-   "hours": [
-    "09:30",
-    "17:30"
-   ],
-   "window": [
-    "2026-10-25",
-    "2027-03-31"
-   ],
-   "days": "daily"
+   "hours": null,
+   "window": null,
+   "days": null
   },
   {
    "id": "barreirinha",
    "name": "Complexo Balnear da Barreirinha",
    "url": "https://frentemarfunchal.pt/complexos/barreirinha/",
-   "hours": [
-    "09:30",
-    "17:30"
-   ],
-   "window": [
-    "2026-10-25",
-    "2027-03-31"
-   ],
-   "days": "daily"
+   "hours": null,
+   "window": null,
+   "days": null
   },
   {
    "id": "doca-do-cavacas",
    "name": "Poças do Gomes – Doca do Cavacas",
    "url": "https://frentemarfunchal.pt/complexos/pocas-do-gomes-doca-do-cavacas/",
-   "hours": [
-    "10:00",
-    "18:00"
-   ],
-   "window": [
-    "2026-10-25",
-    "2027-03-31"
-   ],
-   "days": "daily"
+   "hours": null,
+   "window": null,
+   "days": null
   }
  ],
  "lido_price": {
