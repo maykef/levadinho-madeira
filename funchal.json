@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-15T19:56+00:00",
+ "stamp": "2026-12-16T11:59+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-15",
-   "type": "weekday",
-   "holiday": null,
-   "bus": "weekday",
-   "sunrise": "08:02",
-   "sunset": "18:03",
-   "weather": {
-    "tmin": 17,
-    "tmax": 22,
-    "rain": 98,
-    "wtype": 7,
-    "uv": 3.0
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-16",
    "type": "weekday",
@@ -27,9 +11,9 @@
    "sunset": "18:03",
    "weather": {
     "tmin": 17,
-    "tmax": 22,
-    "rain": 100,
-    "wtype": 6,
+    "tmax": 23,
+    "rain": 98,
+    "wtype": 7,
     "uv": 2.7
    },
    "fair": null
@@ -42,9 +26,9 @@
    "sunrise": "08:03",
    "sunset": "18:03",
    "weather": {
-    "tmin": 16,
-    "tmax": 20,
-    "rain": 71,
+    "tmin": 15,
+    "tmax": 21,
+    "rain": 43,
     "wtype": 7,
     "uv": 1.8
    },
@@ -66,9 +50,9 @@
    "sunrise": "08:03",
    "sunset": "18:04",
    "weather": {
-    "tmin": 17,
-    "tmax": 22,
-    "rain": 86,
+    "tmin": 16,
+    "tmax": 21,
+    "rain": 90,
     "wtype": 7,
     "uv": 2.4
    },
@@ -84,7 +68,7 @@
    "weather": {
     "tmin": 18,
     "tmax": 22,
-    "rain": 43,
+    "rain": 75,
     "wtype": 7,
     "uv": 2.3
    },
@@ -97,7 +81,13 @@
    "bus": "sunday",
    "sunrise": "08:04",
    "sunset": "18:05",
-   "weather": null,
+   "weather": {
+    "tmin": 16,
+    "tmax": 21,
+    "rain": 0,
+    "wtype": 3,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -179,6 +169,16 @@
    "sunset": "18:09",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-29",
+   "type": "weekday",
+   "holiday": null,
+   "bus": null,
+   "sunrise": "08:08",
+   "sunset": "18:09",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
@@ -198,15 +198,6 @@
    "end": "2026-12-23",
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/childbirth-masses-missas-do-parto/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Madeira Camerata Concert | OCM",
-   "venue": "",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/madeira-camerata-concert-ocm/",
    "src": "eventsmadeira.com"
   },
   {
@@ -271,14 +262,23 @@
    "all_day": true,
    "url": "https://cultura.funchal.pt/event/concerto-fim-de-ano-orquestra-classica-da-madeira/",
    "src": "cultura.funchal.pt"
+  },
+  {
+   "title": "Reid’s Palace – Madeiran Gala Dinner | Pre-New Year’s Eve – The Dining Room",
+   "venue": "",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/reids-palace-madeiran-gala-dinner-pre-new-years-eve-the-dining-room/",
+   "src": "eventsmadeira.com"
   }
  ],
  "sea": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "sst": 21,
   "wave": [
-   0.6,
-   0.9
+   0.9,
+   1.0
   ],
   "warnings": []
  },
