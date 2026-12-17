@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-16T11:59+00:00",
+ "stamp": "2026-12-17T06:48+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-16",
-   "type": "weekday",
-   "holiday": null,
-   "bus": "weekday",
-   "sunrise": "08:02",
-   "sunset": "18:03",
-   "weather": {
-    "tmin": 17,
-    "tmax": 23,
-    "rain": 98,
-    "wtype": 7,
-    "uv": 2.7
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-17",
    "type": "weekday",
@@ -27,10 +11,10 @@
    "sunset": "18:03",
    "weather": {
     "tmin": 15,
-    "tmax": 21,
-    "rain": 43,
+    "tmax": 20,
+    "rain": 40,
     "wtype": 7,
-    "uv": 1.8
+    "uv": 1.9
    },
    "fair": {
     "theme": "other",
@@ -50,11 +34,11 @@
    "sunrise": "08:03",
    "sunset": "18:04",
    "weather": {
-    "tmin": 16,
+    "tmin": 17,
     "tmax": 21,
-    "rain": 90,
+    "rain": 98,
     "wtype": 7,
-    "uv": 2.4
+    "uv": 2.2
    },
    "fair": null
   },
@@ -67,10 +51,10 @@
    "sunset": "18:04",
    "weather": {
     "tmin": 18,
-    "tmax": 22,
-    "rain": 75,
+    "tmax": 21,
+    "rain": 82,
     "wtype": 7,
-    "uv": 2.3
+    "uv": 2.5
    },
    "fair": null
   },
@@ -85,8 +69,8 @@
     "tmin": 16,
     "tmax": 21,
     "rain": 0,
-    "wtype": 3,
-    "uv": null
+    "wtype": 2,
+    "uv": 2.1
    },
    "fair": null
   },
@@ -97,7 +81,13 @@
    "bus": null,
    "sunrise": "08:05",
    "sunset": "18:05",
-   "weather": null,
+   "weather": {
+    "tmin": 16,
+    "tmax": 20,
+    "rain": 0,
+    "wtype": 3,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -179,6 +169,16 @@
    "sunset": "18:09",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-30",
+   "type": "weekday",
+   "holiday": null,
+   "bus": null,
+   "sunrise": "08:08",
+   "sunset": "18:10",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
@@ -198,15 +198,6 @@
    "end": "2026-12-23",
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/childbirth-masses-missas-do-parto/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Atlântico String Quartet Concert | OCM",
-   "venue": "",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/atlantico-string-quartet-concert-ocm/",
    "src": "eventsmadeira.com"
   },
   {
@@ -271,14 +262,32 @@
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/reids-palace-madeiran-gala-dinner-pre-new-years-eve-the-dining-room/",
    "src": "eventsmadeira.com"
+  },
+  {
+   "title": "Reid’s Palace – New Year’s Eve Gala Dinner – The Dining Room",
+   "venue": "",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/reids-palace-new-years-eve-gala-dinner-the-dining-room/",
+   "src": "eventsmadeira.com"
+  },
+  {
+   "title": "New Year’s Eve Firework Show",
+   "venue": "",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "all_day": true,
+   "url": "https://eventsmadeira.com/en/event/new-years-eve-firework-show/",
+   "src": "eventsmadeira.com"
   }
  ],
  "sea": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sst": 21,
   "wave": [
-   0.9,
-   1.0
+   0.8,
+   1.1
   ],
   "warnings": []
  },
