@@ -1,31 +1,7 @@
 {
- "stamp": "2026-12-17T06:48+00:00",
+ "stamp": "2026-12-18T06:04+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-17",
-   "type": "weekday",
-   "holiday": null,
-   "bus": "weekday",
-   "sunrise": "08:03",
-   "sunset": "18:03",
-   "weather": {
-    "tmin": 15,
-    "tmax": 20,
-    "rain": 40,
-    "wtype": 7,
-    "uv": 1.9
-   },
-   "fair": {
-    "theme": "other",
-    "pt": "Espírito Natalício – Gastronomia, Moda, Bijuteria e Decoração",
-    "hours": [
-     "09:00",
-     "17:00"
-    ],
-    "url": "https://mercados.funchal.pt/feiras-tematicas-novembro-2026-mercado-dos-lavradores-2/"
-   }
-  },
   {
    "date": "2026-12-18",
    "type": "weekday",
@@ -34,9 +10,9 @@
    "sunrise": "08:03",
    "sunset": "18:04",
    "weather": {
-    "tmin": 17,
+    "tmin": 15,
     "tmax": 21,
-    "rain": 98,
+    "rain": 69,
     "wtype": 7,
     "uv": 2.2
    },
@@ -52,9 +28,9 @@
    "weather": {
     "tmin": 18,
     "tmax": 21,
-    "rain": 82,
+    "rain": 73,
     "wtype": 7,
-    "uv": 2.5
+    "uv": 2.6
    },
    "fair": null
   },
@@ -69,7 +45,7 @@
     "tmin": 16,
     "tmax": 21,
     "rain": 0,
-    "wtype": 2,
+    "wtype": 3,
     "uv": 2.1
    },
    "fair": null
@@ -83,10 +59,10 @@
    "sunset": "18:05",
    "weather": {
     "tmin": 16,
-    "tmax": 20,
+    "tmax": 21,
     "rain": 0,
-    "wtype": 3,
-    "uv": null
+    "wtype": 2,
+    "uv": 2.1
    },
    "fair": null
   },
@@ -97,7 +73,13 @@
    "bus": null,
    "sunrise": "08:05",
    "sunset": "18:05",
-   "weather": null,
+   "weather": {
+    "tmin": 16,
+    "tmax": 20,
+    "rain": 0,
+    "wtype": 3,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -179,6 +161,16 @@
    "sunset": "18:10",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2026-12-31",
+   "type": "weekday",
+   "holiday": null,
+   "bus": "saturday",
+   "sunrise": "08:09",
+   "sunset": "18:11",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
@@ -198,15 +190,6 @@
    "end": "2026-12-23",
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/childbirth-masses-missas-do-parto/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Winter Quartet | OCM",
-   "venue": "",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/winter-quartet-ocm/",
    "src": "eventsmadeira.com"
   },
   {
@@ -280,14 +263,23 @@
    "all_day": true,
    "url": "https://eventsmadeira.com/en/event/new-years-eve-firework-show/",
    "src": "eventsmadeira.com"
+  },
+  {
+   "title": "Concerto Ano Novo 2027",
+   "venue": "Teatro Municipal Baltazar Dias",
+   "start": "2027-01-01T00:00",
+   "end": "2027-01-01T23:59",
+   "all_day": true,
+   "url": "https://cultura.funchal.pt/event/concerto-ano-novo-2027/",
+   "src": "cultura.funchal.pt"
   }
  ],
  "sea": {
-  "date": "2026-12-17",
-  "sst": 21,
+  "date": "2026-12-18",
+  "sst": 20,
   "wave": [
    0.8,
-   1.1
+   0.9
   ],
   "warnings": []
  },
