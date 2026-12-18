@@ -228,6 +228,11 @@ LIST_RE = re.compile(rf"(\d{{1,2}}(?:\s*(?:a|-|–|e|,)\s*\d{{1,2}})*)\s+de\s+({
 PERIOD_RE = re.compile(rf"in[ií]cio\s+(?:no\s+dia\s+)?(\d{{1,2}})\s+de\s+({MON})(?:\s+de\s+(\d{{4}}))?.{{0,120}}?"
                        rf"per[ií]odo\s+(?:m[ií]nimo\s+)?(?:de\s+|previsto\s+de\s+)?(\d{{1,3}})\s+dias", re.I | re.S)
 FROM_RE = re.compile(rf"a\s+partir\s+d[eo]\s+(?:dia\s+)?(\d{{1,2}})\s+de\s+({MON})(?:\s+de\s+(\d{{4}}))?", re.I)
+# The reopening day is not a closure day (18 Dec 2026: "encerrado amanhã, sábado, dia 19 de dezembro, sendo reaberto no
+# domingo, dia 20 de dezembro" was read as closed on 19 and 20). The reopening word up to its own date is left out
+# (never across a closure word).
+REOPEN_DAY_RE = re.compile(rf"\b(?:reabert[oa]s?|reabertura|reabr\w+|reabre(?:m)?)\b(?:(?!encerr)[^.;]){{0,60}}?\d{{1,2}}\s+de\s+(?:{MON})"
+                           rf"(?:\s+de\s+\d{{4}})?", re.I)
 
 
 def _day(d, m, y, today):
@@ -236,6 +241,7 @@ def _day(d, m, y, today):
 
 def closure_ranges(text, today):
     """Portuguese closure dates -> [(first, last)] (last None = until IFCN says otherwise). Empty when none."""
+    text = REOPEN_DAY_RE.sub(" ", text)
     m = PERIOD_RE.search(text)
     if m:
         first = _day(m[1], m[2], m[3], today)
