@@ -11,14 +11,14 @@
   "manual_note": "",
   "weather": {
     "ok": true,
-    "temp_c": 9.7,
-    "humidity": 81,
+    "temp_c": 8.8,
+    "humidity": 28,
     "in_cloud": false,
-    "wind_kmh": 9,
+    "wind_kmh": 4,
     "wind_strong": false
   },
-  "stamp": "2026-12-18 20:11",
-  "date": "2026-12-18",
+  "stamp": "2026-12-19 05:51",
+  "date": "2026-12-19",
   "source": {
     "name": "IFCN",
     "url": "https://ifcn.madeira.gov.pt/pt/?view=article&id=627:percursos-pedestres-avisos&catid=146:avisos",
@@ -33,40 +33,40 @@
     {
       "key": "summit",
       "place": "Pico do Areeiro",
-      "temp": 10,
-      "wind": 9,
+      "temp": 9,
+      "wind": 4,
       "rain": 0.0,
       "in_cloud": false
     },
     {
       "key": "north",
       "place": "Santana",
-      "temp": 15,
+      "temp": 14,
       "wind": null,
-      "rain": 0.0,
+      "rain": 0.8,
       "in_cloud": false
     },
     {
       "key": "west",
       "place": "Rabaçal",
-      "temp": 15,
-      "wind": 5,
+      "temp": 14,
+      "wind": 17,
       "rain": 0.0,
       "in_cloud": true
     },
     {
       "key": "east",
       "place": "São Lourenço",
-      "temp": 18,
-      "wind": 24,
+      "temp": 17,
+      "wind": 27,
       "rain": 0.0,
       "in_cloud": false
     },
     {
       "key": "south",
       "place": "Funchal",
-      "temp": 20,
-      "wind": 1,
+      "temp": 19,
+      "wind": 3,
       "rain": 0.0,
       "in_cloud": false
     }
@@ -79,7 +79,7 @@
       "fee": "10.50",
       "region": "summit",
       "popular": true,
-      "temp": 10,
+      "temp": 9,
       "page": "/pr1/"
     },
     {
@@ -89,7 +89,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 15,
+      "temp": 14,
       "page": "/25-fontes/"
     },
     {
@@ -99,7 +99,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": true,
-      "temp": 10,
+      "temp": 9,
       "page": "/pico-ruivo/"
     },
     {
@@ -110,7 +110,7 @@
       "region": "north",
       "popular": true,
       "closure": {
-        "state": "announced",
+        "state": "closed",
         "ranges": [
           [
             "2026-12-19",
@@ -119,11 +119,11 @@
         ],
         "section": false,
         "text": {
-          "en": "IFCN has announced a closure: 19 December. The PR 9 Levada do Caldeirão Verde hiking trail will be closed tomorrow, Saturday, December 19, and will reopen on Sunday, December 20.",
-          "pt": "O IFCN anunciou um encerramento: 19 de dezembro. O percurso pedestre PR 9 Levada do Caldeirão Verde estará encerrado amanhã, sábado, dia 19 de dezembro, sendo reaberto no domingo, dia 20 de dezembro.",
-          "fr": "L'IFCN a annoncé une fermeture : 19 décembre. Le sentier pédestre PR 9 Levada do Caldeirão Verde sera fermé demain, samedi 19 décembre, et rouvrira le dimanche 20 décembre.",
-          "de": "Das IFCN hat eine Sperrung angekündigt: 19. Dezember. Der Wanderweg PR 9 Levada do Caldeirão Verde ist morgen, Samstag, den 19. Dezember, gesperrt und wird am Sonntag, den 20. Dezember, wieder geöffnet.",
-          "pl": "IFCN zapowiedział zamknięcie: 19 grudnia. Szlak pieszy PR 9 Levada do Caldeirão Verde zostanie zamknięty jutro, w sobotę 19 grudnia, a ponownie otwarty w niedzielę 20 grudnia."
+          "en": "Closed today by an IFCN notice (19 December). The PR 9 Levada do Caldeirão Verde hiking trail will be closed tomorrow, Saturday, December 19, and will reopen on Sunday, December 20.",
+          "pt": "Encerrado hoje por aviso do IFCN (19 de dezembro). O percurso pedestre PR 9 Levada do Caldeirão Verde estará encerrado amanhã, sábado, dia 19 de dezembro, sendo reaberto no domingo, dia 20 de dezembro.",
+          "fr": "Fermé aujourd'hui par un avis de l'IFCN (19 décembre). Le sentier pédestre PR 9 Levada do Caldeirão Verde sera fermé demain, samedi 19 décembre, et rouvrira le dimanche 20 décembre.",
+          "de": "Heute laut IFCN-Hinweis gesperrt (19. Dezember). Der Wanderweg PR 9 Levada do Caldeirão Verde ist morgen, Samstag, den 19. Dezember, gesperrt und wird am Sonntag, den 20. Dezember, wieder geöffnet.",
+          "pl": "Dziś zamknięty zgodnie z komunikatem IFCN (19 grudnia). Szlak pieszy PR 9 Levada do Caldeirão Verde zostanie zamknięty jutro, w sobotę 19 grudnia, a ponownie otwarty w niedzielę 20 grudnia."
         },
         "detail": {
           "pt": "O percurso pedestre PR 9 Levada do Caldeirão Verde estará encerrado amanhã, sábado, dia 19 de dezembro, sendo reaberto no domingo, dia 20 de dezembro.",
@@ -134,8 +134,15 @@
         },
         "source": "https://ifcn.madeira.gov.pt/pt/?view=category&id=146"
       },
-      "temp": 15,
-      "page": "/caldeirao-verde/"
+      "temp": 14,
+      "page": "/caldeirao-verde/",
+      "note": {
+        "en": "Closed today by an IFCN notice (19 December). The PR 9 Levada do Caldeirão Verde hiking trail will be closed tomorrow, Saturday, December 19, and will reopen on Sunday, December 20.",
+        "pt": "Encerrado hoje por aviso do IFCN (19 de dezembro). O percurso pedestre PR 9 Levada do Caldeirão Verde estará encerrado amanhã, sábado, dia 19 de dezembro, sendo reaberto no domingo, dia 20 de dezembro.",
+        "fr": "Fermé aujourd'hui par un avis de l'IFCN (19 décembre). Le sentier pédestre PR 9 Levada do Caldeirão Verde sera fermé demain, samedi 19 décembre, et rouvrira le dimanche 20 décembre.",
+        "de": "Heute laut IFCN-Hinweis gesperrt (19. Dezember). Der Wanderweg PR 9 Levada do Caldeirão Verde ist morgen, Samstag, den 19. Dezember, gesperrt und wird am Sonntag, den 20. Dezember, wieder geöffnet.",
+        "pl": "Dziś zamknięty zgodnie z komunikatem IFCN (19 grudnia). Szlak pieszy PR 9 Levada do Caldeirão Verde zostanie zamknięty jutro, w sobotę 19 grudnia, a ponownie otwarty w niedzielę 20 grudnia."
+      }
     },
     {
       "code": "PR8",
@@ -144,7 +151,7 @@
       "fee": "4.50",
       "region": "east",
       "popular": true,
-      "temp": 18,
+      "temp": 17,
       "page": "/sao-lourenco/"
     },
     {
@@ -154,7 +161,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": true,
-      "temp": 10,
+      "temp": 9,
       "page": "/balcoes/"
     },
     {
@@ -164,7 +171,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 15,
+      "temp": 14,
       "page": "/fanal/"
     },
     {
@@ -174,7 +181,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 9,
       "page": "/levada-do-furado/"
     },
     {
@@ -184,7 +191,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": true,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-do-rei/"
     },
     {
@@ -194,7 +201,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-dos-cedros/"
     },
     {
@@ -204,7 +211,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-da-ilha/"
     },
     {
@@ -214,7 +221,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 9,
       "page": "/vereda-da-encumeada/"
     },
     {
@@ -224,7 +231,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 9,
       "page": "/vereda-do-urzal/"
     },
     {
@@ -234,7 +241,7 @@
       "fee": null,
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 9,
       "page": "/vereda-do-burro/"
     },
     {
@@ -244,7 +251,7 @@
       "fee": null,
       "region": "south",
       "popular": false,
-      "temp": 20,
+      "temp": 19,
       "page": "/caminho-real-do-monte/"
     },
     {
@@ -254,7 +261,7 @@
       "fee": null,
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 9,
       "page": "/levada-do-barreiro/"
     },
     {
@@ -264,7 +271,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-das-funduras/"
     },
     {
@@ -274,7 +281,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-do-risco/"
     },
     {
@@ -284,7 +291,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-do-alecrim/"
     },
     {
@@ -294,7 +301,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-da-lagoa-do-vento/"
     },
     {
@@ -304,7 +311,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-do-moinho/"
     },
     {
@@ -314,7 +321,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 9,
       "page": "/caminho-real-da-encumeada/"
     },
     {
@@ -324,7 +331,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-da-ribeira-da-janela/"
     },
     {
@@ -334,7 +341,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-faja-do-rodrigues/"
     },
     {
@@ -344,7 +351,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/caminho-do-pinaculo-e-folhadal/"
     },
     {
@@ -354,7 +361,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/caminho-real-do-paul-do-mar/"
     },
     {
@@ -364,7 +371,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-do-jardim-do-mar/"
     },
     {
@@ -374,7 +381,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/caminho-do-norte/"
     },
     {
@@ -384,7 +391,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-do-chao-dos-louros/"
     },
     {
@@ -394,7 +401,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/glaciar-de-planalto/"
     },
     {
@@ -404,7 +411,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-do-tunel-do-cavalo/"
     },
     {
@@ -414,7 +421,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-da-rocha-vermelha/"
     },
     {
@@ -424,7 +431,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-do-paul-ii-um-caminho-para-todos/"
     },
     {
@@ -434,7 +441,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-velha-do-rabacal/"
     },
     {
@@ -444,7 +451,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-do-pico-fernandes/"
     },
     {
@@ -454,7 +461,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-da-palha-carga/"
     },
     {
@@ -464,7 +471,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-do-caldeirao-verde-um-caminho-para-todos/",
       "note": {
         "pt": "Um Caminho para todos.",
@@ -541,23 +548,13 @@
       "type": "sea",
       "level": "yellow",
       "start": "2026-12-20T21:00",
-      "end": "2026-12-21T12:00",
+      "end": "2026-12-21T18:00",
       "now": false,
       "gust": null
     }
   ],
   "forecast": {
     "summit": [
-      {
-        "date": "2026-12-18",
-        "type": 7,
-        "rain_prob": 94,
-        "rain_int": 1,
-        "wind_class": 2,
-        "wind_kmh": 23,
-        "tmin": 5,
-        "tmax": 12
-      },
       {
         "date": "2026-12-19",
         "type": 7,
@@ -597,19 +594,19 @@
         "wind_kmh": 22,
         "tmin": 7,
         "tmax": 10
+      },
+      {
+        "date": "2026-12-23",
+        "type": 7,
+        "rain_prob": 75,
+        "rain_int": 1,
+        "wind_class": 2,
+        "wind_kmh": 26,
+        "tmin": 7,
+        "tmax": 12
       }
     ],
     "north": [
-      {
-        "date": "2026-12-18",
-        "type": 7,
-        "rain_prob": 98,
-        "rain_int": 1,
-        "wind_class": 2,
-        "wind_kmh": 20,
-        "tmin": 16,
-        "tmax": 19
-      },
       {
         "date": "2026-12-19",
         "type": 7,
@@ -649,19 +646,19 @@
         "wind_kmh": 12,
         "tmin": 14,
         "tmax": 17
+      },
+      {
+        "date": "2026-12-23",
+        "type": 10,
+        "rain_prob": 82,
+        "rain_int": 1,
+        "wind_class": 2,
+        "wind_kmh": 16,
+        "tmin": 15,
+        "tmax": 18
       }
     ],
     "west": [
-      {
-        "date": "2026-12-18",
-        "type": 7,
-        "rain_prob": 100,
-        "rain_int": 1,
-        "wind_class": 2,
-        "wind_kmh": 22,
-        "tmin": 5,
-        "tmax": 12
-      },
       {
         "date": "2026-12-19",
         "type": 7,
@@ -701,19 +698,19 @@
         "wind_kmh": 19,
         "tmin": 6,
         "tmax": 10
+      },
+      {
+        "date": "2026-12-23",
+        "type": 3,
+        "rain_prob": 60,
+        "rain_int": null,
+        "wind_class": 2,
+        "wind_kmh": 23,
+        "tmin": 6,
+        "tmax": 12
       }
     ],
     "east": [
-      {
-        "date": "2026-12-18",
-        "type": 3,
-        "rain_prob": 49,
-        "rain_int": null,
-        "wind_class": 2,
-        "wind_kmh": 28,
-        "tmin": 17,
-        "tmax": 21
-      },
       {
         "date": "2026-12-19",
         "type": 7,
@@ -753,19 +750,19 @@
         "wind_kmh": 17,
         "tmin": 16,
         "tmax": 19
+      },
+      {
+        "date": "2026-12-23",
+        "type": 10,
+        "rain_prob": 90,
+        "rain_int": 1,
+        "wind_class": 2,
+        "wind_kmh": 17,
+        "tmin": 17,
+        "tmax": 20
       }
     ],
     "south": [
-      {
-        "date": "2026-12-18",
-        "type": 7,
-        "rain_prob": 76,
-        "rain_int": 1,
-        "wind_class": 1,
-        "wind_kmh": 8,
-        "tmin": 17,
-        "tmax": 22
-      },
       {
         "date": "2026-12-19",
         "type": 7,
@@ -805,6 +802,16 @@
         "wind_kmh": 6,
         "tmin": 16,
         "tmax": 20
+      },
+      {
+        "date": "2026-12-23",
+        "type": 3,
+        "rain_prob": 10,
+        "rain_int": null,
+        "wind_class": 1,
+        "wind_kmh": 9,
+        "tmin": 17,
+        "tmax": 22
       }
     ]
   },
