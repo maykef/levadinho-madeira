@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-19T05:51+00:00",
+ "stamp": "2026-12-19T18:50+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
   {
@@ -11,10 +11,10 @@
    "sunset": "18:04",
    "weather": {
     "tmin": 18,
-    "tmax": 21,
-    "rain": 69,
+    "tmax": 22,
+    "rain": 78,
     "wtype": 7,
-    "uv": 2.3
+    "uv": 2.6
    },
    "fair": null
   },
@@ -29,8 +29,8 @@
     "tmin": 16,
     "tmax": 21,
     "rain": 0,
-    "wtype": 3,
-    "uv": 2.2
+    "wtype": 2,
+    "uv": 2.0
    },
    "fair": null
   },
@@ -46,7 +46,7 @@
     "tmax": 21,
     "rain": 0,
     "wtype": 2,
-    "uv": 1.9
+    "uv": 2.1
    },
    "fair": null
   },
@@ -59,10 +59,10 @@
    "sunset": "18:05",
    "weather": {
     "tmin": 16,
-    "tmax": 20,
+    "tmax": 21,
     "rain": 0,
     "wtype": 3,
-    "uv": 1.7
+    "uv": 1.8
    },
    "fair": null
   },
@@ -76,9 +76,9 @@
    "weather": {
     "tmin": 17,
     "tmax": 22,
-    "rain": 10,
+    "rain": 6,
     "wtype": 3,
-    "uv": null
+    "uv": 2.4
    },
    "fair": null
   },
@@ -281,7 +281,14 @@
    0.7,
    0.9
   ],
-  "warnings": []
+  "warnings": [
+   {
+    "type": "Agitação Marítima",
+    "level": "yellow",
+    "start": "2026-12-20T03:00:00",
+    "end": "2026-12-20T21:00:00"
+   }
+  ]
  },
  "lidos": [
   {
