@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-20T05:48+00:00",
+ "stamp": "2026-12-21T06:41+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-20",
-   "type": "sunday",
-   "holiday": null,
-   "bus": "sunday",
-   "sunrise": "08:04",
-   "sunset": "18:05",
-   "weather": {
-    "tmin": 16,
-    "tmax": 21,
-    "rain": 0,
-    "wtype": 2,
-    "uv": 2.0
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-21",
    "type": "weekday",
@@ -29,8 +13,8 @@
     "tmin": 16,
     "tmax": 20,
     "rain": 0,
-    "wtype": 2,
-    "uv": 2.1
+    "wtype": 3,
+    "uv": 2.4
    },
    "fair": null
   },
@@ -43,10 +27,10 @@
    "sunset": "18:05",
    "weather": {
     "tmin": 16,
-    "tmax": 20,
+    "tmax": 21,
     "rain": 0,
     "wtype": 3,
-    "uv": 1.8
+    "uv": 1.9
    },
    "fair": null
   },
@@ -60,9 +44,9 @@
    "weather": {
     "tmin": 17,
     "tmax": 22,
-    "rain": 4,
+    "rain": 0,
     "wtype": 3,
-    "uv": 2.4
+    "uv": 2.6
    },
    "fair": null
   },
@@ -78,7 +62,7 @@
     "tmax": 21,
     "rain": 0,
     "wtype": 3,
-    "uv": null
+    "uv": 2.5
    },
    "fair": null
   },
@@ -89,7 +73,13 @@
    "bus": "sunday",
    "sunrise": "08:07",
    "sunset": "18:07",
-   "weather": null,
+   "weather": {
+    "tmin": 17,
+    "tmax": 22,
+    "rain": 6,
+    "wtype": 2,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -169,6 +159,16 @@
    "bus": "saturday",
    "sunrise": "08:09",
    "sunset": "18:12",
+   "weather": null,
+   "fair": null
+  },
+  {
+   "date": "2027-01-03",
+   "type": "sunday",
+   "holiday": null,
+   "bus": "sunday",
+   "sunrise": "08:09",
+   "sunset": "18:13",
    "weather": null,
    "fair": null
   }
@@ -275,20 +275,13 @@
   }
  ],
  "sea": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "sst": 20,
   "wave": [
-   0.7,
+   0.8,
    0.9
   ],
-  "warnings": [
-   {
-    "type": "Agitação Marítima",
-    "level": "yellow",
-    "start": "2026-12-20T03:00:00",
-    "end": "2026-12-20T21:00:00"
-   }
-  ]
+  "warnings": []
  },
  "lidos": [
   {
