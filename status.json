@@ -39,13 +39,13 @@
   "manual_note": "",
   "weather": {
     "ok": true,
-    "temp_c": 9.2,
-    "humidity": 11,
+    "temp_c": 12.1,
+    "humidity": 12,
     "in_cloud": false,
     "wind_kmh": 23,
     "wind_strong": false
   },
-  "stamp": "2026-12-23 06:47",
+  "stamp": "2026-12-23 11:22",
   "date": "2026-12-23",
   "source": {
     "name": "IFCN",
@@ -61,7 +61,7 @@
     {
       "key": "summit",
       "place": "Pico do Areeiro",
-      "temp": 9,
+      "temp": 12,
       "wind": 23,
       "rain": 0.0,
       "in_cloud": false
@@ -69,7 +69,7 @@
     {
       "key": "north",
       "place": "Santana",
-      "temp": 14,
+      "temp": 15,
       "wind": null,
       "rain": 0.0,
       "in_cloud": false
@@ -77,24 +77,24 @@
     {
       "key": "west",
       "place": "Rabaçal",
-      "temp": 12,
-      "wind": 3,
+      "temp": 13,
+      "wind": 6,
       "rain": 0.0,
       "in_cloud": true
     },
     {
       "key": "east",
       "place": "São Lourenço",
-      "temp": 17,
-      "wind": 19,
+      "temp": 18,
+      "wind": 6,
       "rain": 0.0,
       "in_cloud": false
     },
     {
       "key": "south",
       "place": "Funchal",
-      "temp": 17,
-      "wind": 5,
+      "temp": 20,
+      "wind": 3,
       "rain": 0.0,
       "in_cloud": false
     }
@@ -136,7 +136,7 @@
         },
         "source": "https://ifcn.madeira.gov.pt/pt/?view=category&id=146"
       },
-      "temp": 9,
+      "temp": 12,
       "page": "/pr1/",
       "note": {
         "en": "Closed today by an IFCN notice (23 December and 22 January). Nevertheless, recognizing the importance of tourism-related activities for the regional economy and considering the need to minimize the constraints arising from the closure of the usual routes, the IFCN considers it feasible, on an exceptional and temporary basis, to authorize travel along the following alternative route: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, returning along the same route. This authorization will have a limited duration of one month, from December 23, 2026 to January 22, 2027, and is not renewable. Travel on this alternative route is subject to the issuance of the respective credentials through the Simplifica platform and to full compliance with the conditions and restrictions set out therein.",
@@ -153,7 +153,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 12,
+      "temp": 13,
       "page": "/25-fontes/"
     },
     {
@@ -163,7 +163,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": true,
-      "temp": 9,
+      "temp": 12,
       "page": "/pico-ruivo/"
     },
     {
@@ -173,7 +173,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": true,
-      "temp": 14,
+      "temp": 15,
       "page": "/caldeirao-verde/"
     },
     {
@@ -183,7 +183,7 @@
       "fee": "4.50",
       "region": "east",
       "popular": true,
-      "temp": 17,
+      "temp": 18,
       "page": "/sao-lourenco/"
     },
     {
@@ -193,7 +193,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": true,
-      "temp": 9,
+      "temp": 12,
       "page": "/balcoes/"
     },
     {
@@ -203,7 +203,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 12,
+      "temp": 13,
       "page": "/fanal/"
     },
     {
@@ -213,7 +213,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 9,
+      "temp": 12,
       "page": "/levada-do-furado/"
     },
     {
@@ -223,7 +223,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": true,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-do-rei/"
     },
     {
@@ -233,7 +233,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/levada-dos-cedros/"
     },
     {
@@ -243,7 +243,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-da-ilha/"
     },
     {
@@ -253,7 +253,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 9,
+      "temp": 12,
       "page": "/vereda-da-encumeada/"
     },
     {
@@ -263,7 +263,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 9,
+      "temp": 12,
       "page": "/vereda-do-urzal/"
     },
     {
@@ -273,7 +273,7 @@
       "fee": null,
       "region": "summit",
       "popular": false,
-      "temp": 9,
+      "temp": 12,
       "page": "/vereda-do-burro/"
     },
     {
@@ -283,7 +283,7 @@
       "fee": null,
       "region": "south",
       "popular": false,
-      "temp": 17,
+      "temp": 20,
       "page": "/caminho-real-do-monte/"
     },
     {
@@ -293,7 +293,7 @@
       "fee": null,
       "region": "summit",
       "popular": false,
-      "temp": 9,
+      "temp": 12,
       "page": "/levada-do-barreiro/"
     },
     {
@@ -303,7 +303,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-das-funduras/"
     },
     {
@@ -313,7 +313,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 12,
+      "temp": 13,
       "page": "/levada-do-risco/"
     },
     {
@@ -323,7 +323,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/levada-do-alecrim/"
     },
     {
@@ -333,7 +333,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/vereda-da-lagoa-do-vento/"
     },
     {
@@ -343,7 +343,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/levada-do-moinho/"
     },
     {
@@ -353,7 +353,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 9,
+      "temp": 12,
       "page": "/caminho-real-da-encumeada/"
     },
     {
@@ -363,7 +363,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/vereda-da-ribeira-da-janela/"
     },
     {
@@ -373,7 +373,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/levada-faja-do-rodrigues/"
     },
     {
@@ -383,7 +383,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/caminho-do-pinaculo-e-folhadal/"
     },
     {
@@ -393,7 +393,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/caminho-real-do-paul-do-mar/"
     },
     {
@@ -403,7 +403,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/vereda-do-jardim-do-mar/"
     },
     {
@@ -413,7 +413,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/caminho-do-norte/"
     },
     {
@@ -423,7 +423,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/vereda-do-chao-dos-louros/"
     },
     {
@@ -433,7 +433,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/glaciar-de-planalto/"
     },
     {
@@ -443,7 +443,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/vereda-do-tunel-do-cavalo/"
     },
     {
@@ -453,7 +453,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/levada-da-rocha-vermelha/"
     },
     {
@@ -463,7 +463,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/levada-do-paul-ii-um-caminho-para-todos/"
     },
     {
@@ -473,7 +473,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/levada-velha-do-rabacal/"
     },
     {
@@ -483,7 +483,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/vereda-do-pico-fernandes/"
     },
     {
@@ -493,7 +493,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 12,
+      "temp": 13,
       "page": "/vereda-da-palha-carga/"
     },
     {
@@ -503,7 +503,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-do-caldeirao-verde-um-caminho-para-todos/",
       "note": {
         "pt": "Um Caminho para todos.",
@@ -562,10 +562,10 @@
       {
         "date": "2026-12-23",
         "type": 3,
-        "rain_prob": 18,
+        "rain_prob": 12,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 29,
+        "wind_kmh": 34,
         "tmin": 12,
         "tmax": 18
       },
@@ -575,49 +575,49 @@
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 28,
+        "wind_kmh": 29,
         "tmin": 11,
-        "tmax": 16
+        "tmax": 17
       },
       {
         "date": "2026-12-25",
         "type": 2,
-        "rain_prob": 10,
+        "rain_prob": 2,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 35,
-        "tmin": 9,
-        "tmax": 16
+        "wind_kmh": 36,
+        "tmin": 7,
+        "tmax": 13
       },
       {
         "date": "2026-12-26",
         "type": 2,
-        "rain_prob": 2,
+        "rain_prob": 0,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 30,
+        "wind_kmh": 28,
         "tmin": 8,
         "tmax": 15
       },
       {
         "date": "2026-12-27",
         "type": 3,
-        "rain_prob": 57,
+        "rain_prob": 60,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 32,
-        "tmin": 9,
+        "wind_kmh": 33,
+        "tmin": 8,
         "tmax": 14
       }
     ],
     "north": [
       {
         "date": "2026-12-23",
-        "type": 4,
-        "rain_prob": 39,
-        "rain_int": null,
+        "type": 10,
+        "rain_prob": 49,
+        "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 17,
+        "wind_kmh": 16,
         "tmin": 15,
         "tmax": 18
       },
@@ -627,7 +627,7 @@
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 19,
+        "wind_kmh": 20,
         "tmin": 15,
         "tmax": 19
       },
@@ -637,9 +637,9 @@
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 19,
+        "wind_kmh": 20,
         "tmin": 15,
-        "tmax": 21
+        "tmax": 22
       },
       {
         "date": "2026-12-26",
@@ -647,14 +647,14 @@
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 18,
+        "wind_kmh": 19,
         "tmin": 14,
         "tmax": 20
       },
       {
         "date": "2026-12-27",
         "type": 3,
-        "rain_prob": 43,
+        "rain_prob": 59,
         "rain_int": null,
         "wind_class": 1,
         "wind_kmh": 13,
@@ -665,13 +665,13 @@
     "west": [
       {
         "date": "2026-12-23",
-        "type": 3,
-        "rain_prob": 12,
+        "type": 2,
+        "rain_prob": 6,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 25,
+        "wind_kmh": 27,
         "tmin": 12,
-        "tmax": 18
+        "tmax": 19
       },
       {
         "date": "2026-12-24",
@@ -681,17 +681,17 @@
         "wind_class": 2,
         "wind_kmh": 26,
         "tmin": 10,
-        "tmax": 17
+        "tmax": 18
       },
       {
         "date": "2026-12-25",
         "type": 2,
-        "rain_prob": 6,
+        "rain_prob": 0,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 28,
-        "tmin": 8,
-        "tmax": 16
+        "wind_kmh": 31,
+        "tmin": 6,
+        "tmax": 13
       },
       {
         "date": "2026-12-26",
@@ -699,27 +699,27 @@
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 30,
+        "wind_kmh": 27,
         "tmin": 7,
-        "tmax": 15
+        "tmax": 16
       },
       {
         "date": "2026-12-27",
-        "type": 4,
-        "rain_prob": 39,
+        "type": 3,
+        "rain_prob": 49,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 26,
-        "tmin": 8,
+        "wind_kmh": 27,
+        "tmin": 6,
         "tmax": 14
       }
     ],
     "east": [
       {
         "date": "2026-12-23",
-        "type": 4,
-        "rain_prob": 53,
-        "rain_int": null,
+        "type": 10,
+        "rain_prob": 49,
+        "rain_int": 1,
         "wind_class": 2,
         "wind_kmh": 18,
         "tmin": 17,
@@ -733,7 +733,7 @@
         "wind_class": 2,
         "wind_kmh": 21,
         "tmin": 17,
-        "tmax": 20
+        "tmax": 21
       },
       {
         "date": "2026-12-25",
@@ -741,9 +741,9 @@
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 41,
+        "wind_kmh": 45,
         "tmin": 18,
-        "tmax": 21
+        "tmax": 22
       },
       {
         "date": "2026-12-26",
@@ -751,17 +751,17 @@
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 30,
-        "tmin": 17,
-        "tmax": 20
+        "wind_kmh": 28,
+        "tmin": 18,
+        "tmax": 21
       },
       {
         "date": "2026-12-27",
-        "type": 3,
-        "rain_prob": 47,
-        "rain_int": null,
+        "type": 7,
+        "rain_prob": 69,
+        "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 19,
+        "wind_kmh": 20,
         "tmin": 16,
         "tmax": 19
       }
@@ -769,23 +769,23 @@
     "south": [
       {
         "date": "2026-12-23",
-        "type": 3,
+        "type": 2,
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 1,
-        "wind_kmh": 12,
+        "wind_kmh": 11,
         "tmin": 17,
         "tmax": 22
       },
       {
         "date": "2026-12-24",
-        "type": 3,
+        "type": 2,
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 1,
-        "wind_kmh": 13,
+        "wind_kmh": 14,
         "tmin": 16,
-        "tmax": 21
+        "tmax": 22
       },
       {
         "date": "2026-12-25",
@@ -793,18 +793,18 @@
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 1,
-        "wind_kmh": 6,
-        "tmin": 18,
+        "wind_kmh": 9,
+        "tmin": 17,
         "tmax": 22
       },
       {
         "date": "2026-12-26",
-        "type": 2,
+        "type": 1,
         "rain_prob": 0,
         "rain_int": null,
         "wind_class": 1,
         "wind_kmh": 8,
-        "tmin": 17,
+        "tmin": 16,
         "tmax": 22
       },
       {
@@ -813,9 +813,9 @@
         "rain_prob": 10,
         "rain_int": null,
         "wind_class": 1,
-        "wind_kmh": 8,
-        "tmin": 16,
-        "tmax": 21
+        "wind_kmh": 11,
+        "tmin": 15,
+        "tmax": 22
       }
     ]
   },
