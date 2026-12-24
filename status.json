@@ -35,13 +35,13 @@
   "manual_note": "",
   "weather": {
     "ok": true,
-    "temp_c": 10.4,
-    "humidity": 54,
+    "temp_c": 12.9,
+    "humidity": 49,
     "in_cloud": false,
-    "wind_kmh": 16,
+    "wind_kmh": 19,
     "wind_strong": false
   },
-  "stamp": "2026-12-24 10:11",
+  "stamp": "2026-12-24 11:20",
   "date": "2026-12-24",
   "source": {
     "name": "IFCN",
@@ -57,15 +57,15 @@
     {
       "key": "summit",
       "place": "Pico do Areeiro",
-      "temp": 10,
-      "wind": 16,
+      "temp": 13,
+      "wind": 19,
       "rain": 0.0,
       "in_cloud": false
     },
     {
       "key": "north",
       "place": "Santana",
-      "temp": 14,
+      "temp": 15,
       "wind": null,
       "rain": 0.0,
       "in_cloud": false
@@ -74,7 +74,7 @@
       "key": "west",
       "place": "Rabaçal",
       "temp": 14,
-      "wind": 15,
+      "wind": 2,
       "rain": 0.0,
       "in_cloud": false
     },
@@ -82,7 +82,7 @@
       "key": "east",
       "place": "São Lourenço",
       "temp": 18,
-      "wind": 13,
+      "wind": 15,
       "rain": 0.0,
       "in_cloud": false
     },
@@ -90,7 +90,7 @@
       "key": "south",
       "place": "Funchal",
       "temp": 18,
-      "wind": 8,
+      "wind": 13,
       "rain": 0.0,
       "in_cloud": false
     }
@@ -128,7 +128,7 @@
         },
         "source": "https://ifcn.madeira.gov.pt/pt/?view=category&id=146"
       },
-      "temp": 10,
+      "temp": 13,
       "page": "/pr1/"
     },
     {
@@ -148,7 +148,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": true,
-      "temp": 10,
+      "temp": 13,
       "page": "/pico-ruivo/"
     },
     {
@@ -158,7 +158,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": true,
-      "temp": 14,
+      "temp": 15,
       "page": "/caldeirao-verde/"
     },
     {
@@ -178,7 +178,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": true,
-      "temp": 10,
+      "temp": 13,
       "page": "/balcoes/"
     },
     {
@@ -198,7 +198,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 13,
       "page": "/levada-do-furado/"
     },
     {
@@ -208,7 +208,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": true,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-do-rei/"
     },
     {
@@ -228,7 +228,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-da-ilha/"
     },
     {
@@ -238,7 +238,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 13,
       "page": "/vereda-da-encumeada/"
     },
     {
@@ -248,7 +248,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 13,
       "page": "/vereda-do-urzal/"
     },
     {
@@ -258,7 +258,7 @@
       "fee": null,
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 13,
       "page": "/vereda-do-burro/"
     },
     {
@@ -278,7 +278,7 @@
       "fee": null,
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 13,
       "page": "/levada-do-barreiro/"
     },
     {
@@ -288,7 +288,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/vereda-das-funduras/"
     },
     {
@@ -338,7 +338,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 10,
+      "temp": 13,
       "page": "/caminho-real-da-encumeada/"
     },
     {
@@ -488,7 +488,7 @@
       "fee": "4.50",
       "region": "north",
       "popular": false,
-      "temp": 14,
+      "temp": 15,
       "page": "/levada-do-caldeirao-verde-um-caminho-para-todos/",
       "note": {
         "pt": "Um Caminho para todos.",
