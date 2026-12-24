@@ -35,13 +35,13 @@
   "manual_note": "",
   "weather": {
     "ok": true,
-    "temp_c": 9.7,
-    "humidity": 56,
+    "temp_c": 10.4,
+    "humidity": 54,
     "in_cloud": false,
-    "wind_kmh": 17,
+    "wind_kmh": 16,
     "wind_strong": false
   },
-  "stamp": "2026-12-24 09:00",
+  "stamp": "2026-12-24 10:11",
   "date": "2026-12-24",
   "source": {
     "name": "IFCN",
@@ -58,7 +58,7 @@
       "key": "summit",
       "place": "Pico do Areeiro",
       "temp": 10,
-      "wind": 17,
+      "wind": 16,
       "rain": 0.0,
       "in_cloud": false
     },
@@ -73,8 +73,8 @@
     {
       "key": "west",
       "place": "Rabaçal",
-      "temp": 15,
-      "wind": 6,
+      "temp": 14,
+      "wind": 15,
       "rain": 0.0,
       "in_cloud": false
     },
@@ -82,7 +82,7 @@
       "key": "east",
       "place": "São Lourenço",
       "temp": 18,
-      "wind": 12,
+      "wind": 13,
       "rain": 0.0,
       "in_cloud": false
     },
@@ -90,7 +90,7 @@
       "key": "south",
       "place": "Funchal",
       "temp": 18,
-      "wind": 2,
+      "wind": 8,
       "rain": 0.0,
       "in_cloud": false
     }
@@ -138,7 +138,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 15,
+      "temp": 14,
       "page": "/25-fontes/"
     },
     {
@@ -188,7 +188,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 15,
+      "temp": 14,
       "page": "/fanal/"
     },
     {
@@ -218,7 +218,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-dos-cedros/"
     },
     {
@@ -298,7 +298,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": true,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-do-risco/"
     },
     {
@@ -308,7 +308,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-do-alecrim/"
     },
     {
@@ -318,7 +318,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-da-lagoa-do-vento/"
     },
     {
@@ -328,7 +328,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-do-moinho/"
     },
     {
@@ -348,7 +348,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-da-ribeira-da-janela/"
     },
     {
@@ -358,7 +358,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-faja-do-rodrigues/"
     },
     {
@@ -368,7 +368,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/caminho-do-pinaculo-e-folhadal/"
     },
     {
@@ -378,7 +378,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/caminho-real-do-paul-do-mar/"
     },
     {
@@ -388,7 +388,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-do-jardim-do-mar/"
     },
     {
@@ -398,7 +398,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/caminho-do-norte/"
     },
     {
@@ -408,7 +408,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-do-chao-dos-louros/"
     },
     {
@@ -418,7 +418,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/glaciar-de-planalto/"
     },
     {
@@ -428,7 +428,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-do-tunel-do-cavalo/"
     },
     {
@@ -438,7 +438,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-da-rocha-vermelha/"
     },
     {
@@ -448,7 +448,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-do-paul-ii-um-caminho-para-todos/"
     },
     {
@@ -458,7 +458,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/levada-velha-do-rabacal/"
     },
     {
@@ -468,7 +468,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-do-pico-fernandes/"
     },
     {
@@ -478,7 +478,7 @@
       "fee": "4.50",
       "region": "west",
       "popular": false,
-      "temp": 15,
+      "temp": 14,
       "page": "/vereda-da-palha-carga/"
     },
     {
