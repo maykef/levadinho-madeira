@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-23T21:50+00:00",
+ "stamp": "2026-12-24T06:56+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-23",
-   "type": "weekday",
-   "holiday": null,
-   "bus": null,
-   "sunrise": "08:06",
-   "sunset": "18:06",
-   "weather": {
-    "tmin": 17,
-    "tmax": 22,
-    "rain": 0,
-    "wtype": 2,
-    "uv": 2.0
-   },
-   "fair": null
-  },
   {
    "date": "2026-12-24",
    "type": "weekday",
@@ -89,7 +73,13 @@
    "bus": null,
    "sunrise": "08:08",
    "sunset": "18:09",
-   "weather": null,
+   "weather": {
+    "tmin": 16,
+    "tmax": 20,
+    "rain": 60,
+    "wtype": 3,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -171,27 +161,19 @@
    "sunset": "18:14",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2027-01-06",
+   "type": "weekday",
+   "holiday": null,
+   "bus": "weekday",
+   "sunrise": "08:10",
+   "sunset": "18:15",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
-  {
-   "title": "Christmas Traditional Nights",
-   "venue": "",
-   "start": "2026-12-09",
-   "end": "2026-12-23",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/christmas-traditional-nights/",
-   "src": "eventsmadeira.com"
-  },
-  {
-   "title": "Childbirth Masses (Missas do Parto)",
-   "venue": "",
-   "start": "2026-12-15",
-   "end": "2026-12-23",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/childbirth-masses-missas-do-parto/",
-   "src": "eventsmadeira.com"
-  },
   {
    "title": "Reid’s Palace – Festive Christmas Dinner at The Dining Room",
    "venue": "",
@@ -275,11 +257,11 @@
   }
  ],
  "sea": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "sst": 20,
   "wave": [
-   0.6,
-   1.0
+   1.0,
+   1.7
   ],
   "warnings": []
  },

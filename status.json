@@ -1,19 +1,15 @@
 {
-  "status": "CLOSED",
+  "status": "OPEN",
   "note": {
-    "en": "Closed today by an IFCN notice (23 December and 22 January). Nevertheless, recognizing the importance of tourism-related activities for the regional economy and considering the need to minimize the constraints arising from the closure of the usual routes, the IFCN considers it feasible, on an exceptional and temporary basis, to authorize travel along the following alternative route: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, returning along the same route. This authorization will have a limited duration of one month, from December 23, 2026 to January 22, 2027, and is not renewable. Travel on this alternative route is subject to the issuance of the respective credentials through the Simplifica platform and to full compliance with the conditions and restrictions set out therein.",
-    "pt": "Encerrado hoje por aviso do IFCN (23 de dezembro e 22 de janeiro). Não obstante, reconhecendo a importância da atividade de animação turística para a economia regional e atendendo à necessidade de minimizar os constrangimentos decorrentes do encerramento dos percursos habituais, o IFCN considera viável, a título excecional e temporário, autorizar a circulação no seguinte itinerário alternativo: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, com regresso pelo mesmo trajeto. Esta autorização terá uma duração limitada de um mês, entre 23 de dezembro de 2026 e 22 de janeiro de 2027, não sendo renovável. A circulação neste itinerário alternativo fica condicionada à emissão das respetivas credenciais através da plataforma Simplifica e ao cumprimento integral das condições e restrições nelas estabelecidas.",
-    "fr": "Fermé aujourd'hui par un avis de l'IFCN (23 décembre et 22 janvier). Cependant, conscient de l’importance de l’activité d’animation touristique pour l’économie régionale et compte tenu de la nécessité de minimiser les contraintes liées à la fermeture des sentiers habituels, l’IFCN estime qu’il est possible, à titre exceptionnel et temporaire, d’autoriser la circulation sur l’itinéraire alternatif suivant : Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, avec retour par le même itinéraire. Cette autorisation aura une durée limitée d’un mois, du 23 décembre 2026 au 22 janvier 2027, et ne sera pas renouvelable. La circulation sur cet itinéraire alternatif est subordonnée à la délivrance des titres d’accès correspondants via la plateforme Simplifica et au respect intégral des conditions et restrictions qui y sont établies.",
-    "de": "Heute laut IFCN-Hinweis gesperrt (23. Dezember und 22. Januar). In Anbetracht der Bedeutung der touristischen Aktivitäten für die regionale Wirtschaft und der Notwendigkeit, die durch die Schließung der üblichen Routen entstehenden Einschränkungen so gering wie möglich zu halten, hält es das IFCN jedoch für möglich, ausnahmsweise und vorübergehend die Begehung der folgenden alternativen Route zu genehmigen: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, mit Rückkehr auf demselben Weg. Diese Genehmigung hat eine befristete Gültigkeit von einem Monat, vom 23. Dezember 2026 bis zum 22. Januar 2027, und kann nicht verlängert werden. Die Befahrung dieser alternativen Strecke ist an die Ausstellung der entsprechenden Berechtigungen über die Plattform Simplifica und an die vollständige Einhaltung der darin festgelegten Bedingungen und Einschränkungen gebunden.",
-    "pl": "Dziś zamknięty zgodnie z komunikatem IFCN (23 grudnia i 22 stycznia). Niemniej jednak, uznając znaczenie działalności związanej z animacją turystyczną dla gospodarki regionalnej oraz mając na uwadze potrzebę zminimalizowania utrudnień wynikających z zamknięcia zwykłych tras, IFCN uważa za wykonalne, w drodze wyjątku i tymczasowo, zezwolenie na poruszanie się następującą trasą alternatywną: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, z powrotem tą samą trasą. Niniejsze zezwolenie będzie obowiązywało przez ograniczony okres jednego miesiąca, od 23 grudnia 2026 r. do 22 stycznia 2027 r., i nie będzie podlegało przedłużeniu. Poruszanie się po tej trasie alternatywnej jest uzależnione od uzyskania odpowiednich uprawnień za pośrednictwem platformy Simplifica oraz od pełnego przestrzegania określonych w nich warunków i ograniczeń."
+    "pt": "",
+    "en": "",
+    "fr": "",
+    "de": "",
+    "pl": ""
   },
   "closure": {
-    "state": "closed",
+    "state": "announced",
     "ranges": [
-      [
-        "2026-12-23",
-        "2026-12-23"
-      ],
       [
         "2027-01-22",
         "2027-01-22"
@@ -21,11 +17,11 @@
     ],
     "section": false,
     "text": {
-      "en": "Closed today by an IFCN notice (23 December and 22 January). Nevertheless, recognizing the importance of tourism-related activities for the regional economy and considering the need to minimize the constraints arising from the closure of the usual routes, the IFCN considers it feasible, on an exceptional and temporary basis, to authorize travel along the following alternative route: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, returning along the same route. This authorization will have a limited duration of one month, from December 23, 2026 to January 22, 2027, and is not renewable. Travel on this alternative route is subject to the issuance of the respective credentials through the Simplifica platform and to full compliance with the conditions and restrictions set out therein.",
-      "pt": "Encerrado hoje por aviso do IFCN (23 de dezembro e 22 de janeiro). Não obstante, reconhecendo a importância da atividade de animação turística para a economia regional e atendendo à necessidade de minimizar os constrangimentos decorrentes do encerramento dos percursos habituais, o IFCN considera viável, a título excecional e temporário, autorizar a circulação no seguinte itinerário alternativo: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, com regresso pelo mesmo trajeto. Esta autorização terá uma duração limitada de um mês, entre 23 de dezembro de 2026 e 22 de janeiro de 2027, não sendo renovável. A circulação neste itinerário alternativo fica condicionada à emissão das respetivas credenciais através da plataforma Simplifica e ao cumprimento integral das condições e restrições nelas estabelecidas.",
-      "fr": "Fermé aujourd'hui par un avis de l'IFCN (23 décembre et 22 janvier). Cependant, conscient de l’importance de l’activité d’animation touristique pour l’économie régionale et compte tenu de la nécessité de minimiser les contraintes liées à la fermeture des sentiers habituels, l’IFCN estime qu’il est possible, à titre exceptionnel et temporaire, d’autoriser la circulation sur l’itinéraire alternatif suivant : Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, avec retour par le même itinéraire. Cette autorisation aura une durée limitée d’un mois, du 23 décembre 2026 au 22 janvier 2027, et ne sera pas renouvelable. La circulation sur cet itinéraire alternatif est subordonnée à la délivrance des titres d’accès correspondants via la plateforme Simplifica et au respect intégral des conditions et restrictions qui y sont établies.",
-      "de": "Heute laut IFCN-Hinweis gesperrt (23. Dezember und 22. Januar). In Anbetracht der Bedeutung der touristischen Aktivitäten für die regionale Wirtschaft und der Notwendigkeit, die durch die Schließung der üblichen Routen entstehenden Einschränkungen so gering wie möglich zu halten, hält es das IFCN jedoch für möglich, ausnahmsweise und vorübergehend die Begehung der folgenden alternativen Route zu genehmigen: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, mit Rückkehr auf demselben Weg. Diese Genehmigung hat eine befristete Gültigkeit von einem Monat, vom 23. Dezember 2026 bis zum 22. Januar 2027, und kann nicht verlängert werden. Die Befahrung dieser alternativen Strecke ist an die Ausstellung der entsprechenden Berechtigungen über die Plattform Simplifica und an die vollständige Einhaltung der darin festgelegten Bedingungen und Einschränkungen gebunden.",
-      "pl": "Dziś zamknięty zgodnie z komunikatem IFCN (23 grudnia i 22 stycznia). Niemniej jednak, uznając znaczenie działalności związanej z animacją turystyczną dla gospodarki regionalnej oraz mając na uwadze potrzebę zminimalizowania utrudnień wynikających z zamknięcia zwykłych tras, IFCN uważa za wykonalne, w drodze wyjątku i tymczasowo, zezwolenie na poruszanie się następującą trasą alternatywną: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, z powrotem tą samą trasą. Niniejsze zezwolenie będzie obowiązywało przez ograniczony okres jednego miesiąca, od 23 grudnia 2026 r. do 22 stycznia 2027 r., i nie będzie podlegało przedłużeniu. Poruszanie się po tej trasie alternatywnej jest uzależnione od uzyskania odpowiednich uprawnień za pośrednictwem platformy Simplifica oraz od pełnego przestrzegania określonych w nich warunków i ograniczeń."
+      "en": "IFCN has announced a closure: 22 January. Nevertheless, recognizing the importance of tourism-related activities for the regional economy and considering the need to minimize the constraints arising from the closure of the usual routes, the IFCN considers it feasible, on an exceptional and temporary basis, to authorize travel along the following alternative route: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, returning along the same route. This authorization will have a limited duration of one month, from December 23, 2026 to January 22, 2027, and is not renewable. Travel on this alternative route is subject to the issuance of the respective credentials through the Simplifica platform and to full compliance with the conditions and restrictions set out therein.",
+      "pt": "O IFCN anunciou um encerramento: 22 de janeiro. Não obstante, reconhecendo a importância da atividade de animação turística para a economia regional e atendendo à necessidade de minimizar os constrangimentos decorrentes do encerramento dos percursos habituais, o IFCN considera viável, a título excecional e temporário, autorizar a circulação no seguinte itinerário alternativo: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, com regresso pelo mesmo trajeto. Esta autorização terá uma duração limitada de um mês, entre 23 de dezembro de 2026 e 22 de janeiro de 2027, não sendo renovável. A circulação neste itinerário alternativo fica condicionada à emissão das respetivas credenciais através da plataforma Simplifica e ao cumprimento integral das condições e restrições nelas estabelecidas.",
+      "fr": "L'IFCN a annoncé une fermeture : 22 janvier. Cependant, conscient de l’importance de l’activité d’animation touristique pour l’économie régionale et compte tenu de la nécessité de minimiser les contraintes liées à la fermeture des sentiers habituels, l’IFCN estime qu’il est possible, à titre exceptionnel et temporaire, d’autoriser la circulation sur l’itinéraire alternatif suivant : Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, avec retour par le même itinéraire. Cette autorisation aura une durée limitée d’un mois, du 23 décembre 2026 au 22 janvier 2027, et ne sera pas renouvelable. La circulation sur cet itinéraire alternatif est subordonnée à la délivrance des titres d’accès correspondants via la plateforme Simplifica et au respect intégral des conditions et restrictions qui y sont établies.",
+      "de": "Das IFCN hat eine Sperrung angekündigt: 22. Januar. In Anbetracht der Bedeutung der touristischen Aktivitäten für die regionale Wirtschaft und der Notwendigkeit, die durch die Schließung der üblichen Routen entstehenden Einschränkungen so gering wie möglich zu halten, hält es das IFCN jedoch für möglich, ausnahmsweise und vorübergehend die Begehung der folgenden alternativen Route zu genehmigen: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, mit Rückkehr auf demselben Weg. Diese Genehmigung hat eine befristete Gültigkeit von einem Monat, vom 23. Dezember 2026 bis zum 22. Januar 2027, und kann nicht verlängert werden. Die Befahrung dieser alternativen Strecke ist an die Ausstellung der entsprechenden Berechtigungen über die Plattform Simplifica und an die vollständige Einhaltung der darin festgelegten Bedingungen und Einschränkungen gebunden.",
+      "pl": "IFCN zapowiedział zamknięcie: 22 stycznia. Niemniej jednak, uznając znaczenie działalności związanej z animacją turystyczną dla gospodarki regionalnej oraz mając na uwadze potrzebę zminimalizowania utrudnień wynikających z zamknięcia zwykłych tras, IFCN uważa za wykonalne, w drodze wyjątku i tymczasowo, zezwolenie na poruszanie się następującą trasą alternatywną: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, z powrotem tą samą trasą. Niniejsze zezwolenie będzie obowiązywało przez ograniczony okres jednego miesiąca, od 23 grudnia 2026 r. do 22 stycznia 2027 r., i nie będzie podlegało przedłużeniu. Poruszanie się po tej trasie alternatywnej jest uzależnione od uzyskania odpowiednich uprawnień za pośrednictwem platformy Simplifica oraz od pełnego przestrzegania określonych w nich warunków i ograniczeń."
     },
     "detail": {
       "pt": "Não obstante, reconhecendo a importância da atividade de animação turística para a economia regional e atendendo à necessidade de minimizar os constrangimentos decorrentes do encerramento dos percursos habituais, o IFCN considera viável, a título excecional e temporário, autorizar a circulação no seguinte itinerário alternativo: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, com regresso pelo mesmo trajeto. Esta autorização terá uma duração limitada de um mês, entre 23 de dezembro de 2026 e 22 de janeiro de 2027, não sendo renovável. A circulação neste itinerário alternativo fica condicionada à emissão das respetivas credenciais através da plataforma Simplifica e ao cumprimento integral das condições e restrições nelas estabelecidas.",
@@ -39,14 +35,14 @@
   "manual_note": "",
   "weather": {
     "ok": true,
-    "temp_c": 10.2,
-    "humidity": 41,
+    "temp_c": 9.5,
+    "humidity": 58,
     "in_cloud": false,
-    "wind_kmh": 27,
+    "wind_kmh": 19,
     "wind_strong": false
   },
-  "stamp": "2026-12-23 21:50",
-  "date": "2026-12-23",
+  "stamp": "2026-12-24 06:56",
+  "date": "2026-12-24",
   "source": {
     "name": "IFCN",
     "url": "https://ifcn.madeira.gov.pt/pt/?view=article&id=627:percursos-pedestres-avisos&catid=146:avisos",
@@ -62,7 +58,7 @@
       "key": "summit",
       "place": "Pico do Areeiro",
       "temp": 10,
-      "wind": 27,
+      "wind": 19,
       "rain": 0.0,
       "in_cloud": false
     },
@@ -78,23 +74,23 @@
       "key": "west",
       "place": "Rabaçal",
       "temp": 13,
-      "wind": 5,
+      "wind": 13,
       "rain": 0.0,
-      "in_cloud": true
+      "in_cloud": false
     },
     {
       "key": "east",
       "place": "São Lourenço",
-      "temp": 18,
-      "wind": 9,
+      "temp": 17,
+      "wind": 12,
       "rain": 0.0,
       "in_cloud": false
     },
     {
       "key": "south",
       "place": "Funchal",
-      "temp": 18,
-      "wind": 1,
+      "temp": 17,
+      "wind": 2,
       "rain": 0.0,
       "in_cloud": false
     }
@@ -103,17 +99,13 @@
     {
       "code": "PR1",
       "name": "Vereda do Areeiro",
-      "status": "CLOSED",
+      "status": "OPEN",
       "fee": "10.50",
       "region": "summit",
       "popular": true,
       "closure": {
-        "state": "closed",
+        "state": "announced",
         "ranges": [
-          [
-            "2026-12-23",
-            "2026-12-23"
-          ],
           [
             "2027-01-22",
             "2027-01-22"
@@ -121,11 +113,11 @@
         ],
         "section": false,
         "text": {
-          "en": "Closed today by an IFCN notice (23 December and 22 January). Nevertheless, recognizing the importance of tourism-related activities for the regional economy and considering the need to minimize the constraints arising from the closure of the usual routes, the IFCN considers it feasible, on an exceptional and temporary basis, to authorize travel along the following alternative route: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, returning along the same route. This authorization will have a limited duration of one month, from December 23, 2026 to January 22, 2027, and is not renewable. Travel on this alternative route is subject to the issuance of the respective credentials through the Simplifica platform and to full compliance with the conditions and restrictions set out therein.",
-          "pt": "Encerrado hoje por aviso do IFCN (23 de dezembro e 22 de janeiro). Não obstante, reconhecendo a importância da atividade de animação turística para a economia regional e atendendo à necessidade de minimizar os constrangimentos decorrentes do encerramento dos percursos habituais, o IFCN considera viável, a título excecional e temporário, autorizar a circulação no seguinte itinerário alternativo: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, com regresso pelo mesmo trajeto. Esta autorização terá uma duração limitada de um mês, entre 23 de dezembro de 2026 e 22 de janeiro de 2027, não sendo renovável. A circulação neste itinerário alternativo fica condicionada à emissão das respetivas credenciais através da plataforma Simplifica e ao cumprimento integral das condições e restrições nelas estabelecidas.",
-          "fr": "Fermé aujourd'hui par un avis de l'IFCN (23 décembre et 22 janvier). Cependant, conscient de l’importance de l’activité d’animation touristique pour l’économie régionale et compte tenu de la nécessité de minimiser les contraintes liées à la fermeture des sentiers habituels, l’IFCN estime qu’il est possible, à titre exceptionnel et temporaire, d’autoriser la circulation sur l’itinéraire alternatif suivant : Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, avec retour par le même itinéraire. Cette autorisation aura une durée limitée d’un mois, du 23 décembre 2026 au 22 janvier 2027, et ne sera pas renouvelable. La circulation sur cet itinéraire alternatif est subordonnée à la délivrance des titres d’accès correspondants via la plateforme Simplifica et au respect intégral des conditions et restrictions qui y sont établies.",
-          "de": "Heute laut IFCN-Hinweis gesperrt (23. Dezember und 22. Januar). In Anbetracht der Bedeutung der touristischen Aktivitäten für die regionale Wirtschaft und der Notwendigkeit, die durch die Schließung der üblichen Routen entstehenden Einschränkungen so gering wie möglich zu halten, hält es das IFCN jedoch für möglich, ausnahmsweise und vorübergehend die Begehung der folgenden alternativen Route zu genehmigen: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, mit Rückkehr auf demselben Weg. Diese Genehmigung hat eine befristete Gültigkeit von einem Monat, vom 23. Dezember 2026 bis zum 22. Januar 2027, und kann nicht verlängert werden. Die Befahrung dieser alternativen Strecke ist an die Ausstellung der entsprechenden Berechtigungen über die Plattform Simplifica und an die vollständige Einhaltung der darin festgelegten Bedingungen und Einschränkungen gebunden.",
-          "pl": "Dziś zamknięty zgodnie z komunikatem IFCN (23 grudnia i 22 stycznia). Niemniej jednak, uznając znaczenie działalności związanej z animacją turystyczną dla gospodarki regionalnej oraz mając na uwadze potrzebę zminimalizowania utrudnień wynikających z zamknięcia zwykłych tras, IFCN uważa za wykonalne, w drodze wyjątku i tymczasowo, zezwolenie na poruszanie się następującą trasą alternatywną: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, z powrotem tą samą trasą. Niniejsze zezwolenie będzie obowiązywało przez ograniczony okres jednego miesiąca, od 23 grudnia 2026 r. do 22 stycznia 2027 r., i nie będzie podlegało przedłużeniu. Poruszanie się po tej trasie alternatywnej jest uzależnione od uzyskania odpowiednich uprawnień za pośrednictwem platformy Simplifica oraz od pełnego przestrzegania określonych w nich warunków i ograniczeń."
+          "en": "IFCN has announced a closure: 22 January. Nevertheless, recognizing the importance of tourism-related activities for the regional economy and considering the need to minimize the constraints arising from the closure of the usual routes, the IFCN considers it feasible, on an exceptional and temporary basis, to authorize travel along the following alternative route: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, returning along the same route. This authorization will have a limited duration of one month, from December 23, 2026 to January 22, 2027, and is not renewable. Travel on this alternative route is subject to the issuance of the respective credentials through the Simplifica platform and to full compliance with the conditions and restrictions set out therein.",
+          "pt": "O IFCN anunciou um encerramento: 22 de janeiro. Não obstante, reconhecendo a importância da atividade de animação turística para a economia regional e atendendo à necessidade de minimizar os constrangimentos decorrentes do encerramento dos percursos habituais, o IFCN considera viável, a título excecional e temporário, autorizar a circulação no seguinte itinerário alternativo: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, com regresso pelo mesmo trajeto. Esta autorização terá uma duração limitada de um mês, entre 23 de dezembro de 2026 e 22 de janeiro de 2027, não sendo renovável. A circulação neste itinerário alternativo fica condicionada à emissão das respetivas credenciais através da plataforma Simplifica e ao cumprimento integral das condições e restrições nelas estabelecidas.",
+          "fr": "L'IFCN a annoncé une fermeture : 22 janvier. Cependant, conscient de l’importance de l’activité d’animation touristique pour l’économie régionale et compte tenu de la nécessité de minimiser les contraintes liées à la fermeture des sentiers habituels, l’IFCN estime qu’il est possible, à titre exceptionnel et temporaire, d’autoriser la circulation sur l’itinéraire alternatif suivant : Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, avec retour par le même itinéraire. Cette autorisation aura une durée limitée d’un mois, du 23 décembre 2026 au 22 janvier 2027, et ne sera pas renouvelable. La circulation sur cet itinéraire alternatif est subordonnée à la délivrance des titres d’accès correspondants via la plateforme Simplifica et au respect intégral des conditions et restrictions qui y sont établies.",
+          "de": "Das IFCN hat eine Sperrung angekündigt: 22. Januar. In Anbetracht der Bedeutung der touristischen Aktivitäten für die regionale Wirtschaft und der Notwendigkeit, die durch die Schließung der üblichen Routen entstehenden Einschränkungen so gering wie möglich zu halten, hält es das IFCN jedoch für möglich, ausnahmsweise und vorübergehend die Begehung der folgenden alternativen Route zu genehmigen: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, mit Rückkehr auf demselben Weg. Diese Genehmigung hat eine befristete Gültigkeit von einem Monat, vom 23. Dezember 2026 bis zum 22. Januar 2027, und kann nicht verlängert werden. Die Befahrung dieser alternativen Strecke ist an die Ausstellung der entsprechenden Berechtigungen über die Plattform Simplifica und an die vollständige Einhaltung der darin festgelegten Bedingungen und Einschränkungen gebunden.",
+          "pl": "IFCN zapowiedział zamknięcie: 22 stycznia. Niemniej jednak, uznając znaczenie działalności związanej z animacją turystyczną dla gospodarki regionalnej oraz mając na uwadze potrzebę zminimalizowania utrudnień wynikających z zamknięcia zwykłych tras, IFCN uważa za wykonalne, w drodze wyjątku i tymczasowo, zezwolenie na poruszanie się następującą trasą alternatywną: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, z powrotem tą samą trasą. Niniejsze zezwolenie będzie obowiązywało przez ograniczony okres jednego miesiąca, od 23 grudnia 2026 r. do 22 stycznia 2027 r., i nie będzie podlegało przedłużeniu. Poruszanie się po tej trasie alternatywnej jest uzależnione od uzyskania odpowiednich uprawnień za pośrednictwem platformy Simplifica oraz od pełnego przestrzegania określonych w nich warunków i ograniczeń."
         },
         "detail": {
           "pt": "Não obstante, reconhecendo a importância da atividade de animação turística para a economia regional e atendendo à necessidade de minimizar os constrangimentos decorrentes do encerramento dos percursos habituais, o IFCN considera viável, a título excecional e temporário, autorizar a circulação no seguinte itinerário alternativo: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, com regresso pelo mesmo trajeto. Esta autorização terá uma duração limitada de um mês, entre 23 de dezembro de 2026 e 22 de janeiro de 2027, não sendo renovável. A circulação neste itinerário alternativo fica condicionada à emissão das respetivas credenciais através da plataforma Simplifica e ao cumprimento integral das condições e restrições nelas estabelecidas.",
@@ -137,14 +129,7 @@
         "source": "https://ifcn.madeira.gov.pt/pt/?view=category&id=146"
       },
       "temp": 10,
-      "page": "/pr1/",
-      "note": {
-        "en": "Closed today by an IFCN notice (23 December and 22 January). Nevertheless, recognizing the importance of tourism-related activities for the regional economy and considering the need to minimize the constraints arising from the closure of the usual routes, the IFCN considers it feasible, on an exceptional and temporary basis, to authorize travel along the following alternative route: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, returning along the same route. This authorization will have a limited duration of one month, from December 23, 2026 to January 22, 2027, and is not renewable. Travel on this alternative route is subject to the issuance of the respective credentials through the Simplifica platform and to full compliance with the conditions and restrictions set out therein.",
-        "pt": "Encerrado hoje por aviso do IFCN (23 de dezembro e 22 de janeiro). Não obstante, reconhecendo a importância da atividade de animação turística para a economia regional e atendendo à necessidade de minimizar os constrangimentos decorrentes do encerramento dos percursos habituais, o IFCN considera viável, a título excecional e temporário, autorizar a circulação no seguinte itinerário alternativo: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, com regresso pelo mesmo trajeto. Esta autorização terá uma duração limitada de um mês, entre 23 de dezembro de 2026 e 22 de janeiro de 2027, não sendo renovável. A circulação neste itinerário alternativo fica condicionada à emissão das respetivas credenciais através da plataforma Simplifica e ao cumprimento integral das condições e restrições nelas estabelecidas.",
-        "fr": "Fermé aujourd'hui par un avis de l'IFCN (23 décembre et 22 janvier). Cependant, conscient de l’importance de l’activité d’animation touristique pour l’économie régionale et compte tenu de la nécessité de minimiser les contraintes liées à la fermeture des sentiers habituels, l’IFCN estime qu’il est possible, à titre exceptionnel et temporaire, d’autoriser la circulation sur l’itinéraire alternatif suivant : Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, avec retour par le même itinéraire. Cette autorisation aura une durée limitée d’un mois, du 23 décembre 2026 au 22 janvier 2027, et ne sera pas renouvelable. La circulation sur cet itinéraire alternatif est subordonnée à la délivrance des titres d’accès correspondants via la plateforme Simplifica et au respect intégral des conditions et restrictions qui y sont établies.",
-        "de": "Heute laut IFCN-Hinweis gesperrt (23. Dezember und 22. Januar). In Anbetracht der Bedeutung der touristischen Aktivitäten für die regionale Wirtschaft und der Notwendigkeit, die durch die Schließung der üblichen Routen entstehenden Einschränkungen so gering wie möglich zu halten, hält es das IFCN jedoch für möglich, ausnahmsweise und vorübergehend die Begehung der folgenden alternativen Route zu genehmigen: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, mit Rückkehr auf demselben Weg. Diese Genehmigung hat eine befristete Gültigkeit von einem Monat, vom 23. Dezember 2026 bis zum 22. Januar 2027, und kann nicht verlängert werden. Die Befahrung dieser alternativen Strecke ist an die Ausstellung der entsprechenden Berechtigungen über die Plattform Simplifica und an die vollständige Einhaltung der darin festgelegten Bedingungen und Einschränkungen gebunden.",
-        "pl": "Dziś zamknięty zgodnie z komunikatem IFCN (23 grudnia i 22 stycznia). Niemniej jednak, uznając znaczenie działalności związanej z animacją turystyczną dla gospodarki regionalnej oraz mając na uwadze potrzebę zminimalizowania utrudnień wynikających z zamknięcia zwykłych tras, IFCN uważa za wykonalne, w drodze wyjątku i tymczasowo, zezwolenie na poruszanie się następującą trasą alternatywną: Fajã dos Rolos – Cabeço do Marco – Lombo do Capitão – Boca da Corrida, z powrotem tą samą trasą. Niniejsze zezwolenie będzie obowiązywało przez ograniczony okres jednego miesiąca, od 23 grudnia 2026 r. do 22 stycznia 2027 r., i nie będzie podlegało przedłużeniu. Poruszanie się po tej trasie alternatywnej jest uzależnione od uzyskania odpowiednich uprawnień za pośrednictwem platformy Simplifica oraz od pełnego przestrzegania określonych w nich warunków i ograniczeń."
-      }
+      "page": "/pr1/"
     },
     {
       "code": "PR6",
@@ -183,7 +168,7 @@
       "fee": "4.50",
       "region": "east",
       "popular": true,
-      "temp": 18,
+      "temp": 17,
       "page": "/sao-lourenco/"
     },
     {
@@ -283,7 +268,7 @@
       "fee": null,
       "region": "south",
       "popular": false,
-      "temp": 18,
+      "temp": 17,
       "page": "/caminho-real-do-monte/"
     },
     {
@@ -530,28 +515,28 @@
     "partial": {
       "closed": 12,
       "total": 36,
-      "pr1": true,
+      "pr1": false,
       "source": "https://ifcn.madeira.gov.pt/pt/?view=article&id=627:percursos-pedestres-avisos&catid=146:avisos",
       "text": {
         "en": {
           "head": "Many trails are closed.",
-          "body": "12 of 36 classified trails are closed on IFCN's list, including PR1 Vereda do Areeiro (Pico do Areeiro). Check each trail's status before you go."
+          "body": "12 of 36 classified trails are closed on IFCN's list. Check each trail's status before you go."
         },
         "pt": {
           "head": "Muitos percursos estão encerrados.",
-          "body": "12 dos 36 percursos classificados estão encerrados na lista do IFCN, incluindo o PR1 Vereda do Areeiro (Pico do Areeiro). Confirme o estado de cada percurso antes de ir."
+          "body": "12 dos 36 percursos classificados estão encerrados na lista do IFCN. Confirme o estado de cada percurso antes de ir."
         },
         "fr": {
           "head": "De nombreux sentiers sont fermés.",
-          "body": "12 des 36 sentiers classés sont fermés sur la liste de l'IFCN, dont le PR1 Vereda do Areeiro (Pico do Areeiro). Vérifiez l'état de chaque sentier avant de partir."
+          "body": "12 des 36 sentiers classés sont fermés sur la liste de l'IFCN. Vérifiez l'état de chaque sentier avant de partir."
         },
         "de": {
           "head": "Viele Wege sind gesperrt.",
-          "body": "12 von 36 klassifizierten Wegen sind laut IFCN-Liste gesperrt, darunter PR1 Vereda do Areeiro (Pico do Areeiro). Prüfen Sie vor dem Losgehen den Status jedes Weges."
+          "body": "12 von 36 klassifizierten Wegen sind laut IFCN-Liste gesperrt. Prüfen Sie vor dem Losgehen den Status jedes Weges."
         },
         "pl": {
           "head": "Wiele szlaków jest zamkniętych.",
-          "body": "12 z 36 sklasyfikowanych szlaków jest zamkniętych według listy IFCN, w tym PR1 Vereda do Areeiro (Pico do Areeiro). Sprawdź stan szlaku przed wyjściem."
+          "body": "12 z 36 sklasyfikowanych szlaków jest zamkniętych według listy IFCN. Sprawdź stan szlaku przed wyjściem."
         }
       }
     }
@@ -559,16 +544,6 @@
   "ipma_warnings": [],
   "forecast": {
     "summit": [
-      {
-        "date": "2026-12-23",
-        "type": 3,
-        "rain_prob": 12,
-        "rain_int": null,
-        "wind_class": 2,
-        "wind_kmh": 34,
-        "tmin": 12,
-        "tmax": 18
-      },
       {
         "date": "2026-12-24",
         "type": 2,
@@ -608,19 +583,19 @@
         "wind_kmh": 31,
         "tmin": 6,
         "tmax": 13
+      },
+      {
+        "date": "2026-12-28",
+        "type": 10,
+        "rain_prob": 88,
+        "rain_int": 1,
+        "wind_class": 2,
+        "wind_kmh": 25,
+        "tmin": 8,
+        "tmax": 12
       }
     ],
     "north": [
-      {
-        "date": "2026-12-23",
-        "type": 10,
-        "rain_prob": 49,
-        "rain_int": 1,
-        "wind_class": 2,
-        "wind_kmh": 16,
-        "tmin": 15,
-        "tmax": 18
-      },
       {
         "date": "2026-12-24",
         "type": 3,
@@ -660,19 +635,19 @@
         "wind_kmh": 11,
         "tmin": 14,
         "tmax": 18
+      },
+      {
+        "date": "2026-12-28",
+        "type": 7,
+        "rain_prob": 88,
+        "rain_int": 1,
+        "wind_class": 2,
+        "wind_kmh": 18,
+        "tmin": 13,
+        "tmax": 18
       }
     ],
     "west": [
-      {
-        "date": "2026-12-23",
-        "type": 2,
-        "rain_prob": 6,
-        "rain_int": null,
-        "wind_class": 2,
-        "wind_kmh": 26,
-        "tmin": 12,
-        "tmax": 19
-      },
       {
         "date": "2026-12-24",
         "type": 2,
@@ -712,19 +687,19 @@
         "wind_kmh": 24,
         "tmin": 4,
         "tmax": 13
+      },
+      {
+        "date": "2026-12-28",
+        "type": 10,
+        "rain_prob": 86,
+        "rain_int": 1,
+        "wind_class": 2,
+        "wind_kmh": 20,
+        "tmin": 7,
+        "tmax": 11
       }
     ],
     "east": [
-      {
-        "date": "2026-12-23",
-        "type": 10,
-        "rain_prob": 49,
-        "rain_int": 1,
-        "wind_class": 2,
-        "wind_kmh": 18,
-        "tmin": 17,
-        "tmax": 20
-      },
       {
         "date": "2026-12-24",
         "type": 3,
@@ -764,19 +739,19 @@
         "wind_kmh": 18,
         "tmin": 17,
         "tmax": 19
+      },
+      {
+        "date": "2026-12-28",
+        "type": 7,
+        "rain_prob": 90,
+        "rain_int": 1,
+        "wind_class": 2,
+        "wind_kmh": 28,
+        "tmin": 16,
+        "tmax": 19
       }
     ],
     "south": [
-      {
-        "date": "2026-12-23",
-        "type": 2,
-        "rain_prob": 0,
-        "rain_int": null,
-        "wind_class": 1,
-        "wind_kmh": 11,
-        "tmin": 17,
-        "tmax": 22
-      },
       {
         "date": "2026-12-24",
         "type": 3,
@@ -816,6 +791,16 @@
         "wind_kmh": 9,
         "tmin": 15,
         "tmax": 22
+      },
+      {
+        "date": "2026-12-28",
+        "type": 3,
+        "rain_prob": 60,
+        "rain_int": null,
+        "wind_class": 1,
+        "wind_kmh": 7,
+        "tmin": 16,
+        "tmax": 20
       }
     ]
   },
