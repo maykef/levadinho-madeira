@@ -35,14 +35,14 @@
   "manual_note": "",
   "weather": {
     "ok": true,
-    "temp_c": 6.6,
-    "humidity": 54,
-    "in_cloud": false,
-    "wind_kmh": 10,
+    "temp_c": 4.4,
+    "humidity": 100,
+    "in_cloud": true,
+    "wind_kmh": 22,
     "wind_strong": false
   },
-  "stamp": "2026-12-29 07:50",
-  "date": "2026-12-29",
+  "stamp": "2026-12-30 07:30",
+  "date": "2026-12-30",
   "source": {
     "name": "IFCN",
     "url": "https://ifcn.madeira.gov.pt/pt/?view=article&id=627:percursos-pedestres-avisos&catid=146:avisos",
@@ -57,32 +57,32 @@
     {
       "key": "summit",
       "place": "Pico do Areeiro",
-      "temp": 7,
-      "wind": 10,
-      "rain": 0.0,
-      "in_cloud": false
+      "temp": 4,
+      "wind": 22,
+      "rain": 0.1,
+      "in_cloud": true
     },
     {
       "key": "north",
       "place": "Santana",
       "temp": 12,
       "wind": null,
-      "rain": 0.5,
+      "rain": 0.3,
       "in_cloud": false
     },
     {
       "key": "west",
       "place": "Rabaçal",
       "temp": 12,
-      "wind": 4,
+      "wind": 3,
       "rain": 0.0,
       "in_cloud": false
     },
     {
       "key": "east",
       "place": "São Lourenço",
-      "temp": 16,
-      "wind": 14,
+      "temp": 15,
+      "wind": 20,
       "rain": 0.0,
       "in_cloud": false
     },
@@ -90,7 +90,7 @@
       "key": "south",
       "place": "Funchal",
       "temp": 16,
-      "wind": 4,
+      "wind": 5,
       "rain": 0.0,
       "in_cloud": false
     }
@@ -128,7 +128,7 @@
         },
         "source": "https://ifcn.madeira.gov.pt/pt/?view=category&id=146"
       },
-      "temp": 7,
+      "temp": 4,
       "page": "/pr1/"
     },
     {
@@ -148,7 +148,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": true,
-      "temp": 7,
+      "temp": 4,
       "page": "/pico-ruivo/"
     },
     {
@@ -168,7 +168,7 @@
       "fee": "4.50",
       "region": "east",
       "popular": true,
-      "temp": 16,
+      "temp": 15,
       "page": "/sao-lourenco/"
     },
     {
@@ -178,7 +178,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": true,
-      "temp": 7,
+      "temp": 4,
       "page": "/balcoes/"
     },
     {
@@ -198,7 +198,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 7,
+      "temp": 4,
       "page": "/levada-do-furado/"
     },
     {
@@ -238,7 +238,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 7,
+      "temp": 4,
       "page": "/vereda-da-encumeada/"
     },
     {
@@ -248,7 +248,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 7,
+      "temp": 4,
       "page": "/vereda-do-urzal/"
     },
     {
@@ -258,7 +258,7 @@
       "fee": null,
       "region": "summit",
       "popular": false,
-      "temp": 7,
+      "temp": 4,
       "page": "/vereda-do-burro/"
     },
     {
@@ -278,7 +278,7 @@
       "fee": null,
       "region": "summit",
       "popular": false,
-      "temp": 7,
+      "temp": 4,
       "page": "/levada-do-barreiro/"
     },
     {
@@ -338,7 +338,7 @@
       "fee": "4.50",
       "region": "summit",
       "popular": false,
-      "temp": 7,
+      "temp": 4,
       "page": "/caminho-real-da-encumeada/"
     },
     {
@@ -547,7 +547,7 @@
       "type": "sea",
       "level": "yellow",
       "start": "2027-01-01T00:00",
-      "end": "2027-01-01T06:00",
+      "end": "2027-01-01T18:00",
       "now": false,
       "gust": null
     }
@@ -555,33 +555,23 @@
   "forecast": {
     "summit": [
       {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "type": 10,
         "rain_prob": 100,
         "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 21,
-        "tmin": 5,
-        "tmax": 9
-      },
-      {
-        "date": "2026-12-30",
-        "type": 7,
-        "rain_prob": 100,
-        "rain_int": 1,
-        "wind_class": 2,
-        "wind_kmh": 26,
+        "wind_kmh": 27,
         "tmin": 4,
         "tmax": 7
       },
       {
         "date": "2026-12-31",
-        "type": 7,
+        "type": 10,
         "rain_prob": 100,
         "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 30,
-        "tmin": 3,
+        "wind_kmh": 28,
+        "tmin": 4,
         "tmax": 7
       },
       {
@@ -590,39 +580,39 @@
         "rain_prob": 100,
         "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 23,
-        "tmin": 2,
+        "wind_kmh": 21,
+        "tmin": 3,
         "tmax": 7
       },
       {
         "date": "2027-01-02",
         "type": 3,
-        "rain_prob": 43,
+        "rain_prob": 45,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 21,
+        "wind_kmh": 17,
+        "tmin": 4,
+        "tmax": 8
+      },
+      {
+        "date": "2027-01-03",
+        "type": 2,
+        "rain_prob": 24,
+        "rain_int": null,
+        "wind_class": 2,
+        "wind_kmh": 20,
         "tmin": 3,
-        "tmax": 7
+        "tmax": 8
       }
     ],
     "north": [
-      {
-        "date": "2026-12-29",
-        "type": 7,
-        "rain_prob": 100,
-        "rain_int": 1,
-        "wind_class": 1,
-        "wind_kmh": 10,
-        "tmin": 14,
-        "tmax": 17
-      },
       {
         "date": "2026-12-30",
         "type": 7,
         "rain_prob": 100,
         "rain_int": 1,
-        "wind_class": 1,
-        "wind_kmh": 15,
+        "wind_class": 2,
+        "wind_kmh": 16,
         "tmin": 13,
         "tmax": 16
       },
@@ -632,15 +622,15 @@
         "rain_prob": 100,
         "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 17,
+        "wind_kmh": 18,
         "tmin": 14,
         "tmax": 17
       },
       {
         "date": "2027-01-01",
-        "type": 7,
-        "rain_prob": 86,
-        "rain_int": 1,
+        "type": 3,
+        "rain_prob": 60,
+        "rain_int": null,
         "wind_class": 2,
         "wind_kmh": 18,
         "tmin": 13,
@@ -649,85 +639,85 @@
       {
         "date": "2027-01-02",
         "type": 4,
+        "rain_prob": 37,
+        "rain_int": null,
+        "wind_class": 1,
+        "wind_kmh": 13,
+        "tmin": 13,
+        "tmax": 16
+      },
+      {
+        "date": "2027-01-03",
+        "type": 4,
         "rain_prob": 25,
         "rain_int": null,
-        "wind_class": 2,
-        "wind_kmh": 16,
-        "tmin": 14,
-        "tmax": 16
+        "wind_class": 1,
+        "wind_kmh": 10,
+        "tmin": 13,
+        "tmax": 17
       }
     ],
     "west": [
-      {
-        "date": "2026-12-29",
-        "type": 10,
-        "rain_prob": 100,
-        "rain_int": 1,
-        "wind_class": 1,
-        "wind_kmh": 14,
-        "tmin": 5,
-        "tmax": 8
-      },
       {
         "date": "2026-12-30",
         "type": 10,
         "rain_prob": 100,
         "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 17,
-        "tmin": 3,
+        "wind_kmh": 18,
+        "tmin": 4,
         "tmax": 8
       },
       {
         "date": "2026-12-31",
-        "type": 6,
+        "type": 10,
         "rain_prob": 100,
-        "rain_int": 2,
+        "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 23,
-        "tmin": 3,
-        "tmax": 7
+        "wind_kmh": 20,
+        "tmin": 4,
+        "tmax": 8
       },
       {
         "date": "2027-01-01",
         "type": 10,
-        "rain_prob": 98,
+        "rain_prob": 100,
         "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 19,
-        "tmin": 2,
+        "wind_kmh": 16,
+        "tmin": 3,
         "tmax": 8
       },
       {
         "date": "2027-01-02",
         "type": 3,
-        "rain_prob": 45,
+        "rain_prob": 29,
         "rain_int": null,
         "wind_class": 1,
-        "wind_kmh": 16,
+        "wind_kmh": 14,
+        "tmin": 4,
+        "tmax": 9
+      },
+      {
+        "date": "2027-01-03",
+        "type": 3,
+        "rain_prob": 22,
+        "rain_int": null,
+        "wind_class": 2,
+        "wind_kmh": 15,
         "tmin": 3,
-        "tmax": 8
+        "tmax": 9
       }
     ],
     "east": [
-      {
-        "date": "2026-12-29",
-        "type": 7,
-        "rain_prob": 98,
-        "rain_int": 1,
-        "wind_class": 2,
-        "wind_kmh": 20,
-        "tmin": 16,
-        "tmax": 19
-      },
       {
         "date": "2026-12-30",
         "type": 7,
         "rain_prob": 100,
         "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 25,
-        "tmin": 15,
+        "wind_kmh": 24,
+        "tmin": 16,
         "tmax": 18
       },
       {
@@ -736,50 +726,50 @@
         "rain_prob": 100,
         "rain_int": 1,
         "wind_class": 2,
-        "wind_kmh": 24,
+        "wind_kmh": 25,
         "tmin": 16,
         "tmax": 18
       },
       {
         "date": "2027-01-01",
-        "type": 10,
-        "rain_prob": 86,
-        "rain_int": 1,
+        "type": 4,
+        "rain_prob": 60,
+        "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 24,
+        "wind_kmh": 22,
         "tmin": 15,
         "tmax": 18
       },
       {
         "date": "2027-01-02",
         "type": 4,
+        "rain_prob": 39,
+        "rain_int": null,
+        "wind_class": 2,
+        "wind_kmh": 17,
+        "tmin": 15,
+        "tmax": 18
+      },
+      {
+        "date": "2027-01-03",
+        "type": 4,
         "rain_prob": 37,
         "rain_int": null,
         "wind_class": 2,
-        "wind_kmh": 19,
+        "wind_kmh": 16,
         "tmin": 16,
         "tmax": 18
       }
     ],
     "south": [
       {
-        "date": "2026-12-29",
-        "type": 7,
-        "rain_prob": 75,
-        "rain_int": 1,
-        "wind_class": 1,
-        "wind_kmh": 4,
-        "tmin": 17,
-        "tmax": 20
-      },
-      {
         "date": "2026-12-30",
         "type": 7,
-        "rain_prob": 86,
+        "rain_prob": 92,
         "rain_int": 1,
         "wind_class": 1,
-        "wind_kmh": 8,
-        "tmin": 15,
+        "wind_kmh": 6,
+        "tmin": 16,
         "tmax": 20
       },
       {
@@ -788,27 +778,37 @@
         "rain_prob": 100,
         "rain_int": 1,
         "wind_class": 1,
-        "wind_kmh": 9,
+        "wind_kmh": 12,
         "tmin": 16,
         "tmax": 20
       },
       {
         "date": "2027-01-01",
         "type": 3,
-        "rain_prob": 57,
+        "rain_prob": 45,
         "rain_int": null,
         "wind_class": 1,
-        "wind_kmh": 13,
+        "wind_kmh": 12,
         "tmin": 15,
-        "tmax": 20
+        "tmax": 19
       },
       {
         "date": "2027-01-02",
         "type": 3,
-        "rain_prob": 0,
+        "rain_prob": 2,
         "rain_int": null,
         "wind_class": 1,
-        "wind_kmh": 10,
+        "wind_kmh": 11,
+        "tmin": 15,
+        "tmax": 19
+      },
+      {
+        "date": "2027-01-03",
+        "type": 3,
+        "rain_prob": 6,
+        "rain_int": null,
+        "wind_class": 1,
+        "wind_kmh": 6,
         "tmin": 15,
         "tmax": 20
       }
