@@ -38,7 +38,7 @@ GUIDES = [  # (path, title) — the key pages, English titles
     ("/trail-closures/", "Madeira trail closures and restrictions now (from IFCN's list)"),
     ("/pr1/", "PR1 Vereda do Areeiro: status, one-way rule, sunrise"),
     ("/pr1-one-way/", "Is PR1 one-way?"),
-    ("/hiking-fees.html", "Madeira hiking fees 2026"),
+    ("/hiking-fees.html", "Madeira hiking fees 2027"),
     ("/simplifica-booking/", "SIMplifica booking, step by step"),
     ("/simplifica-from-abroad.html", "Booking SIMplifica from abroad"),
     ("/do-i-need-a-permit/", "Do I need a permit for levada walks?"),
@@ -208,8 +208,8 @@ def board_lines(d):
 def key_facts():
     return [
         "- Booking: every IFCN-managed classified PR trail needs a timed ticket bought online on SIMplifica (simplifica.madeira.gov.pt) before you walk; there is no ticket sale at the trailheads.",
-        "- Fees 2026: €4.50 per person per standard PR trail (€3 when booked through a registered operator). PR1 Vereda do Areeiro: €10.50 for the full traverse, €4.50 for the Pico do Areeiro–Pedra Rija section when only that is open; €7 via an operator.",
-        "- Multi-day rates (automatic in one booking, PR1 excluded): €9, €22.50 (3 days), €52.50 (7 days).",
+        "- Fees for bookings made until 31 March 2027: €4.50 per person per standard PR trail (€3 when booked through an operator with an IFCN protocol). PR1 Vereda do Areeiro: €10.50 for the full traverse, €4.50 for the Pico do Areeiro–Pedra Rija section; €7 via an operator. Multi-day rates (automatic in one booking, PR1 excluded): €9, €22.50 (3 days), €52.50 (7 days).",
+        "- Fees for bookings made from 1 April 2027 (Portaria 662/2026, Annex I and art. 5): €7.50 per standard trail, including PR1 from Pico do Areeiro to the Pedra Rija viewpoint (€5 via an operator with an IFCN protocol); €18 for the full PR1 (operator €12); €18 for the whole Rabaçal trail network (PR6, PR6.1–PR6.8, PR13.1, PR28: one fee); €15 each for PR1.2 Vereda do Pico Ruivo, PR8 Ponta de São Lourenço, PR9 Caldeirão Verde and PR11 Balcões (operator €10). Combined rates for two or more standard trails only: €20 per day, €45 for 3 consecutive days, €105 for 7 consecutive days.",
         "- Exempt, but must still be on the booking: children aged 12 and under (with proof of age), Madeira residents, people with a disability of 60% or more (and one companion).",
         "- Fines: walking an IFCN classified trail without a valid SIMplifica ticket is an administrative offence (Portaria 801/2025 art. 10; DLR 24/2022/M art. 13); fines for individuals are €250–€2,500.",
         "- PR1 (Pico do Areeiro → Pico Ruivo) has been one-way since the full reopening on 1 May 2026: Areeiro to Ruivo only beyond the Pedra Rija viewpoint; Areeiro–Pedra Rija stays two-way. You finish at Achada do Teixeira, which has no bus: arrange the way back first (taxi from Santana or Funchal, a hotel transfer, or walk PR1.2 up and back from Achada instead).",

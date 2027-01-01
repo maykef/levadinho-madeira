@@ -115,6 +115,14 @@ Compiled 2026-09-26, brought in line with the verified research in seo_research/
   days. They are not a pass: every trail still needs its own booking; SIMplifica applies the
   cheapest combination when they're in one booking. **PR1 is never included** in them
   (not even the Pedra Rija ticket): it is always a separate €10.50 / €4.50.
+- **Fees go up for bookings made from 1 April 2027** (Portaria 662/2026 of 25 November, Annex I
+  and art. 5). Until then the amounts above apply. From then: full PR1 **€18** (operator €12);
+  PR1 Areeiro–Pedra Rija and the other standard trails **€7.50** (operator €5); PR1.2 Vereda do
+  Pico Ruivo, PR8, PR9 and PR11 **€15** each (operator €10); the whole Rabaçal network (PR6,
+  PR6.1–PR6.8, PR13.1, PR28) **€18** as one fee (operator €12). Combined rates for two or more
+  standard trails only (the Pedra Rija ticket counts, the €15 and €18 tickets never do): **€20**
+  a day, **€45** for 3 consecutive days, **€105** for 7 consecutive days. Children 12 and under
+  and Madeira residents stay exempt.
 - Entry is in 30-minute time slots, with about 15 minutes' tolerance either side. The earliest
   are 07:00 and 07:30 (added in June 2026). Morning slots sell out first, often days ahead
   in July–August.
