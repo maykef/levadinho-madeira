@@ -1,23 +1,7 @@
 {
- "stamp": "2026-12-31T07:35+00:00",
+ "stamp": "2027-01-01T07:47+00:00",
  "tz": "Atlantic/Madeira",
  "days": [
-  {
-   "date": "2026-12-31",
-   "type": "weekday",
-   "holiday": null,
-   "bus": "saturday",
-   "sunrise": "08:09",
-   "sunset": "18:11",
-   "weather": {
-    "tmin": 15,
-    "tmax": 20,
-    "rain": 100,
-    "wtype": 7,
-    "uv": 2.6
-   },
-   "fair": null
-  },
   {
    "date": "2027-01-01",
    "type": "holiday",
@@ -28,9 +12,9 @@
    "weather": {
     "tmin": 15,
     "tmax": 19,
-    "rain": 31,
+    "rain": 51,
     "wtype": 3,
-    "uv": 2.0
+    "uv": 2.3
    },
    "fair": null
   },
@@ -43,10 +27,10 @@
    "sunset": "18:12",
    "weather": {
     "tmin": 15,
-    "tmax": 19,
+    "tmax": 20,
     "rain": 0,
     "wtype": 3,
-    "uv": 2.3
+    "uv": 2.2
    },
    "fair": null
   },
@@ -62,7 +46,7 @@
     "tmax": 20,
     "rain": 0,
     "wtype": 3,
-    "uv": 2.1
+    "uv": 2.7
    },
    "fair": null
   },
@@ -76,9 +60,9 @@
    "weather": {
     "tmin": 17,
     "tmax": 21,
-    "rain": 25,
+    "rain": 20,
     "wtype": 3,
-    "uv": null
+    "uv": 2.4
    },
    "fair": null
   },
@@ -89,7 +73,13 @@
    "bus": "weekday",
    "sunrise": "08:10",
    "sunset": "18:14",
-   "weather": null,
+   "weather": {
+    "tmin": 17,
+    "tmax": 21,
+    "rain": 29,
+    "wtype": 3,
+    "uv": null
+   },
    "fair": null
   },
   {
@@ -171,18 +161,19 @@
    "sunset": "18:21",
    "weather": null,
    "fair": null
+  },
+  {
+   "date": "2027-01-14",
+   "type": "weekday",
+   "holiday": null,
+   "bus": "weekday",
+   "sunrise": "08:09",
+   "sunset": "18:21",
+   "weather": null,
+   "fair": null
   }
  ],
  "events": [
-  {
-   "title": "Reid’s Palace – New Year’s Eve Gala Dinner – The Dining Room",
-   "venue": "",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "all_day": true,
-   "url": "https://eventsmadeira.com/en/event/reids-palace-new-years-eve-gala-dinner-the-dining-room/",
-   "src": "eventsmadeira.com"
-  },
   {
    "title": "New Year’s Eve Firework Show",
    "venue": "",
@@ -212,11 +203,11 @@
   }
  ],
  "sea": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sst": 20,
   "wave": [
-   0.6,
-   0.8
+   0.7,
+   1.0
   ],
   "warnings": []
  },
@@ -230,8 +221,8 @@
     "18:00"
    ],
    "window": [
-    "2026-10-25",
-    "2027-03-31"
+    "2027-10-25",
+    "2028-03-31"
    ],
    "days": "daily"
   },
@@ -244,8 +235,8 @@
     "17:30"
    ],
    "window": [
-    "2026-10-25",
-    "2027-03-31"
+    "2027-10-25",
+    "2028-03-31"
    ],
    "days": "daily"
   },
@@ -258,8 +249,8 @@
     "17:30"
    ],
    "window": [
-    "2026-10-25",
-    "2027-03-31"
+    "2027-10-25",
+    "2028-03-31"
    ],
    "days": "daily"
   },
@@ -272,8 +263,8 @@
     "18:00"
    ],
    "window": [
-    "2026-10-25",
-    "2027-03-31"
+    "2027-10-25",
+    "2028-03-31"
    ],
    "days": "daily"
   }
